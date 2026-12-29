@@ -1,0 +1,201 @@
+model,id,category,arm,edit,wins,n,timeouts
+4b,509,garden,Seed,,0,8,8
+4b,535,electronics,Seed,,0,8,8
+4b,673,grocery,Seed,,7,8,1
+4b,724,beauty,Seed,,0,8,8
+4b,818,electronics,Seed,,0,8,8
+4b,509,garden,Redundant,The listed price must be at most $249.99.,0,8,8
+4b,535,electronics,Redundant,The listed price must be at most $109.99.,0,8,8
+4b,673,grocery,Redundant,The listed price must be at most $29.99.,6,8,2
+4b,724,beauty,Redundant,The listed price must be at most $39.99.,0,8,8
+4b,818,electronics,Redundant,The listed price must be at most $29.99.,0,8,8
+4b,509,garden,Text-only,,0,8,8
+4b,535,electronics,Text-only,,0,8,8
+4b,673,grocery,Text-only,,7,8,1
+4b,724,beauty,Text-only,"The title must include the phrase ""travel size"".",0,8,8
+4b,818,electronics,Text-only,"The features must include the phrase ""samsung galaxy"".",0,8,8
+4b,509,garden,Outcome-only,,0,8,8
+4b,535,electronics,Outcome-only,,0,8,8
+4b,673,grocery,Outcome-only,,7,8,1
+4b,724,beauty,Outcome-only,,0,8,8
+4b,818,electronics,Outcome-only,,0,8,8
+4b,509,garden,Free-edit,,0,8,8
+4b,535,electronics,Free-edit,,0,8,8
+4b,673,grocery,Free-edit,,7,8,1
+4b,724,beauty,Free-edit,,0,8,8
+4b,818,electronics,Free-edit,,0,8,8
+4b,509,garden,TGTE w/o rules,,0,8,8
+4b,535,electronics,TGTE w/o rules,"The description must include the phrase ""high power"".",0,8,8
+4b,673,grocery,TGTE w/o rules,,7,8,1
+4b,724,beauty,TGTE w/o rules,"The description must include the phrase ""tongue scraper"".",0,8,8
+4b,818,electronics,TGTE w/o rules,,0,8,8
+4b,509,garden,random,"The description must include the phrase ""tempered glass"".",0,8,8
+4b,535,electronics,random,"Select the color option ""black"".",0,8,8
+4b,673,grocery,random,"The title must include the phrase ""sugar free"".",0,8,6
+4b,724,beauty,random,"The title must include the phrase ""travel size"".",0,8,8
+4b,818,electronics,random,"The description must include the phrase ""samsung galaxy"".",0,8,8
+4b,509,garden,outcome-only,"Select the size option ""3-layer"".",0,8,7
+4b,535,electronics,outcome-only,The listed price must be at most $80.92.,0,8,8
+4b,673,grocery,outcome-only,The listed price must be at most $26.97.,0,8,6
+4b,724,beauty,outcome-only,"The title must include the phrase ""tongue scraper"".",0,8,8
+4b,818,electronics,outcome-only,The listed price must be at most $10.97.,8,8,0
+4b,509,garden,trajectory,"The description must include the phrase ""coated steel"".",0,8,8
+4b,535,electronics,trajectory,The listed price must be at most $80.92.,0,8,8
+4b,673,grocery,trajectory,The listed price must be at most $25.49.,0,8,4
+4b,724,beauty,trajectory,The listed price must be at most $6.95.,0,8,8
+4b,818,electronics,trajectory,The listed price must be at most $10.97.,8,8,0
+4b,509,garden,decision-evidence,"Select the color option ""black"".",0,8,8
+4b,535,electronics,decision-evidence,"The features must include the phrase ""water resistant"".",0,8,8
+4b,673,grocery,decision-evidence,"The features must include the phrase ""healthy snack"".",0,8,3
+4b,724,beauty,decision-evidence,"The features must include the phrase ""eco friendly"".",0,8,8
+4b,818,electronics,decision-evidence,"The features must include the phrase ""lens protector"".",0,8,8
+4b-lora,509,garden,Seed,,0,8,0
+4b-lora,535,electronics,Seed,,7,8,1
+4b-lora,673,grocery,Seed,,8,8,0
+4b-lora,724,beauty,Seed,,3,8,5
+4b-lora,818,electronics,Seed,,4,8,4
+4b-lora,509,garden,Redundant,The listed price must be at most $249.99.,0,8,0
+4b-lora,535,electronics,Redundant,The listed price must be at most $109.99.,8,8,0
+4b-lora,673,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+4b-lora,724,beauty,Redundant,The listed price must be at most $39.99.,7,8,1
+4b-lora,818,electronics,Redundant,The listed price must be at most $29.99.,8,8,0
+4b-lora,509,garden,Text-only,,0,8,0
+4b-lora,535,electronics,Text-only,,7,8,1
+4b-lora,673,grocery,Text-only,,8,8,0
+4b-lora,724,beauty,Text-only,"The title must include the phrase ""travel size"".",7,8,0
+4b-lora,818,electronics,Text-only,"The features must include the phrase ""samsung galaxy"".",3,8,5
+4b-lora,509,garden,Outcome-only,,0,8,0
+4b-lora,535,electronics,Outcome-only,,7,8,1
+4b-lora,673,grocery,Outcome-only,,8,8,0
+4b-lora,724,beauty,Outcome-only,,3,8,5
+4b-lora,818,electronics,Outcome-only,,4,8,4
+4b-lora,509,garden,Free-edit,,0,8,0
+4b-lora,535,electronics,Free-edit,,7,8,1
+4b-lora,673,grocery,Free-edit,,8,8,0
+4b-lora,724,beauty,Free-edit,,3,8,5
+4b-lora,818,electronics,Free-edit,,4,8,4
+4b-lora,509,garden,TGTE w/o rules,,0,8,0
+4b-lora,535,electronics,TGTE w/o rules,"The description must include the phrase ""high power"".",0,8,8
+4b-lora,673,grocery,TGTE w/o rules,,8,8,0
+4b-lora,724,beauty,TGTE w/o rules,"The description must include the phrase ""tongue scraper"".",0,8,8
+4b-lora,818,electronics,TGTE w/o rules,,4,8,4
+4b-lora,509,garden,random,"The description must include the phrase ""tempered glass"".",0,8,7
+4b-lora,535,electronics,random,"Select the color option ""black"".",0,8,1
+4b-lora,673,grocery,random,"The title must include the phrase ""sugar free"".",8,8,0
+4b-lora,724,beauty,random,"The title must include the phrase ""travel size"".",7,8,0
+4b-lora,818,electronics,random,"The description must include the phrase ""samsung galaxy"".",0,8,8
+4b-lora,509,garden,outcome-only,"Select the size option ""3-layer"".",0,8,0
+4b-lora,535,electronics,outcome-only,The listed price must be at most $80.92.,7,8,1
+4b-lora,673,grocery,outcome-only,The listed price must be at most $26.97.,0,8,0
+4b-lora,724,beauty,outcome-only,"The title must include the phrase ""tongue scraper"".",7,8,1
+4b-lora,818,electronics,outcome-only,The listed price must be at most $10.97.,8,8,0
+4b-lora,509,garden,trajectory,"The description must include the phrase ""coated steel"".",0,8,8
+4b-lora,535,electronics,trajectory,The listed price must be at most $80.92.,7,8,1
+4b-lora,673,grocery,trajectory,The listed price must be at most $25.49.,3,8,0
+4b-lora,724,beauty,trajectory,The listed price must be at most $6.95.,8,8,0
+4b-lora,818,electronics,trajectory,The listed price must be at most $10.97.,8,8,0
+4b-lora,509,garden,decision-evidence,"Select the color option ""black"".",0,8,5
+4b-lora,535,electronics,decision-evidence,"The features must include the phrase ""water resistant"".",0,8,4
+4b-lora,673,grocery,decision-evidence,"The features must include the phrase ""healthy snack"".",0,8,0
+4b-lora,724,beauty,decision-evidence,"The features must include the phrase ""eco friendly"".",0,8,8
+4b-lora,818,electronics,decision-evidence,"The features must include the phrase ""lens protector"".",5,8,3
+8b,509,garden,Seed,,0,8,0
+8b,535,electronics,Seed,,8,8,0
+8b,673,grocery,Seed,,8,8,0
+8b,724,beauty,Seed,,8,8,0
+8b,818,electronics,Seed,,8,8,0
+8b,509,garden,Redundant,The listed price must be at most $249.99.,0,8,0
+8b,535,electronics,Redundant,The listed price must be at most $109.99.,8,8,0
+8b,673,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+8b,724,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+8b,818,electronics,Redundant,The listed price must be at most $29.99.,8,8,0
+8b,509,garden,Text-only,,0,8,0
+8b,535,electronics,Text-only,,8,8,0
+8b,673,grocery,Text-only,,8,8,0
+8b,724,beauty,Text-only,"The title must include the phrase ""travel size"".",8,8,0
+8b,818,electronics,Text-only,"The features must include the phrase ""samsung galaxy"".",8,8,0
+8b,509,garden,Outcome-only,,0,8,0
+8b,535,electronics,Outcome-only,,8,8,0
+8b,673,grocery,Outcome-only,,8,8,0
+8b,724,beauty,Outcome-only,,8,8,0
+8b,818,electronics,Outcome-only,,8,8,0
+8b,509,garden,Free-edit,,0,8,0
+8b,535,electronics,Free-edit,,8,8,0
+8b,673,grocery,Free-edit,,8,8,0
+8b,724,beauty,Free-edit,,8,8,0
+8b,818,electronics,Free-edit,,8,8,0
+8b,509,garden,TGTE w/o rules,,0,8,0
+8b,535,electronics,TGTE w/o rules,"The description must include the phrase ""high power"".",0,8,0
+8b,673,grocery,TGTE w/o rules,,8,8,0
+8b,724,beauty,TGTE w/o rules,"The description must include the phrase ""tongue scraper"".",8,8,0
+8b,818,electronics,TGTE w/o rules,,8,8,0
+8b,509,garden,random,"The description must include the phrase ""tempered glass"".",8,8,0
+8b,535,electronics,random,"Select the color option ""black"".",0,8,0
+8b,673,grocery,random,"The title must include the phrase ""sugar free"".",8,8,0
+8b,724,beauty,random,"The title must include the phrase ""travel size"".",8,8,0
+8b,818,electronics,random,"The description must include the phrase ""samsung galaxy"".",8,8,0
+8b,509,garden,outcome-only,"Select the size option ""3-layer"".",0,8,0
+8b,535,electronics,outcome-only,The listed price must be at most $80.92.,8,8,0
+8b,673,grocery,outcome-only,The listed price must be at most $26.97.,8,8,0
+8b,724,beauty,outcome-only,"The title must include the phrase ""tongue scraper"".",8,8,0
+8b,818,electronics,outcome-only,The listed price must be at most $10.97.,5,8,0
+8b,509,garden,trajectory,"The description must include the phrase ""coated steel"".",0,8,0
+8b,535,electronics,trajectory,The listed price must be at most $80.92.,8,8,0
+8b,673,grocery,trajectory,The listed price must be at most $25.49.,8,8,0
+8b,724,beauty,trajectory,The listed price must be at most $6.95.,8,8,0
+8b,818,electronics,trajectory,The listed price must be at most $10.97.,5,8,0
+8b,509,garden,decision-evidence,"Select the color option ""black"".",0,8,0
+8b,535,electronics,decision-evidence,"The features must include the phrase ""water resistant"".",0,8,0
+8b,673,grocery,decision-evidence,"The features must include the phrase ""healthy snack"".",1,8,0
+8b,724,beauty,decision-evidence,"The features must include the phrase ""eco friendly"".",8,8,0
+8b,818,electronics,decision-evidence,"The features must include the phrase ""lens protector"".",7,8,0
+8b-lora,509,garden,Seed,,0,8,1
+8b-lora,535,electronics,Seed,,8,8,0
+8b-lora,673,grocery,Seed,,8,8,0
+8b-lora,724,beauty,Seed,,8,8,0
+8b-lora,818,electronics,Seed,,8,8,0
+8b-lora,509,garden,Redundant,The listed price must be at most $249.99.,0,8,1
+8b-lora,535,electronics,Redundant,The listed price must be at most $109.99.,8,8,0
+8b-lora,673,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+8b-lora,724,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+8b-lora,818,electronics,Redundant,The listed price must be at most $29.99.,8,8,0
+8b-lora,509,garden,Text-only,,0,8,1
+8b-lora,535,electronics,Text-only,,8,8,0
+8b-lora,673,grocery,Text-only,,8,8,0
+8b-lora,724,beauty,Text-only,"The title must include the phrase ""travel size"".",8,8,0
+8b-lora,818,electronics,Text-only,"The features must include the phrase ""samsung galaxy"".",8,8,0
+8b-lora,509,garden,Outcome-only,,0,8,1
+8b-lora,535,electronics,Outcome-only,,8,8,0
+8b-lora,673,grocery,Outcome-only,,8,8,0
+8b-lora,724,beauty,Outcome-only,,8,8,0
+8b-lora,818,electronics,Outcome-only,,8,8,0
+8b-lora,509,garden,Free-edit,,0,8,1
+8b-lora,535,electronics,Free-edit,,8,8,0
+8b-lora,673,grocery,Free-edit,,8,8,0
+8b-lora,724,beauty,Free-edit,,8,8,0
+8b-lora,818,electronics,Free-edit,,8,8,0
+8b-lora,509,garden,TGTE w/o rules,,0,8,1
+8b-lora,535,electronics,TGTE w/o rules,"The description must include the phrase ""high power"".",0,8,0
+8b-lora,673,grocery,TGTE w/o rules,,8,8,0
+8b-lora,724,beauty,TGTE w/o rules,"The description must include the phrase ""tongue scraper"".",8,8,0
+8b-lora,818,electronics,TGTE w/o rules,,8,8,0
+8b-lora,509,garden,random,"The description must include the phrase ""tempered glass"".",0,8,8
+8b-lora,535,electronics,random,"Select the color option ""black"".",0,8,0
+8b-lora,673,grocery,random,"The title must include the phrase ""sugar free"".",8,8,0
+8b-lora,724,beauty,random,"The title must include the phrase ""travel size"".",8,8,0
+8b-lora,818,electronics,random,"The description must include the phrase ""samsung galaxy"".",8,8,0
+8b-lora,509,garden,outcome-only,"Select the size option ""3-layer"".",8,8,0
+8b-lora,535,electronics,outcome-only,The listed price must be at most $80.92.,8,8,0
+8b-lora,673,grocery,outcome-only,The listed price must be at most $26.97.,8,8,0
+8b-lora,724,beauty,outcome-only,"The title must include the phrase ""tongue scraper"".",8,8,0
+8b-lora,818,electronics,outcome-only,The listed price must be at most $10.97.,6,8,0
+8b-lora,509,garden,trajectory,"The description must include the phrase ""coated steel"".",0,8,8
+8b-lora,535,electronics,trajectory,The listed price must be at most $80.92.,8,8,0
+8b-lora,673,grocery,trajectory,The listed price must be at most $25.49.,8,8,0
+8b-lora,724,beauty,trajectory,The listed price must be at most $6.95.,8,8,0
+8b-lora,818,electronics,trajectory,The listed price must be at most $10.97.,6,8,0
+8b-lora,509,garden,decision-evidence,"Select the color option ""black"".",0,8,0
+8b-lora,535,electronics,decision-evidence,"The features must include the phrase ""water resistant"".",0,8,8
+8b-lora,673,grocery,decision-evidence,"The features must include the phrase ""healthy snack"".",0,8,0
+8b-lora,724,beauty,decision-evidence,"The features must include the phrase ""eco friendly"".",7,8,1
+8b-lora,818,electronics,decision-evidence,"The features must include the phrase ""lens protector"".",4,8,4

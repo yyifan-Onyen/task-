@@ -1,3 +1,0 @@
-# Python 3.8, OpenJDK 11
-scienceworld==1.2.3
-py4j==0.10.9.9

@@ -1,0 +1,69 @@
+{
+  "products": 1181430,
+  "pairs": [
+    {
+      "left": {
+        "field": "title",
+        "value": "mid century"
+      },
+      "right": {
+        "field": "features",
+        "value": "tempered glass"
+      },
+      "within_search": 1,
+      "id": "509",
+      "left_count": 1,
+      "right_count": 10,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "mid century"
+      },
+      "right": {
+        "field": "description",
+        "value": "tempered glass"
+      },
+      "within_search": 1,
+      "id": "509",
+      "left_count": 1,
+      "right_count": 7,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "high protein"
+      },
+      "right": {
+        "field": "description",
+        "value": "bpa free"
+      },
+      "within_search": 1,
+      "id": "673",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "high protein"
+      },
+      "right": {
+        "field": "features",
+        "value": "gmo free"
+      },
+      "within_search": 1,
+      "id": "673",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    }
+  ]
+}

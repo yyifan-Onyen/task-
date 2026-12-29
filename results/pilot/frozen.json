@@ -1,0 +1,1566 @@
+{
+  "variants": [
+    {
+      "task": {
+        "id": "509",
+        "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+        "terms": [
+          "bookcase",
+          "steel frame"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "bookcase"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "535",
+        "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "monocular"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "818",
+        "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+        "terms": [
+          "screen protector",
+          "tempered glass"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "screen protector"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "509",
+        "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+        "terms": [
+          "bookcase",
+          "steel frame"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "bookcase"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 24999
+      }
+    },
+    {
+      "task": {
+        "id": "535",
+        "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "monocular"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 10999
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 2999
+      }
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 3999
+      }
+    },
+    {
+      "task": {
+        "id": "818",
+        "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+        "terms": [
+          "screen protector",
+          "tempered glass"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "screen protector"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 2999
+      }
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": {
+        "field": "title",
+        "value": "travel size"
+      }
+    },
+    {
+      "task": {
+        "id": "818",
+        "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+        "terms": [
+          "screen protector",
+          "tempered glass"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "screen protector"
+      },
+      "edit": {
+        "field": "features",
+        "value": "samsung galaxy"
+      }
+    },
+    {
+      "task": {
+        "id": "535",
+        "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "monocular"
+      },
+      "edit": {
+        "field": "description",
+        "value": "high power"
+      }
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": {
+        "field": "description",
+        "value": "tongue scraper"
+      }
+    },
+    {
+      "task": {
+        "id": "509",
+        "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+        "terms": [
+          "bookcase",
+          "steel frame"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "bookcase"
+      },
+      "edit": {
+        "field": "description",
+        "value": "tempered glass"
+      }
+    },
+    {
+      "task": {
+        "id": "535",
+        "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "monocular"
+      },
+      "edit": {
+        "field": "option",
+        "key": "color",
+        "value": "black"
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "title",
+        "value": "sugar free"
+      }
+    },
+    {
+      "task": {
+        "id": "818",
+        "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+        "terms": [
+          "screen protector",
+          "tempered glass"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "screen protector"
+      },
+      "edit": {
+        "field": "description",
+        "value": "samsung galaxy"
+      }
+    },
+    {
+      "task": {
+        "id": "509",
+        "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+        "terms": [
+          "bookcase",
+          "steel frame"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "bookcase"
+      },
+      "edit": {
+        "field": "option",
+        "key": "size",
+        "value": "3-layer"
+      }
+    },
+    {
+      "task": {
+        "id": "535",
+        "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "monocular"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 8092
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 2697
+      }
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": {
+        "field": "title",
+        "value": "tongue scraper"
+      }
+    },
+    {
+      "task": {
+        "id": "818",
+        "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+        "terms": [
+          "screen protector",
+          "tempered glass"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "screen protector"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 1097
+      }
+    },
+    {
+      "task": {
+        "id": "509",
+        "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+        "terms": [
+          "bookcase",
+          "steel frame"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "bookcase"
+      },
+      "edit": {
+        "field": "description",
+        "value": "coated steel"
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 2549
+      }
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": {
+        "field": "max_cents",
+        "value": 695
+      }
+    },
+    {
+      "task": {
+        "id": "509",
+        "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+        "terms": [
+          "bookcase",
+          "steel frame"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "bookcase"
+      },
+      "edit": {
+        "field": "option",
+        "key": "color",
+        "value": "black"
+      }
+    },
+    {
+      "task": {
+        "id": "535",
+        "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "monocular"
+      },
+      "edit": {
+        "field": "features",
+        "value": "water resistant"
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "features",
+        "value": "healthy snack"
+      }
+    },
+    {
+      "task": {
+        "id": "724",
+        "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+        "terms": [
+          "tongue cleaner",
+          "stainless steel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tongue"
+      },
+      "edit": {
+        "field": "features",
+        "value": "eco friendly"
+      }
+    },
+    {
+      "task": {
+        "id": "818",
+        "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+        "terms": [
+          "screen protector",
+          "tempered glass"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "screen protector"
+      },
+      "edit": {
+        "field": "features",
+        "value": "lens protector"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "509",
+      "original": "i am interested in a bookcase that has a steel frame, and price lower than 250.00 dollars",
+      "terms": [
+        "bookcase",
+        "steel frame"
+      ],
+      "below": 25000,
+      "category": "garden",
+      "title": "bookcase"
+    },
+    {
+      "id": "535",
+      "original": "i would like a a monocular for bird watching, and price lower than 110.00 dollars",
+      "terms": [
+        "monocular",
+        "bird watching"
+      ],
+      "below": 11000,
+      "category": "electronics",
+      "title": "monocular"
+    },
+    {
+      "id": "673",
+      "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+      "terms": [
+        "sardines",
+        "wild caught"
+      ],
+      "below": 3000,
+      "category": "grocery",
+      "title": "sardines"
+    },
+    {
+      "id": "724",
+      "original": "i am looking for a stainless steel tongue cleaner, and price lower than 40.00 dollars",
+      "terms": [
+        "tongue cleaner",
+        "stainless steel"
+      ],
+      "below": 4000,
+      "category": "beauty",
+      "title": "tongue"
+    },
+    {
+      "id": "818",
+      "original": "i want a screen protector made with tempered glass, and price lower than 30.00 dollars",
+      "terms": [
+        "screen protector",
+        "tempered glass"
+      ],
+      "below": 3000,
+      "category": "electronics",
+      "title": "screen protector"
+    }
+  ],
+  "arms": {
+    "Seed": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Redundant": [
+      {
+        "field": "max_cents",
+        "value": 24999
+      },
+      {
+        "field": "max_cents",
+        "value": 10999
+      },
+      {
+        "field": "max_cents",
+        "value": 2999
+      },
+      {
+        "field": "max_cents",
+        "value": 3999
+      },
+      {
+        "field": "max_cents",
+        "value": 2999
+      }
+    ],
+    "Text-only": [
+      null,
+      null,
+      null,
+      {
+        "field": "title",
+        "value": "travel size"
+      },
+      {
+        "field": "features",
+        "value": "samsung galaxy"
+      }
+    ],
+    "Outcome-only": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Free-edit": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "TGTE w/o rules": [
+      null,
+      {
+        "field": "description",
+        "value": "high power"
+      },
+      null,
+      {
+        "field": "description",
+        "value": "tongue scraper"
+      },
+      null
+    ],
+    "random": [
+      {
+        "field": "description",
+        "value": "tempered glass"
+      },
+      {
+        "field": "option",
+        "key": "color",
+        "value": "black"
+      },
+      {
+        "field": "title",
+        "value": "sugar free"
+      },
+      {
+        "field": "title",
+        "value": "travel size"
+      },
+      {
+        "field": "description",
+        "value": "samsung galaxy"
+      }
+    ],
+    "outcome-only": [
+      {
+        "field": "option",
+        "key": "size",
+        "value": "3-layer"
+      },
+      {
+        "field": "max_cents",
+        "value": 8092
+      },
+      {
+        "field": "max_cents",
+        "value": 2697
+      },
+      {
+        "field": "title",
+        "value": "tongue scraper"
+      },
+      {
+        "field": "max_cents",
+        "value": 1097
+      }
+    ],
+    "trajectory": [
+      {
+        "field": "description",
+        "value": "coated steel"
+      },
+      {
+        "field": "max_cents",
+        "value": 8092
+      },
+      {
+        "field": "max_cents",
+        "value": 2549
+      },
+      {
+        "field": "max_cents",
+        "value": 695
+      },
+      {
+        "field": "max_cents",
+        "value": 1097
+      }
+    ],
+    "decision-evidence": [
+      {
+        "field": "option",
+        "key": "color",
+        "value": "black"
+      },
+      {
+        "field": "features",
+        "value": "water resistant"
+      },
+      {
+        "field": "features",
+        "value": "healthy snack"
+      },
+      {
+        "field": "features",
+        "value": "eco friendly"
+      },
+      {
+        "field": "features",
+        "value": "lens protector"
+      }
+    ]
+  },
+  "selection": {
+    "Text-only": [
+      [
+        {
+          "index": 14,
+          "edit": {
+            "field": "description",
+            "value": "coated steel"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 7,
+          "edit": {
+            "field": "max_cents",
+            "value": 20900
+          },
+          "q": 0.0,
+          "valid": false,
+          "parent": 0,
+          "child": null,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 10,
+          "edit": {
+            "field": "max_cents",
+            "value": 8999
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        },
+        {
+          "index": 1,
+          "edit": {
+            "field": "features",
+            "value": "water resistant"
+          },
+          "q": 0.875,
+          "valid": true,
+          "parent": 8,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 14,
+          "edit": {
+            "field": "max_cents",
+            "value": 2697
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 6,
+          "keep": false
+        },
+        {
+          "index": 12,
+          "edit": {
+            "field": "features",
+            "value": "high protein"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 10,
+          "edit": {
+            "field": "title",
+            "value": "travel size"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": 2,
+          "keep": true
+        },
+        {
+          "index": 14,
+          "edit": {
+            "field": "features",
+            "value": "double sided"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 4,
+          "edit": {
+            "field": "title",
+            "value": "samsung galaxy"
+          },
+          "q": 0.14285714285714285,
+          "valid": true,
+          "parent": 7,
+          "child": 7,
+          "keep": false
+        },
+        {
+          "index": 11,
+          "edit": {
+            "field": "features",
+            "value": "samsung galaxy"
+          },
+          "q": 0.14285714285714285,
+          "valid": true,
+          "parent": 7,
+          "child": 1,
+          "keep": true
+        }
+      ]
+    ],
+    "Outcome-only": [
+      [
+        {
+          "index": 11,
+          "edit": {
+            "field": "max_cents",
+            "value": 12517
+          },
+          "q": 0.0,
+          "valid": false,
+          "parent": 0,
+          "child": null,
+          "keep": false
+        },
+        {
+          "index": 7,
+          "edit": {
+            "field": "max_cents",
+            "value": 20900
+          },
+          "q": 0.0,
+          "valid": false,
+          "parent": 0,
+          "child": null,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 10,
+          "edit": {
+            "field": "max_cents",
+            "value": 8999
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        },
+        {
+          "index": 17,
+          "edit": {
+            "field": "description",
+            "value": "high definition"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 12,
+          "edit": {
+            "field": "features",
+            "value": "high protein"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 14,
+          "edit": {
+            "field": "max_cents",
+            "value": 2697
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 6,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 4,
+          "edit": {
+            "field": "max_cents",
+            "value": 695
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        },
+        {
+          "index": 3,
+          "edit": {
+            "field": "max_cents",
+            "value": 1269
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 13,
+          "edit": {
+            "field": "max_cents",
+            "value": 1097
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": 5,
+          "keep": false
+        },
+        {
+          "index": 10,
+          "edit": {
+            "field": "option",
+            "key": "color",
+            "value": "black"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": 0,
+          "keep": false
+        }
+      ]
+    ],
+    "Free-edit": [
+      [
+        {
+          "index": 14,
+          "edit": {
+            "field": "description",
+            "value": "coated steel"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 28,
+          "edit": {
+            "field": "max_cents",
+            "value": 5699
+          },
+          "q": 0.0,
+          "valid": false,
+          "parent": 0,
+          "child": null,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 10,
+          "edit": {
+            "field": "max_cents",
+            "value": 8999
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        },
+        {
+          "index": 0,
+          "edit": {
+            "field": "title",
+            "value": "high power"
+          },
+          "q": 0.875,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 7,
+          "edit": {
+            "field": "option",
+            "key": "flavor name",
+            "value": "extra virgin olive oil"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 4,
+          "keep": false
+        },
+        {
+          "index": 16,
+          "edit": {
+            "field": "title",
+            "value": "olive oil"
+          },
+          "q": 0.0,
+          "valid": false,
+          "parent": 6,
+          "child": null,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 14,
+          "edit": {
+            "field": "features",
+            "value": "double sided"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 20,
+          "edit": {
+            "field": "max_cents",
+            "value": 222
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 8,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 13,
+          "edit": {
+            "field": "max_cents",
+            "value": 1097
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": 5,
+          "keep": false
+        },
+        {
+          "index": 22,
+          "edit": {
+            "field": "features",
+            "value": "high definition"
+          },
+          "q": 0.14285714285714285,
+          "valid": true,
+          "parent": 7,
+          "child": 0,
+          "keep": false
+        }
+      ]
+    ],
+    "TGTE w/o rules": [
+      [
+        {
+          "index": 20,
+          "edit": {
+            "field": "option",
+            "key": "color",
+            "value": "black"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 23,
+          "edit": {
+            "field": "option",
+            "key": "color",
+            "value": "brown"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 5,
+          "edit": {
+            "field": "description",
+            "value": "high power"
+          },
+          "q": 0.875,
+          "valid": true,
+          "parent": 8,
+          "child": 1,
+          "keep": true
+        },
+        {
+          "index": 17,
+          "edit": {
+            "field": "description",
+            "value": "high definition"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 12,
+          "edit": {
+            "field": "features",
+            "value": "high protein"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 4,
+          "edit": {
+            "field": "features",
+            "value": "healthy snack"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 9,
+          "edit": {
+            "field": "description",
+            "value": "tongue scraper"
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 1,
+          "keep": true
+        },
+        {
+          "index": 23,
+          "edit": {
+            "field": "features",
+            "value": "tongue scraper"
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": 0,
+          "keep": false
+        }
+      ],
+      [
+        {
+          "index": 6,
+          "edit": {
+            "field": "features",
+            "value": "lens protector"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": 0,
+          "keep": false
+        },
+        {
+          "index": 12,
+          "edit": {
+            "field": "description",
+            "value": "lens protector"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": 0,
+          "keep": false
+        }
+      ]
+    ],
+    "random": [
+      [
+        {
+          "index": 24,
+          "edit": {
+            "field": "description",
+            "value": "tempered glass"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 4,
+          "edit": {
+            "field": "option",
+            "key": "color",
+            "value": "black"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 21,
+          "edit": {
+            "field": "title",
+            "value": "sugar free"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 10,
+          "edit": {
+            "field": "title",
+            "value": "travel size"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 17,
+          "edit": {
+            "field": "description",
+            "value": "samsung galaxy"
+          },
+          "q": 0.14285714285714285,
+          "valid": true,
+          "parent": 7,
+          "child": null,
+          "keep": true
+        }
+      ]
+    ],
+    "outcome-only": [
+      [
+        {
+          "index": 22,
+          "edit": {
+            "field": "option",
+            "key": "size",
+            "value": "3-layer"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 7,
+          "edit": {
+            "field": "max_cents",
+            "value": 8092
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 14,
+          "edit": {
+            "field": "max_cents",
+            "value": 2697
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 21,
+          "edit": {
+            "field": "title",
+            "value": "tongue scraper"
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 13,
+          "edit": {
+            "field": "max_cents",
+            "value": 1097
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": null,
+          "keep": true
+        }
+      ]
+    ],
+    "trajectory": [
+      [
+        {
+          "index": 14,
+          "edit": {
+            "field": "description",
+            "value": "coated steel"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 7,
+          "edit": {
+            "field": "max_cents",
+            "value": 8092
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 26,
+          "edit": {
+            "field": "max_cents",
+            "value": 2549
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 4,
+          "edit": {
+            "field": "max_cents",
+            "value": 695
+          },
+          "q": 0.125,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 13,
+          "edit": {
+            "field": "max_cents",
+            "value": 1097
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": null,
+          "keep": true
+        }
+      ]
+    ],
+    "decision-evidence": [
+      [
+        {
+          "index": 20,
+          "edit": {
+            "field": "option",
+            "key": "color",
+            "value": "black"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 0,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 1,
+          "edit": {
+            "field": "features",
+            "value": "water resistant"
+          },
+          "q": 0.875,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 4,
+          "edit": {
+            "field": "features",
+            "value": "healthy snack"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 6,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 5,
+          "edit": {
+            "field": "features",
+            "value": "eco friendly"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 8,
+          "child": null,
+          "keep": true
+        }
+      ],
+      [
+        {
+          "index": 6,
+          "edit": {
+            "field": "features",
+            "value": "lens protector"
+          },
+          "q": 1.0,
+          "valid": true,
+          "parent": 7,
+          "child": null,
+          "keep": true
+        }
+      ]
+    ]
+  },
+  "n": 8,
+  "m": 4,
+  "sha256": "e4d10f54b3ecca652a2256824cbc564f675c31795b8e1f43d75f312fb09951bc"
+}

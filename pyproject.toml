@@ -1,7 +1,7 @@
 [project]
 name = "trajectory-guided-task-evolution"
 version = "0.1.0"
-description = "Replay-verified task starts for online multi-turn GRPO"
+description = "WebShop task evolution with frozen Qwen3 and LoRA baselines"
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]

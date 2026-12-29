@@ -1,0 +1,481 @@
+model,id,category,arm,edit,wins,n,timeouts
+4b,6550,beauty,Seed,,4,8,4
+4b,11832,beauty,Seed,,0,8,8
+4b,1733,beauty,Seed,,0,8,8
+4b,11401,beauty,Seed,,0,8,8
+4b,5752,beauty,Seed,,0,8,8
+4b,7802,beauty,Seed,,1,8,7
+4b,11466,beauty,Seed,,0,8,8
+4b,1682,beauty,Seed,,0,8,8
+4b,2642,beauty,Seed,,0,8,8
+4b,2926,beauty,Seed,,2,8,6
+4b,7307,beauty,Seed,,0,8,8
+4b,4221,beauty,Seed,,2,8,6
+4b,10214,electronics,Seed,,1,8,7
+4b,8536,electronics,Seed,,0,8,8
+4b,10914,electronics,Seed,,0,8,8
+4b,2418,electronics,Seed,,0,8,8
+4b,5478,electronics,Seed,,0,8,8
+4b,7951,electronics,Seed,,6,8,2
+4b,2354,electronics,Seed,,0,8,8
+4b,6619,electronics,Seed,,0,8,8
+4b,8121,electronics,Seed,,0,8,8
+4b,4548,electronics,Seed,,0,8,8
+4b,11025,electronics,Seed,,1,8,7
+4b,8892,electronics,Seed,,0,8,8
+4b,4866,grocery,Seed,,0,8,8
+4b,4466,grocery,Seed,,3,8,5
+4b,2493,grocery,Seed,,8,8,0
+4b,9070,grocery,Seed,,0,8,8
+4b,9517,grocery,Seed,,1,8,7
+4b,7651,grocery,Seed,,6,8,2
+4b,8938,grocery,Seed,,0,8,8
+4b,1773,grocery,Seed,,0,8,8
+4b,8407,grocery,Seed,,0,8,8
+4b,9714,grocery,Seed,,0,8,2
+4b,2697,grocery,Seed,,0,8,5
+4b,2775,grocery,Seed,,2,8,6
+4b,11202,garden,Seed,,0,8,0
+4b,8256,garden,Seed,,1,8,5
+4b,11899,garden,Seed,,0,8,8
+4b,1610,garden,Seed,,0,8,8
+4b,3517,garden,Seed,,0,8,8
+4b,11496,garden,Seed,,2,8,6
+4b,12026,garden,Seed,,1,8,7
+4b,3419,garden,Seed,,0,8,0
+4b,3475,garden,Seed,,2,8,6
+4b,8928,garden,Seed,,8,8,0
+4b,10589,garden,Seed,,8,8,0
+4b,1318,garden,Seed,,1,8,7
+4b,10234,fashion,Seed,,8,8,0
+4b,1793,fashion,Seed,,0,8,8
+4b,12081,fashion,Seed,,7,8,1
+4b,8664,fashion,Seed,,8,8,0
+4b,10187,fashion,Seed,,0,8,7
+4b,3739,fashion,Seed,,2,8,6
+4b,4157,fashion,Seed,,5,8,3
+4b,11997,fashion,Seed,,0,8,8
+4b,5900,fashion,Seed,,0,8,8
+4b,9936,fashion,Seed,,0,8,8
+4b,11098,fashion,Seed,,7,8,1
+4b,10856,fashion,Seed,,8,8,0
+4b,6550,beauty,Redundant,The listed price must be at most $39.99.,4,8,4
+4b,11832,beauty,Redundant,The listed price must be at most $29.99.,0,8,8
+4b,1733,beauty,Redundant,The listed price must be at most $129.99.,7,8,1
+4b,11401,beauty,Redundant,The listed price must be at most $119.99.,0,8,8
+4b,5752,beauty,Redundant,The listed price must be at most $69.99.,0,8,8
+4b,7802,beauty,Redundant,The listed price must be at most $39.99.,3,8,5
+4b,11466,beauty,Redundant,The listed price must be at most $99.99.,0,8,8
+4b,1682,beauty,Redundant,The listed price must be at most $59.99.,0,8,8
+4b,2642,beauty,Redundant,The listed price must be at most $39.99.,0,8,8
+4b,2926,beauty,Redundant,The listed price must be at most $129.99.,6,8,2
+4b,7307,beauty,Redundant,The listed price must be at most $39.99.,0,8,8
+4b,4221,beauty,Redundant,The listed price must be at most $59.99.,2,8,6
+4b,10214,electronics,Redundant,The listed price must be at most $139.99.,0,8,8
+4b,8536,electronics,Redundant,The listed price must be at most $779.99.,0,8,7
+4b,10914,electronics,Redundant,The listed price must be at most $59.99.,0,8,8
+4b,2418,electronics,Redundant,The listed price must be at most $149.99.,0,8,8
+4b,5478,electronics,Redundant,The listed price must be at most $69.99.,0,8,8
+4b,7951,electronics,Redundant,The listed price must be at most $129.99.,8,8,0
+4b,2354,electronics,Redundant,The listed price must be at most $629.99.,0,8,8
+4b,6619,electronics,Redundant,The listed price must be at most $169.99.,0,8,8
+4b,8121,electronics,Redundant,The listed price must be at most $39.99.,0,8,8
+4b,4548,electronics,Redundant,The listed price must be at most $199.99.,2,8,6
+4b,11025,electronics,Redundant,The listed price must be at most $49.99.,1,8,7
+4b,8892,electronics,Redundant,The listed price must be at most $149.99.,0,8,8
+4b,4866,grocery,Redundant,The listed price must be at most $139.99.,0,8,8
+4b,4466,grocery,Redundant,The listed price must be at most $49.99.,6,8,2
+4b,2493,grocery,Redundant,The listed price must be at most $139.99.,6,8,2
+4b,9070,grocery,Redundant,The listed price must be at most $29.99.,0,8,8
+4b,9517,grocery,Redundant,The listed price must be at most $49.99.,0,8,8
+4b,7651,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+4b,8938,grocery,Redundant,The listed price must be at most $49.99.,0,8,8
+4b,1773,grocery,Redundant,The listed price must be at most $139.99.,0,8,8
+4b,8407,grocery,Redundant,The listed price must be at most $139.99.,0,8,8
+4b,9714,grocery,Redundant,The listed price must be at most $69.99.,0,8,5
+4b,2697,grocery,Redundant,The listed price must be at most $59.99.,0,8,7
+4b,2775,grocery,Redundant,The listed price must be at most $59.99.,6,8,2
+4b,11202,garden,Redundant,The listed price must be at most $119.99.,0,8,0
+4b,8256,garden,Redundant,The listed price must be at most $39.99.,0,8,7
+4b,11899,garden,Redundant,The listed price must be at most $479.99.,0,8,8
+4b,1610,garden,Redundant,The listed price must be at most $179.99.,0,8,8
+4b,3517,garden,Redundant,The listed price must be at most $79.99.,0,8,8
+4b,11496,garden,Redundant,The listed price must be at most $449.99.,0,8,4
+4b,12026,garden,Redundant,The listed price must be at most $239.99.,4,8,4
+4b,3419,garden,Redundant,The listed price must be at most $309.99.,8,8,0
+4b,3475,garden,Redundant,The listed price must be at most $129.99.,8,8,0
+4b,8928,garden,Redundant,The listed price must be at most $89.99.,8,8,0
+4b,10589,garden,Redundant,The listed price must be at most $249.99.,7,8,1
+4b,1318,garden,Redundant,The listed price must be at most $119.99.,0,8,8
+4b,10234,fashion,Redundant,The listed price must be at most $59.99.,8,8,0
+4b,1793,fashion,Redundant,The listed price must be at most $49.99.,0,8,8
+4b,12081,fashion,Redundant,The listed price must be at most $39.99.,6,8,2
+4b,8664,fashion,Redundant,The listed price must be at most $99.99.,8,8,0
+4b,10187,fashion,Redundant,The listed price must be at most $69.99.,5,8,3
+4b,3739,fashion,Redundant,The listed price must be at most $59.99.,0,8,8
+4b,4157,fashion,Redundant,The listed price must be at most $179.99.,3,8,5
+4b,11997,fashion,Redundant,The listed price must be at most $29.99.,0,8,8
+4b,5900,fashion,Redundant,The listed price must be at most $39.99.,0,8,8
+4b,9936,fashion,Redundant,The listed price must be at most $49.99.,0,8,8
+4b,11098,fashion,Redundant,The listed price must be at most $79.99.,2,8,6
+4b,10856,fashion,Redundant,The listed price must be at most $49.99.,7,8,1
+4b-lora,6550,beauty,Seed,,8,8,0
+4b-lora,11832,beauty,Seed,,8,8,0
+4b-lora,1733,beauty,Seed,,8,8,0
+4b-lora,11401,beauty,Seed,,8,8,0
+4b-lora,5752,beauty,Seed,,8,8,0
+4b-lora,7802,beauty,Seed,,8,8,0
+4b-lora,11466,beauty,Seed,,7,8,1
+4b-lora,1682,beauty,Seed,,8,8,0
+4b-lora,2642,beauty,Seed,,0,8,1
+4b-lora,2926,beauty,Seed,,8,8,0
+4b-lora,7307,beauty,Seed,,0,8,0
+4b-lora,4221,beauty,Seed,,8,8,0
+4b-lora,10214,electronics,Seed,,8,8,0
+4b-lora,8536,electronics,Seed,,1,8,1
+4b-lora,10914,electronics,Seed,,2,8,6
+4b-lora,2418,electronics,Seed,,8,8,0
+4b-lora,5478,electronics,Seed,,7,8,1
+4b-lora,7951,electronics,Seed,,8,8,0
+4b-lora,2354,electronics,Seed,,6,8,2
+4b-lora,6619,electronics,Seed,,5,8,3
+4b-lora,8121,electronics,Seed,,8,8,0
+4b-lora,4548,electronics,Seed,,8,8,0
+4b-lora,11025,electronics,Seed,,8,8,0
+4b-lora,8892,electronics,Seed,,8,8,0
+4b-lora,4866,grocery,Seed,,7,8,1
+4b-lora,4466,grocery,Seed,,8,8,0
+4b-lora,2493,grocery,Seed,,8,8,0
+4b-lora,9070,grocery,Seed,,8,8,0
+4b-lora,9517,grocery,Seed,,8,8,0
+4b-lora,7651,grocery,Seed,,8,8,0
+4b-lora,8938,grocery,Seed,,8,8,0
+4b-lora,1773,grocery,Seed,,6,8,2
+4b-lora,8407,grocery,Seed,,8,8,0
+4b-lora,9714,grocery,Seed,,1,8,1
+4b-lora,2697,grocery,Seed,,2,8,0
+4b-lora,2775,grocery,Seed,,4,8,2
+4b-lora,11202,garden,Seed,,0,8,0
+4b-lora,8256,garden,Seed,,3,8,0
+4b-lora,11899,garden,Seed,,8,8,0
+4b-lora,1610,garden,Seed,,8,8,0
+4b-lora,3517,garden,Seed,,0,8,0
+4b-lora,11496,garden,Seed,,8,8,0
+4b-lora,12026,garden,Seed,,8,8,0
+4b-lora,3419,garden,Seed,,0,8,0
+4b-lora,3475,garden,Seed,,4,8,0
+4b-lora,8928,garden,Seed,,7,8,1
+4b-lora,10589,garden,Seed,,8,8,0
+4b-lora,1318,garden,Seed,,8,8,0
+4b-lora,10234,fashion,Seed,,8,8,0
+4b-lora,1793,fashion,Seed,,8,8,0
+4b-lora,12081,fashion,Seed,,8,8,0
+4b-lora,8664,fashion,Seed,,8,8,0
+4b-lora,10187,fashion,Seed,,0,8,8
+4b-lora,3739,fashion,Seed,,1,8,1
+4b-lora,4157,fashion,Seed,,7,8,1
+4b-lora,11997,fashion,Seed,,7,8,1
+4b-lora,5900,fashion,Seed,,2,8,6
+4b-lora,9936,fashion,Seed,,0,8,8
+4b-lora,11098,fashion,Seed,,8,8,0
+4b-lora,10856,fashion,Seed,,8,8,0
+4b-lora,6550,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+4b-lora,11832,beauty,Redundant,The listed price must be at most $29.99.,8,8,0
+4b-lora,1733,beauty,Redundant,The listed price must be at most $129.99.,8,8,0
+4b-lora,11401,beauty,Redundant,The listed price must be at most $119.99.,8,8,0
+4b-lora,5752,beauty,Redundant,The listed price must be at most $69.99.,7,8,1
+4b-lora,7802,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+4b-lora,11466,beauty,Redundant,The listed price must be at most $99.99.,8,8,0
+4b-lora,1682,beauty,Redundant,The listed price must be at most $59.99.,8,8,0
+4b-lora,2642,beauty,Redundant,The listed price must be at most $39.99.,0,8,6
+4b-lora,2926,beauty,Redundant,The listed price must be at most $129.99.,8,8,0
+4b-lora,7307,beauty,Redundant,The listed price must be at most $39.99.,0,8,0
+4b-lora,4221,beauty,Redundant,The listed price must be at most $59.99.,8,8,0
+4b-lora,10214,electronics,Redundant,The listed price must be at most $139.99.,8,8,0
+4b-lora,8536,electronics,Redundant,The listed price must be at most $779.99.,2,8,3
+4b-lora,10914,electronics,Redundant,The listed price must be at most $59.99.,0,8,0
+4b-lora,2418,electronics,Redundant,The listed price must be at most $149.99.,8,8,0
+4b-lora,5478,electronics,Redundant,The listed price must be at most $69.99.,8,8,0
+4b-lora,7951,electronics,Redundant,The listed price must be at most $129.99.,8,8,0
+4b-lora,2354,electronics,Redundant,The listed price must be at most $629.99.,8,8,0
+4b-lora,6619,electronics,Redundant,The listed price must be at most $169.99.,6,8,2
+4b-lora,8121,electronics,Redundant,The listed price must be at most $39.99.,8,8,0
+4b-lora,4548,electronics,Redundant,The listed price must be at most $199.99.,8,8,0
+4b-lora,11025,electronics,Redundant,The listed price must be at most $49.99.,8,8,0
+4b-lora,8892,electronics,Redundant,The listed price must be at most $149.99.,8,8,0
+4b-lora,4866,grocery,Redundant,The listed price must be at most $139.99.,7,8,0
+4b-lora,4466,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+4b-lora,2493,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+4b-lora,9070,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+4b-lora,9517,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+4b-lora,7651,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+4b-lora,8938,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+4b-lora,1773,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+4b-lora,8407,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+4b-lora,9714,grocery,Redundant,The listed price must be at most $69.99.,1,8,0
+4b-lora,2697,grocery,Redundant,The listed price must be at most $59.99.,4,8,0
+4b-lora,2775,grocery,Redundant,The listed price must be at most $59.99.,8,8,0
+4b-lora,11202,garden,Redundant,The listed price must be at most $119.99.,0,8,0
+4b-lora,8256,garden,Redundant,The listed price must be at most $39.99.,3,8,0
+4b-lora,11899,garden,Redundant,The listed price must be at most $479.99.,8,8,0
+4b-lora,1610,garden,Redundant,The listed price must be at most $179.99.,8,8,0
+4b-lora,3517,garden,Redundant,The listed price must be at most $79.99.,0,8,0
+4b-lora,11496,garden,Redundant,The listed price must be at most $449.99.,0,8,0
+4b-lora,12026,garden,Redundant,The listed price must be at most $239.99.,8,8,0
+4b-lora,3419,garden,Redundant,The listed price must be at most $309.99.,8,8,0
+4b-lora,3475,garden,Redundant,The listed price must be at most $129.99.,8,8,0
+4b-lora,8928,garden,Redundant,The listed price must be at most $89.99.,8,8,0
+4b-lora,10589,garden,Redundant,The listed price must be at most $249.99.,8,8,0
+4b-lora,1318,garden,Redundant,The listed price must be at most $119.99.,8,8,0
+4b-lora,10234,fashion,Redundant,The listed price must be at most $59.99.,8,8,0
+4b-lora,1793,fashion,Redundant,The listed price must be at most $49.99.,4,8,0
+4b-lora,12081,fashion,Redundant,The listed price must be at most $39.99.,8,8,0
+4b-lora,8664,fashion,Redundant,The listed price must be at most $99.99.,8,8,0
+4b-lora,10187,fashion,Redundant,The listed price must be at most $69.99.,1,8,7
+4b-lora,3739,fashion,Redundant,The listed price must be at most $59.99.,0,8,0
+4b-lora,4157,fashion,Redundant,The listed price must be at most $179.99.,3,8,5
+4b-lora,11997,fashion,Redundant,The listed price must be at most $29.99.,8,8,0
+4b-lora,5900,fashion,Redundant,The listed price must be at most $39.99.,1,8,7
+4b-lora,9936,fashion,Redundant,The listed price must be at most $49.99.,0,8,8
+4b-lora,11098,fashion,Redundant,The listed price must be at most $79.99.,8,8,0
+4b-lora,10856,fashion,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,6550,beauty,Seed,,8,8,0
+8b,11832,beauty,Seed,,8,8,0
+8b,1733,beauty,Seed,,8,8,0
+8b,11401,beauty,Seed,,2,8,0
+8b,5752,beauty,Seed,,8,8,0
+8b,7802,beauty,Seed,,8,8,0
+8b,11466,beauty,Seed,,5,8,0
+8b,1682,beauty,Seed,,8,8,0
+8b,2642,beauty,Seed,,8,8,0
+8b,2926,beauty,Seed,,8,8,0
+8b,7307,beauty,Seed,,0,8,0
+8b,4221,beauty,Seed,,8,8,0
+8b,10214,electronics,Seed,,8,8,0
+8b,8536,electronics,Seed,,0,8,0
+8b,10914,electronics,Seed,,8,8,0
+8b,2418,electronics,Seed,,8,8,0
+8b,5478,electronics,Seed,,8,8,0
+8b,7951,electronics,Seed,,4,8,4
+8b,2354,electronics,Seed,,8,8,0
+8b,6619,electronics,Seed,,8,8,0
+8b,8121,electronics,Seed,,7,8,1
+8b,4548,electronics,Seed,,8,8,0
+8b,11025,electronics,Seed,,8,8,0
+8b,8892,electronics,Seed,,0,8,8
+8b,4866,grocery,Seed,,8,8,0
+8b,4466,grocery,Seed,,5,8,3
+8b,2493,grocery,Seed,,1,8,7
+8b,9070,grocery,Seed,,7,8,0
+8b,9517,grocery,Seed,,8,8,0
+8b,7651,grocery,Seed,,8,8,0
+8b,8938,grocery,Seed,,8,8,0
+8b,1773,grocery,Seed,,8,8,0
+8b,8407,grocery,Seed,,2,8,6
+8b,9714,grocery,Seed,,0,8,0
+8b,2697,grocery,Seed,,8,8,0
+8b,2775,grocery,Seed,,8,8,0
+8b,11202,garden,Seed,,0,8,0
+8b,8256,garden,Seed,,7,8,1
+8b,11899,garden,Seed,,8,8,0
+8b,1610,garden,Seed,,8,8,0
+8b,3517,garden,Seed,,1,8,7
+8b,11496,garden,Seed,,2,8,0
+8b,12026,garden,Seed,,8,8,0
+8b,3419,garden,Seed,,2,8,0
+8b,3475,garden,Seed,,8,8,0
+8b,8928,garden,Seed,,8,8,0
+8b,10589,garden,Seed,,8,8,0
+8b,1318,garden,Seed,,0,8,8
+8b,10234,fashion,Seed,,0,8,8
+8b,1793,fashion,Seed,,8,8,0
+8b,12081,fashion,Seed,,4,8,4
+8b,8664,fashion,Seed,,8,8,0
+8b,10187,fashion,Seed,,0,8,8
+8b,3739,fashion,Seed,,8,8,0
+8b,4157,fashion,Seed,,8,8,0
+8b,11997,fashion,Seed,,8,8,0
+8b,5900,fashion,Seed,,6,8,2
+8b,9936,fashion,Seed,,8,8,0
+8b,11098,fashion,Seed,,7,8,1
+8b,10856,fashion,Seed,,8,8,0
+8b,6550,beauty,Redundant,The listed price must be at most $39.99.,0,8,8
+8b,11832,beauty,Redundant,The listed price must be at most $29.99.,8,8,0
+8b,1733,beauty,Redundant,The listed price must be at most $129.99.,8,8,0
+8b,11401,beauty,Redundant,The listed price must be at most $119.99.,2,8,0
+8b,5752,beauty,Redundant,The listed price must be at most $69.99.,2,8,6
+8b,7802,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+8b,11466,beauty,Redundant,The listed price must be at most $99.99.,8,8,0
+8b,1682,beauty,Redundant,The listed price must be at most $59.99.,8,8,0
+8b,2642,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+8b,2926,beauty,Redundant,The listed price must be at most $129.99.,8,8,0
+8b,7307,beauty,Redundant,The listed price must be at most $39.99.,0,8,0
+8b,4221,beauty,Redundant,The listed price must be at most $59.99.,8,8,0
+8b,10214,electronics,Redundant,The listed price must be at most $139.99.,8,8,0
+8b,8536,electronics,Redundant,The listed price must be at most $779.99.,0,8,0
+8b,10914,electronics,Redundant,The listed price must be at most $59.99.,0,8,0
+8b,2418,electronics,Redundant,The listed price must be at most $149.99.,8,8,0
+8b,5478,electronics,Redundant,The listed price must be at most $69.99.,7,8,1
+8b,7951,electronics,Redundant,The listed price must be at most $129.99.,4,8,4
+8b,2354,electronics,Redundant,The listed price must be at most $629.99.,8,8,0
+8b,6619,electronics,Redundant,The listed price must be at most $169.99.,6,8,1
+8b,8121,electronics,Redundant,The listed price must be at most $39.99.,8,8,0
+8b,4548,electronics,Redundant,The listed price must be at most $199.99.,8,8,0
+8b,11025,electronics,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,8892,electronics,Redundant,The listed price must be at most $149.99.,8,8,0
+8b,4866,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b,4466,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,2493,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b,9070,grocery,Redundant,The listed price must be at most $29.99.,7,8,0
+8b,9517,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,7651,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+8b,8938,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,1773,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b,8407,grocery,Redundant,The listed price must be at most $139.99.,2,8,6
+8b,9714,grocery,Redundant,The listed price must be at most $69.99.,0,8,0
+8b,2697,grocery,Redundant,The listed price must be at most $59.99.,8,8,0
+8b,2775,grocery,Redundant,The listed price must be at most $59.99.,8,8,0
+8b,11202,garden,Redundant,The listed price must be at most $119.99.,0,8,5
+8b,8256,garden,Redundant,The listed price must be at most $39.99.,8,8,0
+8b,11899,garden,Redundant,The listed price must be at most $479.99.,8,8,0
+8b,1610,garden,Redundant,The listed price must be at most $179.99.,8,8,0
+8b,3517,garden,Redundant,The listed price must be at most $79.99.,8,8,0
+8b,11496,garden,Redundant,The listed price must be at most $449.99.,1,8,0
+8b,12026,garden,Redundant,The listed price must be at most $239.99.,8,8,0
+8b,3419,garden,Redundant,The listed price must be at most $309.99.,8,8,0
+8b,3475,garden,Redundant,The listed price must be at most $129.99.,8,8,0
+8b,8928,garden,Redundant,The listed price must be at most $89.99.,8,8,0
+8b,10589,garden,Redundant,The listed price must be at most $249.99.,8,8,0
+8b,1318,garden,Redundant,The listed price must be at most $119.99.,8,8,0
+8b,10234,fashion,Redundant,The listed price must be at most $59.99.,8,8,0
+8b,1793,fashion,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,12081,fashion,Redundant,The listed price must be at most $39.99.,0,8,8
+8b,8664,fashion,Redundant,The listed price must be at most $99.99.,8,8,0
+8b,10187,fashion,Redundant,The listed price must be at most $69.99.,8,8,0
+8b,3739,fashion,Redundant,The listed price must be at most $59.99.,8,8,0
+8b,4157,fashion,Redundant,The listed price must be at most $179.99.,8,8,0
+8b,11997,fashion,Redundant,The listed price must be at most $29.99.,7,8,0
+8b,5900,fashion,Redundant,The listed price must be at most $39.99.,8,8,0
+8b,9936,fashion,Redundant,The listed price must be at most $49.99.,8,8,0
+8b,11098,fashion,Redundant,The listed price must be at most $79.99.,8,8,0
+8b,10856,fashion,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,6550,beauty,Seed,,6,8,2
+8b-lora,11832,beauty,Seed,,8,8,0
+8b-lora,1733,beauty,Seed,,8,8,0
+8b-lora,11401,beauty,Seed,,8,8,0
+8b-lora,5752,beauty,Seed,,8,8,0
+8b-lora,7802,beauty,Seed,,8,8,0
+8b-lora,11466,beauty,Seed,,8,8,0
+8b-lora,1682,beauty,Seed,,7,8,0
+8b-lora,2642,beauty,Seed,,8,8,0
+8b-lora,2926,beauty,Seed,,8,8,0
+8b-lora,7307,beauty,Seed,,0,8,0
+8b-lora,4221,beauty,Seed,,8,8,0
+8b-lora,10214,electronics,Seed,,7,8,1
+8b-lora,8536,electronics,Seed,,1,8,0
+8b-lora,10914,electronics,Seed,,3,8,5
+8b-lora,2418,electronics,Seed,,8,8,0
+8b-lora,5478,electronics,Seed,,8,8,0
+8b-lora,7951,electronics,Seed,,8,8,0
+8b-lora,2354,electronics,Seed,,8,8,0
+8b-lora,6619,electronics,Seed,,8,8,0
+8b-lora,8121,electronics,Seed,,8,8,0
+8b-lora,4548,electronics,Seed,,8,8,0
+8b-lora,11025,electronics,Seed,,8,8,0
+8b-lora,8892,electronics,Seed,,8,8,0
+8b-lora,4866,grocery,Seed,,8,8,0
+8b-lora,4466,grocery,Seed,,8,8,0
+8b-lora,2493,grocery,Seed,,8,8,0
+8b-lora,9070,grocery,Seed,,8,8,0
+8b-lora,9517,grocery,Seed,,8,8,0
+8b-lora,7651,grocery,Seed,,8,8,0
+8b-lora,8938,grocery,Seed,,8,8,0
+8b-lora,1773,grocery,Seed,,8,8,0
+8b-lora,8407,grocery,Seed,,8,8,0
+8b-lora,9714,grocery,Seed,,0,8,0
+8b-lora,2697,grocery,Seed,,8,8,0
+8b-lora,2775,grocery,Seed,,8,8,0
+8b-lora,11202,garden,Seed,,0,8,0
+8b-lora,8256,garden,Seed,,8,8,0
+8b-lora,11899,garden,Seed,,8,8,0
+8b-lora,1610,garden,Seed,,8,8,0
+8b-lora,3517,garden,Seed,,8,8,0
+8b-lora,11496,garden,Seed,,0,8,0
+8b-lora,12026,garden,Seed,,8,8,0
+8b-lora,3419,garden,Seed,,2,8,0
+8b-lora,3475,garden,Seed,,6,8,2
+8b-lora,8928,garden,Seed,,8,8,0
+8b-lora,10589,garden,Seed,,6,8,2
+8b-lora,1318,garden,Seed,,1,8,7
+8b-lora,10234,fashion,Seed,,2,8,6
+8b-lora,1793,fashion,Seed,,8,8,0
+8b-lora,12081,fashion,Seed,,4,8,4
+8b-lora,8664,fashion,Seed,,8,8,0
+8b-lora,10187,fashion,Seed,,2,8,6
+8b-lora,3739,fashion,Seed,,8,8,0
+8b-lora,4157,fashion,Seed,,6,8,2
+8b-lora,11997,fashion,Seed,,8,8,0
+8b-lora,5900,fashion,Seed,,8,8,0
+8b-lora,9936,fashion,Seed,,8,8,0
+8b-lora,11098,fashion,Seed,,7,8,1
+8b-lora,10856,fashion,Seed,,8,8,0
+8b-lora,6550,beauty,Redundant,The listed price must be at most $39.99.,6,8,2
+8b-lora,11832,beauty,Redundant,The listed price must be at most $29.99.,8,8,0
+8b-lora,1733,beauty,Redundant,The listed price must be at most $129.99.,8,8,0
+8b-lora,11401,beauty,Redundant,The listed price must be at most $119.99.,2,8,0
+8b-lora,5752,beauty,Redundant,The listed price must be at most $69.99.,7,8,1
+8b-lora,7802,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+8b-lora,11466,beauty,Redundant,The listed price must be at most $99.99.,8,8,0
+8b-lora,1682,beauty,Redundant,The listed price must be at most $59.99.,8,8,0
+8b-lora,2642,beauty,Redundant,The listed price must be at most $39.99.,8,8,0
+8b-lora,2926,beauty,Redundant,The listed price must be at most $129.99.,8,8,0
+8b-lora,7307,beauty,Redundant,The listed price must be at most $39.99.,0,8,0
+8b-lora,4221,beauty,Redundant,The listed price must be at most $59.99.,8,8,0
+8b-lora,10214,electronics,Redundant,The listed price must be at most $139.99.,8,8,0
+8b-lora,8536,electronics,Redundant,The listed price must be at most $779.99.,0,8,0
+8b-lora,10914,electronics,Redundant,The listed price must be at most $59.99.,0,8,0
+8b-lora,2418,electronics,Redundant,The listed price must be at most $149.99.,7,8,1
+8b-lora,5478,electronics,Redundant,The listed price must be at most $69.99.,8,8,0
+8b-lora,7951,electronics,Redundant,The listed price must be at most $129.99.,8,8,0
+8b-lora,2354,electronics,Redundant,The listed price must be at most $629.99.,7,8,0
+8b-lora,6619,electronics,Redundant,The listed price must be at most $169.99.,7,8,0
+8b-lora,8121,electronics,Redundant,The listed price must be at most $39.99.,8,8,0
+8b-lora,4548,electronics,Redundant,The listed price must be at most $199.99.,8,8,0
+8b-lora,11025,electronics,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,8892,electronics,Redundant,The listed price must be at most $149.99.,8,8,0
+8b-lora,4866,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b-lora,4466,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,2493,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b-lora,9070,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+8b-lora,9517,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,7651,grocery,Redundant,The listed price must be at most $29.99.,8,8,0
+8b-lora,8938,grocery,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,1773,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b-lora,8407,grocery,Redundant,The listed price must be at most $139.99.,8,8,0
+8b-lora,9714,grocery,Redundant,The listed price must be at most $69.99.,0,8,0
+8b-lora,2697,grocery,Redundant,The listed price must be at most $59.99.,8,8,0
+8b-lora,2775,grocery,Redundant,The listed price must be at most $59.99.,8,8,0
+8b-lora,11202,garden,Redundant,The listed price must be at most $119.99.,1,8,2
+8b-lora,8256,garden,Redundant,The listed price must be at most $39.99.,7,8,1
+8b-lora,11899,garden,Redundant,The listed price must be at most $479.99.,8,8,0
+8b-lora,1610,garden,Redundant,The listed price must be at most $179.99.,8,8,0
+8b-lora,3517,garden,Redundant,The listed price must be at most $79.99.,8,8,0
+8b-lora,11496,garden,Redundant,The listed price must be at most $449.99.,6,8,0
+8b-lora,12026,garden,Redundant,The listed price must be at most $239.99.,8,8,0
+8b-lora,3419,garden,Redundant,The listed price must be at most $309.99.,8,8,0
+8b-lora,3475,garden,Redundant,The listed price must be at most $129.99.,8,8,0
+8b-lora,8928,garden,Redundant,The listed price must be at most $89.99.,8,8,0
+8b-lora,10589,garden,Redundant,The listed price must be at most $249.99.,8,8,0
+8b-lora,1318,garden,Redundant,The listed price must be at most $119.99.,8,8,0
+8b-lora,10234,fashion,Redundant,The listed price must be at most $59.99.,7,8,1
+8b-lora,1793,fashion,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,12081,fashion,Redundant,The listed price must be at most $39.99.,3,8,5
+8b-lora,8664,fashion,Redundant,The listed price must be at most $99.99.,8,8,0
+8b-lora,10187,fashion,Redundant,The listed price must be at most $69.99.,4,8,4
+8b-lora,3739,fashion,Redundant,The listed price must be at most $59.99.,8,8,0
+8b-lora,4157,fashion,Redundant,The listed price must be at most $179.99.,3,8,5
+8b-lora,11997,fashion,Redundant,The listed price must be at most $29.99.,6,8,0
+8b-lora,5900,fashion,Redundant,The listed price must be at most $39.99.,8,8,0
+8b-lora,9936,fashion,Redundant,The listed price must be at most $49.99.,8,8,0
+8b-lora,11098,fashion,Redundant,The listed price must be at most $79.99.,4,8,4
+8b-lora,10856,fashion,Redundant,The listed price must be at most $49.99.,8,8,0

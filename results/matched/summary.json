@@ -1,0 +1,185 @@
+[
+  {
+    "id": "673",
+    "edit": {
+      "field": "title",
+      "value": "high protein"
+    },
+    "models": {
+      "4b": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 1,
+        "mean_steps": 4.125,
+        "mean_items": 1.0,
+        "native_mean": 0.8125,
+        "timeouts": 1,
+        "input_tokens": 35518,
+        "output_tokens": 255
+      },
+      "4b-lora": {
+        "episodes": 8,
+        "wins": 1,
+        "shallow_wins": 1,
+        "detail_wins": 0,
+        "any_detail": 1,
+        "mean_steps": 4.125,
+        "mean_items": 1.0,
+        "native_mean": 0.8125,
+        "timeouts": 1,
+        "input_tokens": 35770,
+        "output_tokens": 258
+      },
+      "8b": {
+        "episodes": 8,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.5,
+        "timeouts": 0,
+        "input_tokens": 20480,
+        "output_tokens": 216
+      },
+      "8b-lora": {
+        "episodes": 8,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.5,
+        "timeouts": 0,
+        "input_tokens": 20480,
+        "output_tokens": 216
+      }
+    }
+  },
+  {
+    "id": "673",
+    "edit": {
+      "field": "description",
+      "value": "bpa free"
+    },
+    "models": {
+      "4b": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 8,
+        "mean_steps": 12.0,
+        "mean_items": 1.0,
+        "native_mean": 0.0,
+        "timeouts": 8,
+        "input_tokens": 154304,
+        "output_tokens": 632
+      },
+      "4b-lora": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 3,
+        "mean_steps": 6.875,
+        "mean_items": 1.0,
+        "native_mean": 0.625,
+        "timeouts": 3,
+        "input_tokens": 81558,
+        "output_tokens": 431
+      },
+      "8b": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 20224,
+        "output_tokens": 200
+      },
+      "8b-lora": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 6,
+        "mean_steps": 10.0,
+        "mean_items": 1.0,
+        "native_mean": 0.25,
+        "timeouts": 6,
+        "input_tokens": 124983,
+        "output_tokens": 540
+      }
+    }
+  },
+  {
+    "id": "673",
+    "edit": {
+      "field": "features",
+      "value": "gmo free"
+    },
+    "models": {
+      "4b": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 3,
+        "mean_steps": 6.375,
+        "mean_items": 1.0,
+        "native_mean": 0.625,
+        "timeouts": 3,
+        "input_tokens": 71060,
+        "output_tokens": 364
+      },
+      "4b-lora": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 1,
+        "mean_steps": 4.875,
+        "mean_items": 1.0,
+        "native_mean": 0.875,
+        "timeouts": 1,
+        "input_tokens": 48758,
+        "output_tokens": 345
+      },
+      "8b": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.5,
+        "timeouts": 0,
+        "input_tokens": 21320,
+        "output_tokens": 232
+      },
+      "8b-lora": {
+        "episodes": 8,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 6,
+        "mean_steps": 10.0,
+        "mean_items": 1.0,
+        "native_mean": 0.125,
+        "timeouts": 6,
+        "input_tokens": 143541,
+        "output_tokens": 614
+      }
+    }
+  }
+]

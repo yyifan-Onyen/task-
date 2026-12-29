@@ -16,3 +16,5 @@ opencv-python-headless==4.11.0.86
 setuptools==80.9.0
 langcodes==3.5.1
 Pygments==2.21.0
+
+alfworld==0.3.3

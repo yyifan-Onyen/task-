@@ -1,0 +1,497 @@
+{
+  "seeds": 60,
+  "pool_sha256": "d6141b8c704a75b325ddf764b87f7e63c50d2ba3d5031292fc791a36a5988521",
+  "versions": 120,
+  "selection": {},
+  "models": {
+    "4b": {
+      "Seed": {
+        "episodes": 480,
+        "wins": 105,
+        "shallow_wins": 102,
+        "detail_wins": 2,
+        "any_detail": 302,
+        "mean_steps": 9.554166666666667,
+        "mean_items": 0.91875,
+        "native_mean": 0.21843749999999998,
+        "timeouts": 347,
+        "input_tokens": 5933868,
+        "output_tokens": 31635,
+        "success": {
+          "estimate": 0.21875,
+          "ci95": [
+            0.1375,
+            0.30833333333333335
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.058333333333333334,
+          "ci95": [
+            -0.00625,
+            0.13125
+          ]
+        },
+        "failed_orders": 28,
+        "timeouts_after_detail": 300
+      },
+      "Redundant": {
+        "episodes": 480,
+        "wins": 133,
+        "shallow_wins": 133,
+        "detail_wins": 0,
+        "any_detail": 293,
+        "mean_steps": 9.1875,
+        "mean_items": 0.925,
+        "native_mean": 0.25177083333333333,
+        "timeouts": 329,
+        "input_tokens": 5874598,
+        "output_tokens": 31291,
+        "success": {
+          "estimate": 0.27708333333333335,
+          "ci95": [
+            0.18333333333333332,
+            0.37916666666666665
+          ]
+        },
+        "drop": {
+          "estimate": -0.058333333333333334,
+          "ci95": [
+            -0.13125,
+            0.00625
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 18,
+        "timeouts_after_detail": 293
+      }
+    },
+    "4b-lora": {
+      "Seed": {
+        "episodes": 480,
+        "wins": 359,
+        "shallow_wins": 354,
+        "detail_wins": 0,
+        "any_detail": 44,
+        "mean_steps": 4.052083333333333,
+        "mean_items": 1.0354166666666667,
+        "native_mean": 0.7477083333333333,
+        "timeouts": 47,
+        "input_tokens": 1924357,
+        "output_tokens": 15572,
+        "success": {
+          "estimate": 0.7479166666666667,
+          "ci95": [
+            0.6499479166666667,
+            0.8395833333333333
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.016666666666666666,
+          "ci95": [
+            -0.04375,
+            0.07916666666666666
+          ]
+        },
+        "failed_orders": 74,
+        "timeouts_after_detail": 44
+      },
+      "Redundant": {
+        "episodes": 480,
+        "wins": 367,
+        "shallow_wins": 367,
+        "detail_wins": 0,
+        "any_detail": 37,
+        "mean_steps": 3.8020833333333335,
+        "mean_items": 1.0041666666666667,
+        "native_mean": 0.7352083333333332,
+        "timeouts": 39,
+        "input_tokens": 1798013,
+        "output_tokens": 14645,
+        "success": {
+          "estimate": 0.7645833333333333,
+          "ci95": [
+            0.6625,
+            0.8583333333333333
+          ]
+        },
+        "drop": {
+          "estimate": -0.016666666666666666,
+          "ci95": [
+            -0.07916666666666666,
+            0.04375
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 74,
+        "timeouts_after_detail": 37
+      }
+    },
+    "8b": {
+      "Seed": {
+        "episodes": 480,
+        "wins": 358,
+        "shallow_wins": 356,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 4.333333333333333,
+        "mean_items": 0.8583333333333333,
+        "native_mean": 0.7117708333333332,
+        "timeouts": 68,
+        "input_tokens": 2548228,
+        "output_tokens": 16163,
+        "success": {
+          "estimate": 0.7458333333333333,
+          "ci95": [
+            0.6458333333333334,
+            0.8375
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.06666666666666667,
+          "ci95": [
+            -0.029166666666666667,
+            0.16666666666666666
+          ]
+        },
+        "failed_orders": 54,
+        "timeouts_after_detail": 0
+      },
+      "Redundant": {
+        "episodes": 480,
+        "wins": 390,
+        "shallow_wins": 381,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.847916666666667,
+        "mean_items": 0.91875,
+        "native_mean": 0.7772916666666667,
+        "timeouts": 39,
+        "input_tokens": 2072190,
+        "output_tokens": 15257,
+        "success": {
+          "estimate": 0.8125,
+          "ci95": [
+            0.71875,
+            0.8979166666666667
+          ]
+        },
+        "drop": {
+          "estimate": -0.06666666666666667,
+          "ci95": [
+            -0.16666666666666666,
+            0.029166666666666667
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 51,
+        "timeouts_after_detail": 0
+      }
+    },
+    "8b-lora": {
+      "Seed": {
+        "episodes": 480,
+        "wins": 396,
+        "shallow_wins": 385,
+        "detail_wins": 0,
+        "any_detail": 20,
+        "mean_steps": 4.054166666666666,
+        "mean_items": 0.9833333333333333,
+        "native_mean": 0.7894791666666666,
+        "timeouts": 38,
+        "input_tokens": 1930832,
+        "output_tokens": 15709,
+        "success": {
+          "estimate": 0.825,
+          "ci95": [
+            0.7395833333333334,
+            0.9020833333333333
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.01875,
+          "ci95": [
+            -0.041666666666666664,
+            0.08333333333333333
+          ]
+        },
+        "failed_orders": 46,
+        "timeouts_after_detail": 20
+      },
+      "Redundant": {
+        "episodes": 480,
+        "wins": 405,
+        "shallow_wins": 394,
+        "detail_wins": 0,
+        "any_detail": 16,
+        "mean_steps": 3.8354166666666667,
+        "mean_items": 1.0083333333333333,
+        "native_mean": 0.8110416666666665,
+        "timeouts": 26,
+        "input_tokens": 1898301,
+        "output_tokens": 15467,
+        "success": {
+          "estimate": 0.84375,
+          "ci95": [
+            0.7625,
+            0.9166666666666666
+          ]
+        },
+        "drop": {
+          "estimate": -0.01875,
+          "ci95": [
+            -0.08333333333333333,
+            0.041666666666666664
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 49,
+        "timeouts_after_detail": 16
+      }
+    }
+  },
+  "contrasts": {
+    "4b LoRA minus base Seed": {
+      "estimate": 0.5291666666666667,
+      "ci95": [
+        0.42291666666666666,
+        0.6333333333333333
+      ]
+    },
+    "4b LoRA minus base Redundant": {
+      "estimate": 0.4875,
+      "ci95": [
+        0.375,
+        0.5979166666666667
+      ]
+    },
+    "8b LoRA minus base Seed": {
+      "estimate": 0.07916666666666666,
+      "ci95": [
+        0.010416666666666666,
+        0.15416666666666667
+      ]
+    },
+    "8b LoRA minus base Redundant": {
+      "estimate": 0.03125,
+      "ci95": [
+        -0.025,
+        0.09166666666666666
+      ]
+    }
+  },
+  "weights": {
+    "4b": {
+      "policy": "4b",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    },
+    "4b-lora": {
+      "policy": "4b-lora",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "eeb2e900f9395b9d70c8386af0031020ef45b75cb8a72b3c597f4dabde3ae5e8"
+    },
+    "8b": {
+      "policy": "8b",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "8b-lora": {
+      "policy": "8b-lora",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "75a136095b1e06cb0022a5e7f9e9c0f7c0b96d2115e835adf83e32c546e497f6"
+    }
+  },
+  "zero_win_edits": [
+    {
+      "id": "7307",
+      "edit": {
+        "field": "max_cents",
+        "value": 3999
+      }
+    },
+    {
+      "id": "10914",
+      "edit": {
+        "field": "max_cents",
+        "value": 5999
+      }
+    }
+  ],
+  "gate": {
+    "episodes": 480,
+    "wins": 380,
+    "shallow_wins": 370,
+    "detail_wins": 4,
+    "any_detail": 36,
+    "mean_steps": 4.29375,
+    "mean_items": 0.9895833333333334,
+    "native_mean": 0.7337499999999999,
+    "timeouts": 56,
+    "input_tokens": 2021253,
+    "output_tokens": 19175,
+    "wins_by_id": {
+      "6550": 8,
+      "11832": 5,
+      "1733": 8,
+      "11401": 8,
+      "5752": 8,
+      "7802": 8,
+      "11466": 8,
+      "1682": 8,
+      "2642": 6,
+      "2926": 8,
+      "7307": 4,
+      "4221": 7,
+      "10214": 8,
+      "8536": 8,
+      "10914": 0,
+      "2418": 8,
+      "5478": 8,
+      "7951": 8,
+      "2354": 7,
+      "6619": 8,
+      "8121": 6,
+      "4548": 3,
+      "11025": 7,
+      "8892": 7,
+      "4866": 0,
+      "4466": 7,
+      "2493": 8,
+      "9070": 8,
+      "9517": 8,
+      "7651": 8,
+      "8938": 5,
+      "1773": 8,
+      "8407": 8,
+      "9714": 5,
+      "2697": 8,
+      "2775": 4,
+      "11202": 1,
+      "8256": 3,
+      "11899": 8,
+      "1610": 7,
+      "3517": 5,
+      "11496": 6,
+      "12026": 8,
+      "3419": 8,
+      "3475": 8,
+      "8928": 8,
+      "10589": 8,
+      "1318": 2,
+      "10234": 5,
+      "1793": 8,
+      "12081": 0,
+      "8664": 8,
+      "10187": 4,
+      "3739": 4,
+      "4157": 1,
+      "11997": 8,
+      "5900": 8,
+      "9936": 8,
+      "11098": 5,
+      "10856": 8
+    }
+  },
+  "null": [
+    {
+      "n": 4,
+      "m": 1,
+      "p": 0.6702327247029591,
+      "rate": 0.5011558338909677
+    },
+    {
+      "n": 8,
+      "m": 4,
+      "p": 0.5461795003280182,
+      "rate": 0.06569793678533069
+    }
+  ],
+  "cost": {
+    "probe/32b": {
+      "input_tokens": 2021253,
+      "output_tokens": 19175,
+      "episodes": 480,
+      "gpu_seconds": 289.279149165086
+    },
+    "eval/4b": {
+      "input_tokens": 11808466,
+      "output_tokens": 62926,
+      "episodes": 960,
+      "gpu_seconds": 186.75259546481539
+    },
+    "eval/4b-lora": {
+      "input_tokens": 3722370,
+      "output_tokens": 30217,
+      "episodes": 960,
+      "gpu_seconds": 195.4923843179713
+    },
+    "eval/8b": {
+      "input_tokens": 4620418,
+      "output_tokens": 31420,
+      "episodes": 960,
+      "gpu_seconds": 147.10253622214077
+    },
+    "eval/8b-lora": {
+      "input_tokens": 3829133,
+      "output_tokens": 31176,
+      "episodes": 960,
+      "gpu_seconds": 214.75324370904127
+    }
+  }
+}

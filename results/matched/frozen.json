@@ -1,0 +1,90 @@
+{
+  "variants": [
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "title",
+        "value": "high protein"
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "description",
+        "value": "bpa free"
+      }
+    },
+    {
+      "task": {
+        "id": "673",
+        "original": "i would like to buy some wild caught sardines, and price lower than 30.00 dollars",
+        "terms": [
+          "sardines",
+          "wild caught"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "sardines"
+      },
+      "edit": {
+        "field": "features",
+        "value": "gmo free"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "left": {
+        "field": "title",
+        "value": "high protein"
+      },
+      "right": {
+        "field": "description",
+        "value": "bpa free"
+      },
+      "within_search": 1,
+      "id": "673",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "high protein"
+      },
+      "right": {
+        "field": "features",
+        "value": "gmo free"
+      },
+      "within_search": 1,
+      "id": "673",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    }
+  ],
+  "sha256": "bde6459a0b630e2e5d09f6dee49cb29afe7a93bb16f8de2bbe9f0609fbb4ef19"
+}

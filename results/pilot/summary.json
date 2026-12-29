@@ -1,0 +1,2014 @@
+{
+  "seeds": 5,
+  "pool_sha256": "e4d10f54b3ecca652a2256824cbc564f675c31795b8e1f43d75f312fb09951bc",
+  "versions": 31,
+  "selection": {
+    "Text-only": {
+      "slots": 10,
+      "passed": 2,
+      "invalid": 1,
+      "empty": 0,
+      "Y": 0.2,
+      "I": 0.1,
+      "seeds_retained": 2
+    },
+    "Outcome-only": {
+      "slots": 10,
+      "passed": 0,
+      "invalid": 2,
+      "empty": 0,
+      "Y": 0.0,
+      "I": 0.2,
+      "seeds_retained": 0
+    },
+    "Free-edit": {
+      "slots": 10,
+      "passed": 0,
+      "invalid": 2,
+      "empty": 0,
+      "Y": 0.0,
+      "I": 0.2,
+      "seeds_retained": 0
+    },
+    "TGTE w/o rules": {
+      "slots": 10,
+      "passed": 2,
+      "invalid": 0,
+      "empty": 0,
+      "Y": 0.2,
+      "I": 0.0,
+      "seeds_retained": 2
+    }
+  },
+  "models": {
+    "4b": {
+      "Seed": {
+        "episodes": 40,
+        "wins": 7,
+        "shallow_wins": 7,
+        "detail_wins": 0,
+        "any_detail": 32,
+        "mean_steps": 10.425,
+        "mean_items": 0.975,
+        "native_mean": 0.175,
+        "timeouts": 33,
+        "input_tokens": 617027,
+        "output_tokens": 2839,
+        "success": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.075,
+            0.0
+          ]
+        },
+        "failed_orders": 0,
+        "timeouts_after_detail": 32
+      },
+      "Redundant": {
+        "episodes": 40,
+        "wins": 6,
+        "shallow_wins": 6,
+        "detail_wins": 0,
+        "any_detail": 34,
+        "mean_steps": 10.65,
+        "mean_items": 1.0,
+        "native_mean": 0.15,
+        "timeouts": 34,
+        "input_tokens": 654712,
+        "output_tokens": 2807,
+        "success": {
+          "estimate": 0.15,
+          "ci95": [
+            0.0,
+            0.45
+          ]
+        },
+        "drop": {
+          "estimate": 0.025,
+          "ci95": [
+            0.0,
+            0.075
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 0,
+        "timeouts_after_detail": 34
+      },
+      "Text-only": {
+        "episodes": 40,
+        "wins": 7,
+        "shallow_wins": 7,
+        "detail_wins": 0,
+        "any_detail": 32,
+        "mean_steps": 10.425,
+        "mean_items": 0.975,
+        "native_mean": 0.175,
+        "timeouts": 33,
+        "input_tokens": 611872,
+        "output_tokens": 2830,
+        "success": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.075,
+            0.0
+          ]
+        },
+        "failed_orders": 0,
+        "timeouts_after_detail": 32
+      },
+      "Outcome-only": {
+        "episodes": 40,
+        "wins": 7,
+        "shallow_wins": 7,
+        "detail_wins": 0,
+        "any_detail": 32,
+        "mean_steps": 10.425,
+        "mean_items": 0.975,
+        "native_mean": 0.175,
+        "timeouts": 33,
+        "input_tokens": 617027,
+        "output_tokens": 2839,
+        "success": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.075,
+            0.0
+          ]
+        },
+        "failed_orders": 0,
+        "timeouts_after_detail": 32
+      },
+      "Free-edit": {
+        "episodes": 40,
+        "wins": 7,
+        "shallow_wins": 7,
+        "detail_wins": 0,
+        "any_detail": 32,
+        "mean_steps": 10.425,
+        "mean_items": 0.975,
+        "native_mean": 0.175,
+        "timeouts": 33,
+        "input_tokens": 617027,
+        "output_tokens": 2839,
+        "success": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.075,
+            0.0
+          ]
+        },
+        "failed_orders": 0,
+        "timeouts_after_detail": 32
+      },
+      "TGTE w/o rules": {
+        "episodes": 40,
+        "wins": 7,
+        "shallow_wins": 7,
+        "detail_wins": 0,
+        "any_detail": 33,
+        "mean_steps": 10.425,
+        "mean_items": 1.0,
+        "native_mean": 0.175,
+        "timeouts": 33,
+        "input_tokens": 628059,
+        "output_tokens": 2766,
+        "success": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.075,
+            0.0
+          ]
+        },
+        "failed_orders": 0,
+        "timeouts_after_detail": 33
+      },
+      "random": {
+        "episodes": 40,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 37,
+        "mean_steps": 11.55,
+        "mean_items": 1.0,
+        "native_mean": 0.05,
+        "timeouts": 38,
+        "input_tokens": 680702,
+        "output_tokens": 3172,
+        "success": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.15,
+          "ci95": [
+            0.0,
+            0.45
+          ]
+        },
+        "failed_orders": 2,
+        "timeouts_after_detail": 37
+      },
+      "outcome-only": {
+        "episodes": 40,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 26,
+        "mean_steps": 9.525,
+        "mean_items": 0.925,
+        "native_mean": 0.275,
+        "timeouts": 29,
+        "input_tokens": 545328,
+        "output_tokens": 2841,
+        "success": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.6,
+            0.525
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.05,
+          "ci95": [
+            -0.6,
+            0.45
+          ]
+        },
+        "failed_orders": 3,
+        "timeouts_after_detail": 26
+      },
+      "trajectory": {
+        "episodes": 40,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 28,
+        "mean_steps": 9.3,
+        "mean_items": 1.0,
+        "native_mean": 0.3,
+        "timeouts": 28,
+        "input_tokens": 549258,
+        "output_tokens": 2487,
+        "success": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "drop": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.6,
+            0.525
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.05,
+          "ci95": [
+            -0.6,
+            0.45
+          ]
+        },
+        "failed_orders": 4,
+        "timeouts_after_detail": 28
+      },
+      "decision-evidence": {
+        "episodes": 40,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 35,
+        "mean_steps": 10.875,
+        "mean_items": 1.0,
+        "native_mean": 0.125,
+        "timeouts": 35,
+        "input_tokens": 658646,
+        "output_tokens": 2840,
+        "success": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.175,
+          "ci95": [
+            0.0,
+            0.525
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.15,
+          "ci95": [
+            0.0,
+            0.45
+          ]
+        },
+        "failed_orders": 5,
+        "timeouts_after_detail": 35
+      }
+    },
+    "4b-lora": {
+      "Seed": {
+        "episodes": 40,
+        "wins": 22,
+        "shallow_wins": 22,
+        "detail_wins": 0,
+        "any_detail": 10,
+        "mean_steps": 5.4,
+        "mean_items": 1.0,
+        "native_mean": 0.65,
+        "timeouts": 10,
+        "input_tokens": 271563,
+        "output_tokens": 1632,
+        "success": {
+          "estimate": 0.55,
+          "ci95": [
+            0.25,
+            0.85
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.225,
+          "ci95": [
+            0.025,
+            0.425
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 10
+      },
+      "Redundant": {
+        "episodes": 40,
+        "wins": 31,
+        "shallow_wins": 31,
+        "detail_wins": 0,
+        "any_detail": 1,
+        "mean_steps": 3.375,
+        "mean_items": 1.0,
+        "native_mean": 0.875,
+        "timeouts": 1,
+        "input_tokens": 127312,
+        "output_tokens": 1154,
+        "success": {
+          "estimate": 0.775,
+          "ci95": [
+            0.375,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": -0.225,
+          "ci95": [
+            -0.425,
+            -0.025
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 1
+      },
+      "Text-only": {
+        "episodes": 40,
+        "wins": 25,
+        "shallow_wins": 25,
+        "detail_wins": 0,
+        "any_detail": 6,
+        "mean_steps": 4.5,
+        "mean_items": 1.0,
+        "native_mean": 0.75,
+        "timeouts": 6,
+        "input_tokens": 204030,
+        "output_tokens": 1415,
+        "success": {
+          "estimate": 0.625,
+          "ci95": [
+            0.25,
+            0.925
+          ]
+        },
+        "drop": {
+          "estimate": -0.075,
+          "ci95": [
+            -0.3,
+            0.075
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.15,
+          "ci95": [
+            0.0,
+            0.4
+          ]
+        },
+        "failed_orders": 9,
+        "timeouts_after_detail": 6
+      },
+      "Outcome-only": {
+        "episodes": 40,
+        "wins": 22,
+        "shallow_wins": 22,
+        "detail_wins": 0,
+        "any_detail": 10,
+        "mean_steps": 5.4,
+        "mean_items": 1.0,
+        "native_mean": 0.65,
+        "timeouts": 10,
+        "input_tokens": 271563,
+        "output_tokens": 1632,
+        "success": {
+          "estimate": 0.55,
+          "ci95": [
+            0.25,
+            0.85
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.225,
+          "ci95": [
+            0.025,
+            0.425
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 10
+      },
+      "Free-edit": {
+        "episodes": 40,
+        "wins": 22,
+        "shallow_wins": 22,
+        "detail_wins": 0,
+        "any_detail": 10,
+        "mean_steps": 5.4,
+        "mean_items": 1.0,
+        "native_mean": 0.65,
+        "timeouts": 10,
+        "input_tokens": 271563,
+        "output_tokens": 1632,
+        "success": {
+          "estimate": 0.55,
+          "ci95": [
+            0.25,
+            0.85
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.225,
+          "ci95": [
+            0.025,
+            0.425
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 10
+      },
+      "TGTE w/o rules": {
+        "episodes": 40,
+        "wins": 12,
+        "shallow_wins": 12,
+        "detail_wins": 0,
+        "any_detail": 20,
+        "mean_steps": 7.65,
+        "mean_items": 1.0,
+        "native_mean": 0.4,
+        "timeouts": 20,
+        "input_tokens": 419870,
+        "output_tokens": 2163,
+        "success": {
+          "estimate": 0.3,
+          "ci95": [
+            0.0,
+            0.7
+          ]
+        },
+        "drop": {
+          "estimate": 0.25,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.475,
+          "ci95": [
+            0.1,
+            0.85
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 20
+      },
+      "random": {
+        "episodes": 40,
+        "wins": 15,
+        "shallow_wins": 15,
+        "detail_wins": 0,
+        "any_detail": 14,
+        "mean_steps": 6.6,
+        "mean_items": 1.1,
+        "native_mean": 0.5875,
+        "timeouts": 16,
+        "input_tokens": 358435,
+        "output_tokens": 1983,
+        "success": {
+          "estimate": 0.375,
+          "ci95": [
+            0.0,
+            0.775
+          ]
+        },
+        "drop": {
+          "estimate": 0.175,
+          "ci95": [
+            -0.2,
+            0.625
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.4,
+          "ci95": [
+            0.0,
+            0.8
+          ]
+        },
+        "failed_orders": 9,
+        "timeouts_after_detail": 14
+      },
+      "outcome-only": {
+        "episodes": 40,
+        "wins": 22,
+        "shallow_wins": 22,
+        "detail_wins": 0,
+        "any_detail": 2,
+        "mean_steps": 3.575,
+        "mean_items": 1.0,
+        "native_mean": 0.925,
+        "timeouts": 2,
+        "input_tokens": 141666,
+        "output_tokens": 1191,
+        "success": {
+          "estimate": 0.55,
+          "ci95": [
+            0.175,
+            0.925
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.4,
+            0.5
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.225,
+          "ci95": [
+            0.0,
+            0.625
+          ]
+        },
+        "failed_orders": 16,
+        "timeouts_after_detail": 2
+      },
+      "trajectory": {
+        "episodes": 40,
+        "wins": 26,
+        "shallow_wins": 26,
+        "detail_wins": 0,
+        "any_detail": 9,
+        "mean_steps": 5.175,
+        "mean_items": 1.0,
+        "native_mean": 0.775,
+        "timeouts": 9,
+        "input_tokens": 258813,
+        "output_tokens": 1562,
+        "success": {
+          "estimate": 0.65,
+          "ci95": [
+            0.275,
+            0.975
+          ]
+        },
+        "drop": {
+          "estimate": -0.1,
+          "ci95": [
+            -0.475,
+            0.275
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.125,
+          "ci95": [
+            -0.05,
+            0.375
+          ]
+        },
+        "failed_orders": 5,
+        "timeouts_after_detail": 9
+      },
+      "decision-evidence": {
+        "episodes": 40,
+        "wins": 5,
+        "shallow_wins": 5,
+        "detail_wins": 0,
+        "any_detail": 20,
+        "mean_steps": 7.7,
+        "mean_items": 1.0,
+        "native_mean": 0.4625,
+        "timeouts": 20,
+        "input_tokens": 436343,
+        "output_tokens": 2170,
+        "success": {
+          "estimate": 0.125,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "drop": {
+          "estimate": 0.425,
+          "ci95": [
+            0.025,
+            0.8
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.65,
+          "ci95": [
+            0.275,
+            0.975
+          ]
+        },
+        "failed_orders": 15,
+        "timeouts_after_detail": 20
+      }
+    },
+    "8b": {
+      "Seed": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.175,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 112658,
+        "output_tokens": 1100,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 0
+      },
+      "Redundant": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.05,
+        "mean_items": 1.0,
+        "native_mean": 0.9650000000000001,
+        "timeouts": 0,
+        "input_tokens": 103173,
+        "output_tokens": 1064,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 0
+      },
+      "Text-only": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 95120,
+        "output_tokens": 1032,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 0
+      },
+      "Outcome-only": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.175,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 112658,
+        "output_tokens": 1100,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 0
+      },
+      "Free-edit": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.175,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 112658,
+        "output_tokens": 1100,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 0
+      },
+      "TGTE w/o rules": {
+        "episodes": 40,
+        "wins": 24,
+        "shallow_wins": 24,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.175,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 114090,
+        "output_tokens": 1132,
+        "success": {
+          "estimate": 0.6,
+          "ci95": [
+            0.2,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "failed_orders": 16,
+        "timeouts_after_detail": 0
+      },
+      "random": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 95536,
+        "output_tokens": 1080,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.6,
+            0.6
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.6,
+            0.6
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 0
+      },
+      "outcome-only": {
+        "episodes": 40,
+        "wins": 29,
+        "shallow_wins": 29,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 101012,
+        "output_tokens": 1049,
+        "success": {
+          "estimate": 0.725,
+          "ci95": [
+            0.325,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.075,
+          "ci95": [
+            0.0,
+            0.225
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.075,
+          "ci95": [
+            0.0,
+            0.225
+          ]
+        },
+        "failed_orders": 11,
+        "timeouts_after_detail": 0
+      },
+      "trajectory": {
+        "episodes": 40,
+        "wins": 29,
+        "shallow_wins": 29,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.9,
+        "timeouts": 0,
+        "input_tokens": 99861,
+        "output_tokens": 1062,
+        "success": {
+          "estimate": 0.725,
+          "ci95": [
+            0.325,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.075,
+          "ci95": [
+            0.0,
+            0.225
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.075,
+          "ci95": [
+            0.0,
+            0.225
+          ]
+        },
+        "failed_orders": 11,
+        "timeouts_after_detail": 0
+      },
+      "decision-evidence": {
+        "episodes": 40,
+        "wins": 16,
+        "shallow_wins": 16,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.9875,
+        "timeouts": 0,
+        "input_tokens": 97165,
+        "output_tokens": 1081,
+        "success": {
+          "estimate": 0.4,
+          "ci95": [
+            0.025,
+            0.775
+          ]
+        },
+        "drop": {
+          "estimate": 0.4,
+          "ci95": [
+            0.025,
+            0.775
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.4,
+          "ci95": [
+            0.025,
+            0.775
+          ]
+        },
+        "failed_orders": 24,
+        "timeouts_after_detail": 0
+      }
+    },
+    "8b-lora": {
+      "Seed": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.45,
+        "mean_items": 0.975,
+        "native_mean": 0.9625,
+        "timeouts": 1,
+        "input_tokens": 125629,
+        "output_tokens": 1250,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 7,
+        "timeouts_after_detail": 0
+      },
+      "Redundant": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.425,
+        "mean_items": 0.975,
+        "native_mean": 0.9125,
+        "timeouts": 1,
+        "input_tokens": 141765,
+        "output_tokens": 1176,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 7,
+        "timeouts_after_detail": 0
+      },
+      "Text-only": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.3,
+        "mean_items": 0.975,
+        "native_mean": 0.9625,
+        "timeouts": 1,
+        "input_tokens": 114530,
+        "output_tokens": 1195,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 7,
+        "timeouts_after_detail": 0
+      },
+      "Outcome-only": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.45,
+        "mean_items": 0.975,
+        "native_mean": 0.9625,
+        "timeouts": 1,
+        "input_tokens": 125629,
+        "output_tokens": 1250,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 7,
+        "timeouts_after_detail": 0
+      },
+      "Free-edit": {
+        "episodes": 40,
+        "wins": 32,
+        "shallow_wins": 32,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.45,
+        "mean_items": 0.975,
+        "native_mean": 0.9625,
+        "timeouts": 1,
+        "input_tokens": 125629,
+        "output_tokens": 1250,
+        "success": {
+          "estimate": 0.8,
+          "ci95": [
+            0.4,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "failed_orders": 7,
+        "timeouts_after_detail": 0
+      },
+      "TGTE w/o rules": {
+        "episodes": 40,
+        "wins": 24,
+        "shallow_wins": 24,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.45,
+        "mean_items": 0.975,
+        "native_mean": 0.9625,
+        "timeouts": 1,
+        "input_tokens": 127061,
+        "output_tokens": 1282,
+        "success": {
+          "estimate": 0.6,
+          "ci95": [
+            0.2,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "failed_orders": 15,
+        "timeouts_after_detail": 0
+      },
+      "random": {
+        "episodes": 40,
+        "wins": 24,
+        "shallow_wins": 24,
+        "detail_wins": 0,
+        "any_detail": 8,
+        "mean_steps": 4.8,
+        "mean_items": 1.0,
+        "native_mean": 0.8,
+        "timeouts": 8,
+        "input_tokens": 195136,
+        "output_tokens": 1511,
+        "success": {
+          "estimate": 0.6,
+          "ci95": [
+            0.2,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.2,
+          "ci95": [
+            0.0,
+            0.6
+          ]
+        },
+        "failed_orders": 8,
+        "timeouts_after_detail": 8
+      },
+      "outcome-only": {
+        "episodes": 40,
+        "wins": 38,
+        "shallow_wins": 38,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.425,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 126989,
+        "output_tokens": 1158,
+        "success": {
+          "estimate": 0.95,
+          "ci95": [
+            0.85,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": -0.15,
+          "ci95": [
+            -0.6,
+            0.15
+          ]
+        },
+        "net_drop": {
+          "estimate": -0.15,
+          "ci95": [
+            -0.6,
+            0.15
+          ]
+        },
+        "failed_orders": 2,
+        "timeouts_after_detail": 0
+      },
+      "trajectory": {
+        "episodes": 40,
+        "wins": 30,
+        "shallow_wins": 30,
+        "detail_wins": 0,
+        "any_detail": 8,
+        "mean_steps": 5.0,
+        "mean_items": 1.0,
+        "native_mean": 0.8,
+        "timeouts": 8,
+        "input_tokens": 259429,
+        "output_tokens": 1543,
+        "success": {
+          "estimate": 0.75,
+          "ci95": [
+            0.35,
+            1.0
+          ]
+        },
+        "drop": {
+          "estimate": 0.05,
+          "ci95": [
+            0.0,
+            0.15
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.05,
+          "ci95": [
+            0.0,
+            0.15
+          ]
+        },
+        "failed_orders": 2,
+        "timeouts_after_detail": 8
+      },
+      "decision-evidence": {
+        "episodes": 40,
+        "wins": 11,
+        "shallow_wins": 11,
+        "detail_wins": 0,
+        "any_detail": 13,
+        "mean_steps": 6.325,
+        "mean_items": 1.0,
+        "native_mean": 0.575,
+        "timeouts": 13,
+        "input_tokens": 324483,
+        "output_tokens": 1902,
+        "success": {
+          "estimate": 0.275,
+          "ci95": [
+            0.0,
+            0.625
+          ]
+        },
+        "drop": {
+          "estimate": 0.525,
+          "ci95": [
+            0.15,
+            0.9
+          ]
+        },
+        "net_drop": {
+          "estimate": 0.525,
+          "ci95": [
+            0.15,
+            0.9
+          ]
+        },
+        "failed_orders": 16,
+        "timeouts_after_detail": 13
+      }
+    }
+  },
+  "contrasts": {
+    "4b decision-evidence drop minus random": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "4b decision-evidence drop minus outcome-only": {
+      "estimate": 0.2,
+      "ci95": [
+        0.0,
+        0.6
+      ]
+    },
+    "4b-lora decision-evidence drop minus random": {
+      "estimate": 0.25,
+      "ci95": [
+        -0.25,
+        0.75
+      ]
+    },
+    "4b-lora decision-evidence drop minus outcome-only": {
+      "estimate": 0.425,
+      "ci95": [
+        0.075,
+        0.775
+      ]
+    },
+    "8b decision-evidence drop minus random": {
+      "estimate": 0.4,
+      "ci95": [
+        0.025,
+        0.775
+      ]
+    },
+    "8b decision-evidence drop minus outcome-only": {
+      "estimate": 0.325,
+      "ci95": [
+        -0.1,
+        0.75
+      ]
+    },
+    "8b-lora decision-evidence drop minus random": {
+      "estimate": 0.325,
+      "ci95": [
+        0.025,
+        0.7
+      ]
+    },
+    "8b-lora decision-evidence drop minus outcome-only": {
+      "estimate": 0.675,
+      "ci95": [
+        0.325,
+        1.0
+      ]
+    },
+    "4b LoRA minus base Seed": {
+      "estimate": 0.375,
+      "ci95": [
+        0.125,
+        0.65
+      ]
+    },
+    "4b LoRA minus base Redundant": {
+      "estimate": 0.625,
+      "ci95": [
+        0.25,
+        0.975
+      ]
+    },
+    "4b LoRA minus base Text-only": {
+      "estimate": 0.45,
+      "ci95": [
+        0.125,
+        0.775
+      ]
+    },
+    "4b LoRA minus base Outcome-only": {
+      "estimate": 0.375,
+      "ci95": [
+        0.125,
+        0.65
+      ]
+    },
+    "4b LoRA minus base Free-edit": {
+      "estimate": 0.375,
+      "ci95": [
+        0.125,
+        0.65
+      ]
+    },
+    "4b LoRA minus base TGTE w/o rules": {
+      "estimate": 0.125,
+      "ci95": [
+        0.0,
+        0.325
+      ]
+    },
+    "4b LoRA minus base random": {
+      "estimate": 0.375,
+      "ci95": [
+        0.0,
+        0.775
+      ]
+    },
+    "4b LoRA minus base outcome-only": {
+      "estimate": 0.35,
+      "ci95": [
+        0.0,
+        0.7
+      ]
+    },
+    "4b LoRA minus base trajectory": {
+      "estimate": 0.45,
+      "ci95": [
+        0.075,
+        0.825
+      ]
+    },
+    "4b LoRA minus base decision-evidence": {
+      "estimate": 0.125,
+      "ci95": [
+        0.0,
+        0.375
+      ]
+    },
+    "8b LoRA minus base Seed": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "8b LoRA minus base Redundant": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "8b LoRA minus base Text-only": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "8b LoRA minus base Outcome-only": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "8b LoRA minus base Free-edit": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "8b LoRA minus base TGTE w/o rules": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "8b LoRA minus base random": {
+      "estimate": -0.2,
+      "ci95": [
+        -0.6,
+        0.0
+      ]
+    },
+    "8b LoRA minus base outcome-only": {
+      "estimate": 0.225,
+      "ci95": [
+        0.0,
+        0.625
+      ]
+    },
+    "8b LoRA minus base trajectory": {
+      "estimate": 0.025,
+      "ci95": [
+        0.0,
+        0.075
+      ]
+    },
+    "8b LoRA minus base decision-evidence": {
+      "estimate": -0.125,
+      "ci95": [
+        -0.25,
+        -0.025
+      ]
+    }
+  },
+  "weights": {
+    "4b": {
+      "policy": "4b",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    },
+    "4b-lora": {
+      "policy": "4b-lora",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "eeb2e900f9395b9d70c8386af0031020ef45b75cb8a72b3c597f4dabde3ae5e8"
+    },
+    "8b": {
+      "policy": "8b",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "8b-lora": {
+      "policy": "8b-lora",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "75a136095b1e06cb0022a5e7f9e9c0f7c0b96d2115e835adf83e32c546e497f6"
+    }
+  },
+  "zero_win_edits": [
+    {
+      "id": "509",
+      "edit": {
+        "field": "max_cents",
+        "value": 24999
+      }
+    },
+    {
+      "id": "535",
+      "edit": {
+        "field": "description",
+        "value": "high power"
+      }
+    },
+    {
+      "id": "535",
+      "edit": {
+        "field": "option",
+        "key": "color",
+        "value": "black"
+      }
+    },
+    {
+      "id": "509",
+      "edit": {
+        "field": "description",
+        "value": "coated steel"
+      }
+    },
+    {
+      "id": "509",
+      "edit": {
+        "field": "option",
+        "key": "color",
+        "value": "black"
+      }
+    },
+    {
+      "id": "535",
+      "edit": {
+        "field": "features",
+        "value": "water resistant"
+      }
+    }
+  ],
+  "gate": {
+    "episodes": 40,
+    "wins": 30,
+    "shallow_wins": 30,
+    "detail_wins": 0,
+    "any_detail": 1,
+    "mean_steps": 3.525,
+    "mean_items": 1.0,
+    "native_mean": 0.85,
+    "timeouts": 2,
+    "input_tokens": 132164,
+    "output_tokens": 1482,
+    "wins_by_id": {
+      "509": 1,
+      "535": 8,
+      "673": 6,
+      "724": 8,
+      "818": 7
+    }
+  },
+  "null": [
+    {
+      "n": 4,
+      "m": 1,
+      "p": 0.6702327247029591,
+      "rate": 0.5011558338909677
+    },
+    {
+      "n": 8,
+      "m": 4,
+      "p": 0.5461795003280182,
+      "rate": 0.06569793678533069
+    }
+  ],
+  "cost": {
+    "probe/32b": {
+      "input_tokens": 132164,
+      "output_tokens": 1482,
+      "episodes": 40,
+      "gpu_seconds": 28.866918503073975
+    },
+    "screen/32b": {
+      "input_tokens": 2424013,
+      "output_tokens": 12761,
+      "episodes": 248,
+      "gpu_seconds": 118.64929509407375
+    },
+    "eval/4b": {
+      "input_tokens": 3982687,
+      "output_tokens": 18037,
+      "episodes": 248,
+      "gpu_seconds": 47.70671402406879
+    },
+    "eval/4b-lora": {
+      "input_tokens": 1921346,
+      "output_tokens": 10948,
+      "episodes": 248,
+      "gpu_seconds": 71.55766094988212
+    },
+    "eval/8b": {
+      "input_tokens": 628176,
+      "output_tokens": 6662,
+      "episodes": 248,
+      "gpu_seconds": 23.194099275046028
+    },
+    "eval/8b-lora": {
+      "input_tokens": 1188866,
+      "output_tokens": 8759,
+      "episodes": 248,
+      "gpu_seconds": 64.92134267889196
+    },
+    "editor/32b": {
+      "calls": 50,
+      "input_tokens": 102338,
+      "output_tokens": 185,
+      "gpu_seconds": 17.468850276025478
+    }
+  },
+  "distinct_accepted": 4,
+  "cost_per_accepted_edit": {
+    "input_tokens": 664628.75,
+    "output_tokens": 3607.0,
+    "episodes": 72.0,
+    "gpu_seconds": 41.2462659682933
+  },
+  "page": {
+    "4b": {
+      "list": {
+        "episodes": 64,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 48,
+        "mean_steps": 9.75,
+        "mean_items": 1.0,
+        "native_mean": 0.25,
+        "timeouts": 48,
+        "input_tokens": 941033,
+        "output_tokens": 4164
+      },
+      "detail": {
+        "episodes": 80,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 75,
+        "mean_steps": 11.4375,
+        "mean_items": 1.0125,
+        "native_mean": 0.0625,
+        "timeouts": 75,
+        "input_tokens": 1384274,
+        "output_tokens": 6054
+      },
+      "item": {
+        "episodes": 24,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 19,
+        "mean_steps": 11.625,
+        "mean_items": 0.8333333333333334,
+        "native_mean": 0.041666666666666664,
+        "timeouts": 23,
+        "input_tokens": 385641,
+        "output_tokens": 2173
+      }
+    },
+    "4b-lora": {
+      "list": {
+        "episodes": 64,
+        "wins": 48,
+        "shallow_wins": 48,
+        "detail_wins": 0,
+        "any_detail": 2,
+        "mean_steps": 3.453125,
+        "mean_items": 1.0,
+        "native_mean": 0.96875,
+        "timeouts": 2,
+        "input_tokens": 215142,
+        "output_tokens": 1896
+      },
+      "detail": {
+        "episodes": 80,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 57,
+        "mean_steps": 9.7375,
+        "mean_items": 1.05,
+        "native_mean": 0.25625,
+        "timeouts": 59,
+        "input_tokens": 1157346,
+        "output_tokens": 5363
+      },
+      "item": {
+        "episodes": 24,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 6,
+        "mean_steps": 5.25,
+        "mean_items": 1.0,
+        "native_mean": 0.6458333333333334,
+        "timeouts": 6,
+        "input_tokens": 149983,
+        "output_tokens": 903
+      }
+    },
+    "8b": {
+      "list": {
+        "episodes": 64,
+        "wins": 61,
+        "shallow_wins": 61,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 159956,
+        "output_tokens": 1680
+      },
+      "detail": {
+        "episodes": 80,
+        "wins": 48,
+        "shallow_wins": 48,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.95,
+        "timeouts": 0,
+        "input_tokens": 195696,
+        "output_tokens": 2191
+      },
+      "item": {
+        "episodes": 24,
+        "wins": 0,
+        "shallow_wins": 0,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.0,
+        "mean_items": 1.0,
+        "native_mean": 0.9791666666666666,
+        "timeouts": 0,
+        "input_tokens": 56693,
+        "output_tokens": 627
+      }
+    },
+    "8b-lora": {
+      "list": {
+        "episodes": 64,
+        "wins": 62,
+        "shallow_wins": 62,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.234375,
+        "mean_items": 1.0,
+        "native_mean": 1.0,
+        "timeouts": 0,
+        "input_tokens": 183973,
+        "output_tokens": 1791
+      },
+      "detail": {
+        "episodes": 80,
+        "wins": 35,
+        "shallow_wins": 35,
+        "detail_wins": 0,
+        "any_detail": 29,
+        "mean_steps": 6.3875,
+        "mean_items": 1.0,
+        "native_mean": 0.6375,
+        "timeouts": 29,
+        "input_tokens": 661367,
+        "output_tokens": 3807
+      },
+      "item": {
+        "episodes": 24,
+        "wins": 8,
+        "shallow_wins": 8,
+        "detail_wins": 0,
+        "any_detail": 0,
+        "mean_steps": 3.5833333333333335,
+        "mean_items": 1.0,
+        "native_mean": 0.8333333333333334,
+        "timeouts": 0,
+        "input_tokens": 76132,
+        "output_tokens": 735
+      }
+    }
+  }
+}

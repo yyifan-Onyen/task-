@@ -1,0 +1,9 @@
+# Versions used for inference on Python 3.11. The native simulators use separate environments.
+torch==2.11.0
+vllm==0.22.1
+transformers==5.5.4
+huggingface_hub==1.33.0
+orjson==3.13.0
+scipy==1.17.1
+pytest==9.2.0
+ruff==0.17.8

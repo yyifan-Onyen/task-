@@ -1,0 +1,11 @@
+{
+  "replayed": {
+    "eval": 992,
+    "steps": 7772,
+    "probe": 40,
+    "screen": 248,
+    "witnesses": 109
+  },
+  "batches": 51,
+  "files_sha256": "b838188e616745b62e58fdaa3c00eec817a228701f8de27616025f9cc9aeb78c"
+}

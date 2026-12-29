@@ -1,0 +1,90 @@
+{
+  "4b": {
+    "episodes": 48,
+    "wins": 10,
+    "replayed": 48,
+    "by_task": {
+      "pick_cool_then_place_in_recep": 1,
+      "pick_and_place_simple": 0,
+      "pick_clean_then_place_in_recep": 8,
+      "pick_heat_then_place_in_recep": 1,
+      "look_at_obj_in_light": 0,
+      "pick_two_obj_and_place": 0
+    },
+    "weight": {
+      "policy": "4b",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    },
+    "gpu_seconds": 118.28271175199188,
+    "steps": 1291,
+    "output_tokens": 8708
+  },
+  "4b-lora": {
+    "episodes": 48,
+    "wins": 24,
+    "replayed": 48,
+    "by_task": {
+      "pick_cool_then_place_in_recep": 1,
+      "pick_and_place_simple": 7,
+      "pick_clean_then_place_in_recep": 8,
+      "pick_heat_then_place_in_recep": 8,
+      "look_at_obj_in_light": 0,
+      "pick_two_obj_and_place": 0
+    },
+    "weight": {
+      "policy": "4b-lora",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "5f0a52f0ae91cdf06f31bda4ba09cf3244e7418360431e48ca32e4c2b7a86242"
+    },
+    "gpu_seconds": 110.26233424001839,
+    "steps": 990,
+    "output_tokens": 6471
+  },
+  "8b": {
+    "episodes": 48,
+    "wins": 17,
+    "replayed": 48,
+    "by_task": {
+      "pick_cool_then_place_in_recep": 4,
+      "pick_and_place_simple": 8,
+      "pick_clean_then_place_in_recep": 2,
+      "pick_heat_then_place_in_recep": 0,
+      "look_at_obj_in_light": 3,
+      "pick_two_obj_and_place": 0
+    },
+    "weight": {
+      "policy": "8b",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "gpu_seconds": 123.42725984600838,
+    "steps": 1282,
+    "output_tokens": 9366
+  },
+  "8b-lora": {
+    "episodes": 48,
+    "wins": 40,
+    "replayed": 48,
+    "by_task": {
+      "pick_cool_then_place_in_recep": 8,
+      "pick_and_place_simple": 8,
+      "pick_clean_then_place_in_recep": 8,
+      "pick_heat_then_place_in_recep": 8,
+      "look_at_obj_in_light": 8,
+      "pick_two_obj_and_place": 0
+    },
+    "weight": {
+      "policy": "8b-lora",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "74661a9f0937a71c711698b0336ddbae850e54d61b3515df851b572b99dc403f"
+    },
+    "gpu_seconds": 99.03700809302973,
+    "steps": 807,
+    "output_tokens": 5495
+  }
+}
