@@ -73,6 +73,7 @@ class Study:
             load(dir / "stability/summary.json") if (dir / "stability/summary.json").exists() else None
         )
         self.decoder = load(dir / "decoder_check.json")
+        self.reissues = load(dir / "evaluation_replays.json")
         self.visits = load(dir / "handoffs.json")
         self.course = load(dir / "course_example.json")
         self.slide_pages = 15 + int(self.control is not None) + int(bool(self.course))
@@ -121,6 +122,13 @@ class Study:
 
     def alf_rate(self, model, arm, scope="all"):
         return one(self.alf, model=model, arm=arm, scope=scope)
+
+    def replay_total(self, key, *, part, env=None):
+        return sum(
+            r[key]
+            for r in self.reissues["details"]
+            if r["part"] == part and (env is None or r["env"] == env)
+        )
 
     def access_rows(self, arm):
         rows = []

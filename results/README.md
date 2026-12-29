@@ -60,6 +60,7 @@ CSV 使用带 BOM 的 UTF-8，压缩文件采用 gzip。可直接使用 `pandas.
 - `decoder_check.json` 按模型、环境、权重与轨迹来源区分增量解码和 Transformers 整段计算的结果。两种路径每次都看到完全相同的已有 token。每条新命令的第一个 token 单独汇总。KL 以整段计算的分布为参照，温度与训练一致，单位为 nat。
 - `cache_recovery.json` 对照 WebShop 4B 普通组首个种子的第 18 号采样批。各卡分别使用 296 页与 512 页重新采样，same_across_allocations 是同一张卡两次完整轨迹一致的条数。exact_rows 是与已提交训练轨迹一致的条数。fixed 为另一项检查，按固定命令重放第 17 号批，在 173 页缓存上触发重建。new_tokens_before_rebuild 是复查时重建前的实测生成量。原先两次中断没有保存未提交的轨迹，不能将复查数视为失败进程的直接计数。
 - `stability/` 如有，表示让同一权重在新的模拟器进程中重新做题。它与 `evaluation_replays.csv` 中固定命令的回放检查分开。`episodes.csv.gz` 每行将两轮结果一一配对，`first_step=0` 表示整条一致。`first_difference` 为最早出现的不同项，`actions_changed`、`reward_changed` 与 `success_changed` 可以同时发生。`effects.csv` 以两轮各自的自主减普通差值为基础，`change` 为第二轮减第一轮。
+- 复测的 `stability/summary.json` 中，`main_macro` 仅在全部六项主测试复测完成时给出，沿用六项等权。ScienceWorld 的完整测试集与主测试有重合，未再次计入平均。
 - `deferral/` 中的 `training.csv`、训练轨迹和适配器仅含只推迟方案。`success.csv` 与 `contrasts.csv` 从主表复用同种子的普通和自主方案，实现逐题配对。该目录的资源和复查计数不重复计入主实验。
 
 运行 `bash scripts/verify_results.sh` 可对照数字表、逐题与逐批记录以及各项区间。若需原始命令、可见观察及精确 token ID，请使用项目说明中的 `scripts.trace` 工具和单独的轨迹包。

@@ -17,7 +17,7 @@
 <tbody>{% for x in r.effects %}<tr><th scope="row">{{ x.model.upper() }}　{{ ENV[x.env] }}{{ ' 全部 1,819 题' if x.population=='full' else '' }}</th>
 <td>{{ pp(x.original_delta) }}</td><td>{{ pp(x.repeat_delta) }}</td><td>{{ pp(x.change) }}</td></tr>{% endfor %}</tbody>
 </table></div>
-<p class="note">差值和变化的单位均为百分点。补充集计数与主集互斥。完整 ScienceWorld 结果合并主集和补充集。重复评测共享试题与权重，不增加独立样本量。</p>
+<p class="note">{% if r.main_macro %}六项主比较的等权平均差由 {{ pp(r.main_macro.original_delta) }} 变为 {{ pp(r.main_macro.repeat_delta) }} 个百分点。{% endif %}差值与变化均为百分点。完整 ScienceWorld 合并主集和补充集。两轮共享试题与权重，不增加独立样本量。</p>
 {% else %}
 <p>固定命令回放用来检验环境重新执行相同动作时的反应。模型再看到变化的观察时也可能改变动作，因此仅靠固定命令回放无法估计重新决策带来的变化。</p>
 <h3>接手后仍能完成任务吗？</h3>

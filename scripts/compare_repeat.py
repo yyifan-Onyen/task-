@@ -151,6 +151,25 @@ def estimate(ledger, m, env, parts, seeds):
     )
 
 
+def main_effect(effects, plan):
+    """Compare the two passes on exactly the original six equally weighted cells."""
+    cells = [r for r in effects if r["population"] == "main"]
+    keys = {(r["model"], r["env"]) for r in cells}
+    assert len(keys) == len(cells)
+    if keys != {(m, e) for m in plan["models"] for e in plan["envs"]}:
+        return None
+    fields = (
+        "original_self",
+        "original_baseline",
+        "original_delta",
+        "repeat_self",
+        "repeat_baseline",
+        "repeat_delta",
+        "change",
+    )
+    return {k: mean(r[k] for r in cells) for k in fields}
+
+
 def analyze(root, out):
     plan = protocol()
     checks = load(out / "audit.json")
@@ -204,6 +223,15 @@ def analyze(root, out):
             eff = estimate(matched, m, e, pops, plan["seeds"])
             assert abs(eff["original_delta"] - primary[m, e, eff["population"]]) < 1e-12
             effects.append(eff)
+    overall = main_effect(effects, plan)
+    if overall is not None:
+        (principal,) = [v for v in combined["macro"] if v["first"] == "self" and v["second"] == "baseline"]
+        for field, column in (
+            ("original_self", "left"),
+            ("original_baseline", "right"),
+            ("original_delta", "delta"),
+        ):
+            assert abs(overall[field] - principal[column]) < 1e-12
     return dict(
         scope=scope,
         evaluations=len(matched),
@@ -211,6 +239,7 @@ def analyze(root, out):
         totals=aggregate(rows),
         partitions=[dict(env=e, part=p, **aggregate(r)) for (e, p), r in by_part.items()],
         effects=effects,
+        main_macro=overall,
     )
 
 

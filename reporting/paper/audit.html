@@ -17,7 +17,7 @@
 <p class="note">ALFWorld 曾发现命令缓存未区分具体容器。修正后，两个规模都重新采样并排除旧记录。{{ s.qa.alf_command_equivalence.checked }} 项命令及 1,920 条初始轨迹经独立复查一致。WebShop 使用原始商品、文本交互和判分逻辑，在本地索引的商品记录为 1,181,370 条。</p>
 {% if extra_qa %}
 {% set z=extra_qa.summary.sciworld %}
-<p class="note">额外重发日志中的测试命令，检查模拟器稳定性。ScienceWorld 的 {{ integer(z.episodes) }} 次复查中 {{ integer(z.differences) }} 条有差异，{{ integer(z.reward_changed) }} 条最终分数变化，{{ integer(z.success_changed) }} 条成败变化。其他两环境未出现差异。复查沿用旧命令，无法模拟策略看到新观察后改变动作，故不替换任何测试记录。</p>
+<p class="note">按原测试命令重新执行，ScienceWorld 有 {{ integer(z.differences) }} / {{ integer(z.episodes) }} 条轨迹出现差异，{{ integer(z.reward_changed) }} 条最终分数改变。三环境主测试共 {{ integer(s.replay_total('success_changed',part='test')) }} 条成败变化，ScienceWorld 补充集 {{ integer(s.replay_total('success_changed',part='extended')) }} 条。重放沿用旧命令，无法模拟策略看到新观察后的选择，保留第一次测试记录。</p>
 {% endif %}
 <h3>结果能支持的范围</h3>
 <p><b>{{ s.conclusion() }}。</b> {{ s.uncertainty() }} 这次对比限于 Qwen3、固定训练题池、所选步数上限与 LoRA 预算。训练前可以抵达的状态决定了候选范围，无法由此判断全新任务类型或更大规模训练的表现。</p>

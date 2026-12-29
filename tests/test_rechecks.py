@@ -4,7 +4,7 @@ import copy
 
 import pytest
 
-from scripts.compare_repeat import aggregate, discrepancy
+from scripts.compare_repeat import aggregate, discrepancy, main_effect
 from scripts.repeat import DEST, entries, repeat_jobs
 from scripts.trace import visits
 from tgte.io import save
@@ -63,6 +63,35 @@ def test_stability_uses_first_cause_but_also_checks_later_outcomes():
     changed["initial"]["obs"] = "different"
     with pytest.raises(AssertionError):
         discrepancy(original, changed)
+
+
+def test_repeat_macro_requires_all_six_main_cells_and_excludes_expanded_population():
+    plan = protocol()
+    rows = []
+    for model in plan["models"]:
+        for env in plan["envs"]:
+            value = (1 + len(rows)) / 10
+            rows.append(
+                dict(
+                    model=model,
+                    env=env,
+                    population="main",
+                    original_self=value,
+                    original_baseline=0.1,
+                    original_delta=value - 0.1,
+                    repeat_self=value + 0.02,
+                    repeat_baseline=0.1,
+                    repeat_delta=value - 0.08,
+                    change=0.02,
+                )
+            )
+    assert main_effect(rows[:-1], plan) is None
+    with pytest.raises(AssertionError):
+        main_effect([*rows, rows[0]], plan)
+    stats = main_effect([*rows, dict(rows[1], population="full", change=0.5)], plan)
+    assert stats["original_delta"] == pytest.approx(0.25)
+    assert stats["repeat_delta"] == pytest.approx(0.27)
+    assert stats["change"] == pytest.approx(0.02)
 
 
 def test_native_reissue_counts_original_numbered_menu_and_checks_every_id(tmp_path):

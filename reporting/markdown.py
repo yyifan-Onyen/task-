@@ -309,7 +309,7 @@ def control_pages(s, directory):
 def quality(s, directory):
     check = load(directory / "decoder_check.json")
     qa = s.qa
-    opened = load(directory / "evaluation_replays.json")["summary"]
+    opened = s.reissues["summary"]
     science = opened["sciworld"]
     solutions = [qa[k + "_solutions"] for k in ENV]
     stability = directory / "stability/summary.json"
@@ -325,6 +325,21 @@ def quality(s, directory):
         f"其中有 {integer(science['numbered_menu'])} 条首次差异发生在含编号菜单的观察，"
         f"这类轨迹有 {integer(science['numeric_reply'])} 条随后使用了数字命令。"
         "保留第一次评测。训练中回放无法核对时丢弃对应起点。",
+        grid(
+            ["原始题集", "固定命令回放", "出现差异", "最终分数变化", "成败变化"],
+            [
+                [
+                    ("主测试" if part == "test" else "补充集") + " · " + ENV[env],
+                    *[
+                        integer(s.replay_total(k, part=part, env=env))
+                        for k in ("episodes", "differences", "reward_changed", "success_changed")
+                    ],
+                ]
+                for part in ("test", "extended")
+                for env in ENV
+                if part == "test" or env == "sciworld"
+            ],
+        ),
         f"- **解码。** 对 {integer(check['rows'])} 次训练集交互逐 token 固定历史，将分页解码与 Transformers 整段计算对照。"
         f"共 {integer(check['tokens'])} 个位置，最高分 token 不同的有 {integer(check['top1_different'])} 个，"
         f"一致率为 {pct(check['top1_agreement'], 3)}，平均 KL 为 {check['mean_kl_nats']:.6g} nat。"
@@ -342,6 +357,14 @@ def quality(s, directory):
             f"复测范围内，自主减普通的差值变动绝对值最大为 {100 * max(changes):.2f} 个百分点。"
             "两轮不合并。[复测分项](../../results/stability/effects.csv)。"
         )
+        if r["main_macro"]:
+            macro = r["main_macro"]
+            lines.append(
+                f"单独重算六项主比较，复测时普通组成功率为 {pct(macro['repeat_baseline'], 2)}，"
+                f"自主组为 {pct(macro['repeat_self'], 2)}。自主减普通的差值从 "
+                f"{pp(macro['original_delta'])} 变为 {pp(macro['repeat_delta'])} 个百分点。"
+                "两轮共享权重、题目及训练种子，复测不能用来增加样本量。"
+            )
     lines += [
         "- **外推。** 三个种子共享各自规模和环境的初始轨迹与选点。区间衡量已训练策略在既定题型上的不确定性，"
         "没有覆盖重新采集整套起始轨迹、全新房屋或新模型架构的变化。各项区间未经多重比较校正。",

@@ -521,9 +521,13 @@ def stability(deck, s):
             size=14.7,
         )
         spread = 100 * max(abs(e["change"]) for e in summary["effects"])
-        p.text(
-            43, 323, 875, 32, f"自主减普通的成功率差，复测时最多变化 {spread:.2f} 个百分点", 17, INK, True
+        macro = summary["main_macro"]
+        description = (
+            f"六项等权平均差由 {pp(macro['original_delta'])} 变为 {pp(macro['repeat_delta'])} 个百分点，单项最大变化 {spread:.2f} 个百分点"
+            if macro
+            else f"自主减普通的成功率差，复测时最多变化 {spread:.2f} 个百分点"
         )
+        p.text(43, 323, 875, 32, description, 17, INK, True)
         p.text(
             43,
             360,
