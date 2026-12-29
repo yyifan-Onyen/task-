@@ -1,0 +1,42 @@
+{
+  "509": {
+    "terms": [
+      "bookcase",
+      "steel frame"
+    ],
+    "title": "bookcase",
+    "navigation": "verify-v2"
+  },
+  "535": {
+    "terms": [
+      "monocular",
+      "bird watching"
+    ],
+    "title": "monocular",
+    "navigation": "verify-v2"
+  },
+  "673": {
+    "terms": [
+      "sardines",
+      "wild caught"
+    ],
+    "title": "sardines",
+    "navigation": "verify-v2"
+  },
+  "724": {
+    "terms": [
+      "tongue cleaner",
+      "stainless steel"
+    ],
+    "title": "tongue",
+    "navigation": "verify-v2"
+  },
+  "818": {
+    "terms": [
+      "screen protector",
+      "tempered glass"
+    ],
+    "title": "screen protector",
+    "navigation": "verify-v2"
+  }
+}

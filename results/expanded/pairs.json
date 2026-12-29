@@ -1,0 +1,949 @@
+{
+  "products": 1181430,
+  "pairs": [
+    {
+      "left": {
+        "field": "title",
+        "value": "face wash"
+      },
+      "right": {
+        "field": "features",
+        "value": "face mask"
+      },
+      "within_search": 1,
+      "id": "10095",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 799
+      },
+      "right": {
+        "field": "features",
+        "value": "eye makeup"
+      },
+      "within_search": 1,
+      "id": "10095",
+      "left_count": 5,
+      "right_count": 9,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "metal frame"
+      },
+      "right": {
+        "field": "features",
+        "value": "dining chair"
+      },
+      "within_search": 2,
+      "id": "10467",
+      "left_count": 10,
+      "right_count": 10,
+      "overlap": 3,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "metal frame"
+      },
+      "right": {
+        "field": "features",
+        "value": "stainless steel"
+      },
+      "within_search": 2,
+      "id": "10467",
+      "left_count": 10,
+      "right_count": 3,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "kitchen island"
+      },
+      "right": {
+        "field": "features",
+        "value": "dining chair"
+      },
+      "within_search": 2,
+      "id": "10467",
+      "left_count": 33,
+      "right_count": 10,
+      "overlap": 3,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "kitchen island"
+      },
+      "right": {
+        "field": "features",
+        "value": "stainless steel"
+      },
+      "within_search": 2,
+      "id": "10467",
+      "left_count": 33,
+      "right_count": 3,
+      "overlap": 3,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "faux leather"
+      },
+      "right": {
+        "field": "features",
+        "value": "non slip"
+      },
+      "within_search": 1,
+      "id": "10467",
+      "left_count": 20,
+      "right_count": 21,
+      "overlap": 3,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 3488
+      },
+      "right": {
+        "field": "features",
+        "value": "bpa free"
+      },
+      "within_search": 1,
+      "id": "1097",
+      "left_count": 15,
+      "right_count": 2,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 3488
+      },
+      "right": {
+        "field": "description",
+        "value": "individually wrapped"
+      },
+      "within_search": 1,
+      "id": "1097",
+      "left_count": 15,
+      "right_count": 2,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "wireless headset"
+      },
+      "right": {
+        "field": "description",
+        "value": "fast charging"
+      },
+      "within_search": 1,
+      "id": "11180",
+      "left_count": 94,
+      "right_count": 43,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "wireless headset"
+      },
+      "right": {
+        "field": "features",
+        "value": "gaming headset"
+      },
+      "within_search": 1,
+      "id": "11180",
+      "left_count": 94,
+      "right_count": 200,
+      "overlap": 6,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "monocular telescope"
+      },
+      "right": {
+        "field": "description",
+        "value": "carrying case"
+      },
+      "within_search": 1,
+      "id": "1155",
+      "left_count": 54,
+      "right_count": 5,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "monocular telescope"
+      },
+      "right": {
+        "field": "features",
+        "value": "carrying case"
+      },
+      "within_search": 1,
+      "id": "1155",
+      "left_count": 54,
+      "right_count": 8,
+      "overlap": 3,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "quad core"
+      },
+      "right": {
+        "field": "features",
+        "value": "digital camera"
+      },
+      "within_search": 1,
+      "id": "11565",
+      "left_count": 37,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "quad core"
+      },
+      "right": {
+        "field": "description",
+        "value": "hard drive"
+      },
+      "within_search": 1,
+      "id": "11565",
+      "left_count": 37,
+      "right_count": 29,
+      "overlap": 16,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "quad core"
+      },
+      "right": {
+        "field": "features",
+        "value": "hard drive"
+      },
+      "within_search": 1,
+      "id": "11565",
+      "left_count": 37,
+      "right_count": 34,
+      "overlap": 7,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 1299
+      },
+      "right": {
+        "field": "features",
+        "value": "fat free"
+      },
+      "within_search": 1,
+      "id": "11881",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "gmo free"
+      },
+      "right": {
+        "field": "features",
+        "value": "fat free"
+      },
+      "within_search": 1,
+      "id": "11881",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "fast charging"
+      },
+      "right": {
+        "field": "features",
+        "value": "high resolution"
+      },
+      "within_search": 1,
+      "id": "11957",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "fast charging"
+      },
+      "right": {
+        "field": "description",
+        "value": "high resolution"
+      },
+      "within_search": 1,
+      "id": "11957",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 2898
+      },
+      "right": {
+        "field": "features",
+        "value": "power amplifier"
+      },
+      "within_search": 2,
+      "id": "11957",
+      "left_count": 2,
+      "right_count": 2,
+      "overlap": 2,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "remote control"
+      },
+      "right": {
+        "field": "features",
+        "value": "power amplifier"
+      },
+      "within_search": 2,
+      "id": "11957",
+      "left_count": 3,
+      "right_count": 2,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "solid wood"
+      },
+      "right": {
+        "field": "description",
+        "value": "easy clean"
+      },
+      "within_search": 1,
+      "id": "1289",
+      "left_count": 7,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "solid wood"
+      },
+      "right": {
+        "field": "features",
+        "value": "memory foam"
+      },
+      "within_search": 1,
+      "id": "1289",
+      "left_count": 7,
+      "right_count": 115,
+      "overlap": 4,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "travel size"
+      },
+      "right": {
+        "field": "description",
+        "value": "gluten free"
+      },
+      "within_search": 2,
+      "id": "1961",
+      "left_count": 10,
+      "right_count": 11,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "travel size"
+      },
+      "right": {
+        "field": "features",
+        "value": "gluten free"
+      },
+      "within_search": 2,
+      "id": "1961",
+      "left_count": 10,
+      "right_count": 9,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "coconut oil"
+      },
+      "right": {
+        "field": "description",
+        "value": "gluten free"
+      },
+      "within_search": 2,
+      "id": "1961",
+      "left_count": 12,
+      "right_count": 11,
+      "overlap": 6,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "coconut oil"
+      },
+      "right": {
+        "field": "features",
+        "value": "gluten free"
+      },
+      "within_search": 2,
+      "id": "1961",
+      "left_count": 12,
+      "right_count": 9,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "water tank"
+      },
+      "right": {
+        "field": "features",
+        "value": "fresh breath"
+      },
+      "within_search": 1,
+      "id": "2204",
+      "left_count": 1,
+      "right_count": 2,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 990
+      },
+      "right": {
+        "field": "features",
+        "value": "long lasting"
+      },
+      "within_search": 1,
+      "id": "2204",
+      "left_count": 33,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "tongue scraper"
+      },
+      "right": {
+        "field": "features",
+        "value": "bad breath"
+      },
+      "within_search": 1,
+      "id": "2204",
+      "left_count": 2,
+      "right_count": 7,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 698
+      },
+      "right": {
+        "field": "description",
+        "value": "charging cable"
+      },
+      "within_search": 1,
+      "id": "2429",
+      "left_count": 62,
+      "right_count": 136,
+      "overlap": 14,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 698
+      },
+      "right": {
+        "field": "description",
+        "value": "power bank"
+      },
+      "within_search": 1,
+      "id": "2429",
+      "left_count": 62,
+      "right_count": 12,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "non gmo"
+      },
+      "right": {
+        "field": "description",
+        "value": "nut free"
+      },
+      "within_search": 1,
+      "id": "2641",
+      "left_count": 20,
+      "right_count": 6,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "boxer briefs"
+      },
+      "right": {
+        "field": "features",
+        "value": "fashion design"
+      },
+      "within_search": 1,
+      "id": "3190",
+      "left_count": 8,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "boxer briefs"
+      },
+      "right": {
+        "field": "description",
+        "value": "fashion design"
+      },
+      "within_search": 1,
+      "id": "3190",
+      "left_count": 8,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 1899
+      },
+      "right": {
+        "field": "features",
+        "value": "fashion design"
+      },
+      "within_search": 1,
+      "id": "3190",
+      "left_count": 18,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 1899
+      },
+      "right": {
+        "field": "description",
+        "value": "fashion design"
+      },
+      "within_search": 1,
+      "id": "3190",
+      "left_count": 18,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "office desk"
+      },
+      "right": {
+        "field": "features",
+        "value": "wine cabinet"
+      },
+      "within_search": 1,
+      "id": "3571",
+      "left_count": 29,
+      "right_count": 16,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "office desk"
+      },
+      "right": {
+        "field": "description",
+        "value": "wine cabinet"
+      },
+      "within_search": 1,
+      "id": "3571",
+      "left_count": 29,
+      "right_count": 31,
+      "overlap": 3,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "eco friendly"
+      },
+      "right": {
+        "field": "features",
+        "value": "book shelf"
+      },
+      "within_search": 2,
+      "id": "3571",
+      "left_count": 2,
+      "right_count": 6,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "home office"
+      },
+      "right": {
+        "field": "features",
+        "value": "wine cabinet"
+      },
+      "within_search": 1,
+      "id": "3571",
+      "left_count": 108,
+      "right_count": 16,
+      "overlap": 4,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "home office"
+      },
+      "right": {
+        "field": "description",
+        "value": "wine cabinet"
+      },
+      "within_search": 1,
+      "id": "3571",
+      "left_count": 108,
+      "right_count": 31,
+      "overlap": 5,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "body lotion"
+      },
+      "right": {
+        "field": "description",
+        "value": "shea butter"
+      },
+      "within_search": 1,
+      "id": "521",
+      "left_count": 2,
+      "right_count": 2,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "body lotion"
+      },
+      "right": {
+        "field": "features",
+        "value": "shea butter"
+      },
+      "within_search": 1,
+      "id": "521",
+      "left_count": 2,
+      "right_count": 3,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "body lotion"
+      },
+      "right": {
+        "field": "features",
+        "value": "argan oil"
+      },
+      "within_search": 1,
+      "id": "521",
+      "left_count": 2,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "body lotion"
+      },
+      "right": {
+        "field": "description",
+        "value": "argan oil"
+      },
+      "within_search": 1,
+      "id": "521",
+      "left_count": 2,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "coaxial cable"
+      },
+      "right": {
+        "field": "description",
+        "value": "blu ray"
+      },
+      "within_search": 1,
+      "id": "5986",
+      "left_count": 22,
+      "right_count": 21,
+      "overlap": 10,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "dvd player"
+      },
+      "right": {
+        "field": "features",
+        "value": "long lasting"
+      },
+      "within_search": 1,
+      "id": "5986",
+      "left_count": 11,
+      "right_count": 10,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "individually wrapped"
+      },
+      "right": {
+        "field": "description",
+        "value": "quality ingredients"
+      },
+      "within_search": 1,
+      "id": "6740",
+      "left_count": 3,
+      "right_count": 5,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "individually wrapped"
+      },
+      "right": {
+        "field": "features",
+        "value": "keto friendly"
+      },
+      "within_search": 1,
+      "id": "6740",
+      "left_count": 3,
+      "right_count": 44,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "hair trimmer"
+      },
+      "right": {
+        "field": "features",
+        "value": "hair styling"
+      },
+      "within_search": 1,
+      "id": "681",
+      "left_count": 1,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": true
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "low calorie"
+      },
+      "right": {
+        "field": "description",
+        "value": "grain free"
+      },
+      "within_search": 1,
+      "id": "7251",
+      "left_count": 2,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "hyaluronic acid"
+      },
+      "right": {
+        "field": "features",
+        "value": "animal testing"
+      },
+      "within_search": 1,
+      "id": "8345",
+      "left_count": 2,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "max_cents",
+        "value": 1400
+      },
+      "right": {
+        "field": "features",
+        "value": "hyaluronic acid"
+      },
+      "within_search": 1,
+      "id": "9323",
+      "left_count": 19,
+      "right_count": 25,
+      "overlap": 5,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "eye cream"
+      },
+      "right": {
+        "field": "features",
+        "value": "animal testing"
+      },
+      "within_search": 1,
+      "id": "9323",
+      "left_count": 7,
+      "right_count": 6,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "mobile phone"
+      },
+      "right": {
+        "field": "description",
+        "value": "dust proof"
+      },
+      "within_search": 1,
+      "id": "9827",
+      "left_count": 2,
+      "right_count": 4,
+      "overlap": 2,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "mobile phone"
+      },
+      "right": {
+        "field": "features",
+        "value": "phone holder"
+      },
+      "within_search": 1,
+      "id": "9827",
+      "left_count": 2,
+      "right_count": 12,
+      "overlap": 1,
+      "same_catalog_set": false
+    },
+    {
+      "left": {
+        "field": "title",
+        "value": "individually wrapped"
+      },
+      "right": {
+        "field": "description",
+        "value": "quality ingredients"
+      },
+      "within_search": 1,
+      "id": "9974",
+      "left_count": 3,
+      "right_count": 1,
+      "overlap": 1,
+      "same_catalog_set": false
+    }
+  ]
+}

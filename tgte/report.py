@@ -39,7 +39,7 @@ def null_peak(n, m):
 
 def cost(folder):
     result = {}
-    for phase in ("probe", "screen", "eval"):
+    for phase in ("probe", "screen", "null", "eval"):
         for sub in sorted((folder / phase).glob("*/")):
             measured = dict(input_tokens=0, output_tokens=0, episodes=0, gpu_seconds=0.0)
             for f in sub.glob("*.json"):
@@ -65,7 +65,7 @@ def cost(folder):
 
 def selection(spec):
     result = {}
-    for arm in METHODS:
+    for arm in METHODS + tuple(spec.get("legacy", [])):
         if arm not in spec["arms"]:
             continue
         slots = [c for cs in spec["selection"][arm] for c in cs]
@@ -87,6 +87,7 @@ def selection(spec):
 def analyze(folder, out):
     pool = load_spec(folder / "frozen.json")
     tasks, arms = pool["tasks"], pool["arms"]
+    policies = pool.get("policies", POLICIES)
     report = dict(
         seeds=len(tasks),
         pool_sha256=digest(pool),
@@ -100,12 +101,13 @@ def analyze(folder, out):
         null=[null_peak(4, 1), null_peak(N, M)],
     )
     scores, per_seed, any_success = {}, [], set()
-    for model in POLICIES:
+    for model in policies:
         path = folder / "eval" / model
         data = groups(path, pool["variants"], "eval", model)
         meta = [read(f)["model"] for f in path.glob("*.json")]
         assert len({digest(m) for m in meta}) == 1
         report["weights"][model] = {k: v for k, v in meta[0].items() if k not in ("path", "adapter")}
+        any_success.update(k for k, rs in data.items() if any(r["ok"] for r in rs))
         scores[model] = {}
         maps = {}
         for arm, edits in arms.items():
@@ -115,8 +117,6 @@ def analyze(folder, out):
                 rs = data[k]
                 maps[arm].append(rs)
                 wins = sum(r["ok"] for r in rs)
-                if wins:
-                    any_success.add(k)
                 per_seed.append(
                     dict(
                         model=model,
@@ -155,6 +155,8 @@ def analyze(folder, out):
                     s[other] - s["decision-evidence"]
                 )
     for size in ("4b", "8b"):
+        if size not in scores or size + "-lora" not in scores:
+            continue
         for arm in arms:
             report["contrasts"][size + " LoRA minus base " + arm] = interval(
                 scores[size + "-lora"][arm] - scores[size][arm]
@@ -180,7 +182,7 @@ def analyze(folder, out):
                 for name in ("input_tokens", "output_tokens", "episodes", "gpu_seconds")
             }
         report["page"] = dict()
-        for model in POLICIES:
+        for model in policies:
             data = groups(folder / "eval" / model, pool["variants"], "eval", model)
             buckets = {}
             for v in pool["variants"]:

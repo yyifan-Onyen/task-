@@ -1,15 +1,16 @@
 """Audit whether list/detail edits agree beyond the search results, for title-constrained tasks."""
 
 import argparse
+from collections import defaultdict
 from pathlib import Path
 
 import orjson
 
-from tgte.core import contains, db, digest, meets, order, passes, read, write
+from tgte.core import contains, db, digest, meets, norm, order, passes, read, write
 
 
-def check(folder):
-    menus = [read(p) for p in sorted((folder / "menus").glob("*.json"))]
+def check(folder, menu_subdir="menus"):
+    menus = [read(p) for p in sorted((folder / menu_subdir).glob("*.json"))]
     pairs = []
     for menu in menus:
         assert menu["task"]["title"]
@@ -33,21 +34,28 @@ def check(folder):
     count = 0
     by_id = {p["task"]["id"]: p["task"] for p in pairs}
     found = {(p["task"]["id"], digest(p[side])): set() for p in pairs for side in ("left", "right")}
+    first = defaultdict(list)
+    edits = defaultdict(dict)
+    for task in by_id.values():
+        first[norm(task["title"]).split()[0]].append(task)
+    for pair in pairs:
+        for side in ("left", "right"):
+            edit = pair[side]
+            edits[pair["task"]["id"]][digest(edit)] = edit
     for (doc,) in db().execute("SELECT doc FROM products"):
         count += 1
         p = orjson.loads(doc)
-        for t in by_id.values():
+        # A match must contain the first normalized title word. This prefilter never
+        # drops a match, even for multi-word titles or titles with punctuation.
+        for t in (t for word in set(norm(p["Title"]).split()) for t in first.get(word, ())):
             if not contains(p["Title"], t["title"]):
                 continue
             o = order(p, {})
             if not passes(t, o):
                 continue
-            for pair in pairs:
-                if pair["task"] != t:
-                    continue
-                for e in (pair["left"], pair["right"]):
-                    if meets(o, e):
-                        found[t["id"], digest(e)].add(p["asin"])
+            for code, edit in edits[t["id"]].items():
+                if meets(o, edit):
+                    found[t["id"], code].add(p["asin"])
     for pair in pairs:
         task = pair.pop("task")
         left, right = [found[task["id"], digest(pair[side])] for side in ("left", "right")]
@@ -65,7 +73,15 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("folder", type=Path)
     p.add_argument("out", type=Path)
+    p.add_argument("--menus", choices=("menus", "verified"), default="menus")
     args = p.parse_args()
-    stats = check(args.folder)
+    stats = check(args.folder, args.menus)
     write(args.out / "pairs.json", stats)
-    print(stats)
+    print(
+        stats["products"],
+        "products,",
+        len(stats["pairs"]),
+        "pairs,",
+        sum(x["same_catalog_set"] for x in stats["pairs"]),
+        "equal",
+    )

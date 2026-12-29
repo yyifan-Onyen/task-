@@ -126,6 +126,9 @@ def seeds(path):
         if isinstance(entry, dict):
             assert contains(text, entry["title"])
             tasks[-1]["title"] = entry["title"]
+            if "navigation" in entry:
+                assert entry["navigation"] in ("verify-v1", "verify-v2")
+                tasks[-1]["navigation"] = entry["navigation"]
         used.add(g["asin"])
     return tasks
 

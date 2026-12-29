@@ -1,0 +1,20 @@
+{
+  "episodes": 40,
+  "wins": 32,
+  "shallow_wins": 28,
+  "detail_wins": 4,
+  "any_detail": 11,
+  "mean_steps": 3.775,
+  "mean_items": 1.0,
+  "native_mean": 0.9,
+  "timeouts": 0,
+  "input_tokens": 148880,
+  "output_tokens": 1250,
+  "wins_by_id": {
+    "509": 1,
+    "535": 8,
+    "673": 7,
+    "724": 8,
+    "818": 8
+  }
+}

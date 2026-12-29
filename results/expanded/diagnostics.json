@@ -1,0 +1,4224 @@
+{
+  "versions_screened": 253,
+  "menu_entries": 1268,
+  "verified": 895,
+  "menu_outcomes": {
+    "no_old_solution_invalidated": 373,
+    "valid": 895
+  },
+  "seeds_with_choices": 49,
+  "seeds_with_mixed_successes": 19,
+  "differ_from_decision": {
+    "random": 41,
+    "outcome-only": 45,
+    "trajectory": 46,
+    "success-only": 16,
+    "no-cost": 2,
+    "cost-only": 24,
+    "always-detail": 27
+  },
+  "empirical_null": [
+    {
+      "n": 4,
+      "m": 1,
+      "eligible": 44,
+      "false_positives": 13,
+      "rate": {
+        "estimate": 0.29545454545454547,
+        "ci95": [
+          0.1590909090909091,
+          0.4318181818181818
+        ]
+      },
+      "by_seed": [
+        {
+          "id": "11881",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "1694",
+          "parent": 3,
+          "probe": 2,
+          "null": 4,
+          "passed": true
+        },
+        {
+          "id": "3190",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "1947",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11575",
+          "parent": 4,
+          "probe": 3,
+          "null": 4,
+          "passed": true
+        },
+        {
+          "id": "10638",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11565",
+          "parent": 4,
+          "probe": 3,
+          "null": 3,
+          "passed": true
+        },
+        {
+          "id": "11217",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "9827",
+          "parent": 2,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "825",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "10467",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "4642",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "7673",
+          "parent": 4,
+          "probe": 3,
+          "null": 4,
+          "passed": true
+        },
+        {
+          "id": "7187",
+          "parent": 4,
+          "probe": 4,
+          "null": 3,
+          "passed": true
+        },
+        {
+          "id": "2827",
+          "parent": 4,
+          "probe": 4,
+          "null": 3,
+          "passed": true
+        },
+        {
+          "id": "10377",
+          "parent": 3,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "731",
+          "parent": 4,
+          "probe": 3,
+          "null": 4,
+          "passed": true
+        },
+        {
+          "id": "7061",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "9323",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "4196",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "10930",
+          "parent": 4,
+          "probe": 4,
+          "null": 3,
+          "passed": true
+        },
+        {
+          "id": "6662",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "11907",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "1289",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "6707",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "10159",
+          "parent": 0,
+          "probe": 2,
+          "null": 1,
+          "passed": false
+        },
+        {
+          "id": "2641",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "5586",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "9548",
+          "parent": 2,
+          "probe": 3,
+          "null": 2,
+          "passed": false
+        },
+        {
+          "id": "11362",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "7933",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "1598",
+          "parent": 3,
+          "probe": 3,
+          "null": 2,
+          "passed": true
+        },
+        {
+          "id": "2925",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "1961",
+          "parent": 2,
+          "probe": 0,
+          "null": 2,
+          "passed": false
+        },
+        {
+          "id": "6151",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11180",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "7390",
+          "parent": 1,
+          "probe": 0,
+          "null": 1,
+          "passed": false
+        },
+        {
+          "id": "1155",
+          "parent": 2,
+          "probe": 3,
+          "null": 1,
+          "passed": true
+        },
+        {
+          "id": "6776",
+          "parent": 1,
+          "probe": 2,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "2784",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "11957",
+          "parent": 2,
+          "probe": 2,
+          "null": 3,
+          "passed": false
+        },
+        {
+          "id": "10095",
+          "parent": 1,
+          "probe": 4,
+          "null": 3,
+          "passed": false
+        },
+        {
+          "id": "8345",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "5986",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "5175",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "521",
+          "parent": 3,
+          "probe": 4,
+          "null": 2,
+          "passed": true
+        },
+        {
+          "id": "7191",
+          "parent": 0,
+          "probe": 1,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "7251",
+          "parent": 3,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "7414",
+          "parent": 0,
+          "probe": 1,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11346",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "4541",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "9974",
+          "parent": 0,
+          "probe": 2,
+          "null": 1,
+          "passed": false
+        },
+        {
+          "id": "681",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "2429",
+          "parent": 4,
+          "probe": 3,
+          "null": 4,
+          "passed": true
+        },
+        {
+          "id": "9129",
+          "parent": 3,
+          "probe": 3,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "2658",
+          "parent": 2,
+          "probe": 3,
+          "null": 2,
+          "passed": false
+        },
+        {
+          "id": "1097",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "3571",
+          "parent": 4,
+          "probe": 4,
+          "null": 3,
+          "passed": true
+        },
+        {
+          "id": "6740",
+          "parent": 4,
+          "probe": 4,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "2204",
+          "parent": 0,
+          "probe": 2,
+          "null": 1,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "m": 4,
+      "eligible": 48,
+      "false_positives": 1,
+      "rate": {
+        "estimate": 0.020833333333333332,
+        "ci95": [
+          0.0,
+          0.0625
+        ]
+      },
+      "by_seed": [
+        {
+          "id": "11881",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "1694",
+          "parent": 7,
+          "probe": 5,
+          "null": 6,
+          "passed": false
+        },
+        {
+          "id": "3190",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "1947",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11575",
+          "parent": 8,
+          "probe": 7,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "10638",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11565",
+          "parent": 7,
+          "probe": 7,
+          "null": 5,
+          "passed": false
+        },
+        {
+          "id": "11217",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "9827",
+          "parent": 3,
+          "probe": 1,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "825",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "10467",
+          "parent": 0,
+          "probe": 1,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "4642",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "7673",
+          "parent": 8,
+          "probe": 6,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "7187",
+          "parent": 7,
+          "probe": 8,
+          "null": 6,
+          "passed": false
+        },
+        {
+          "id": "2827",
+          "parent": 8,
+          "probe": 7,
+          "null": 7,
+          "passed": false
+        },
+        {
+          "id": "10377",
+          "parent": 7,
+          "probe": 7,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "731",
+          "parent": 8,
+          "probe": 7,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "7061",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "9323",
+          "parent": 8,
+          "probe": 7,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "4196",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "10930",
+          "parent": 7,
+          "probe": 8,
+          "null": 6,
+          "passed": false
+        },
+        {
+          "id": "6662",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "11907",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "1289",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "6707",
+          "parent": 8,
+          "probe": 8,
+          "null": 7,
+          "passed": false
+        },
+        {
+          "id": "10159",
+          "parent": 1,
+          "probe": 4,
+          "null": 2,
+          "passed": false
+        },
+        {
+          "id": "2641",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "5586",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "9548",
+          "parent": 6,
+          "probe": 5,
+          "null": 5,
+          "passed": false
+        },
+        {
+          "id": "11362",
+          "parent": 8,
+          "probe": 7,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "7933",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "1598",
+          "parent": 4,
+          "probe": 6,
+          "null": 5,
+          "passed": false
+        },
+        {
+          "id": "2925",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "1961",
+          "parent": 2,
+          "probe": 1,
+          "null": 3,
+          "passed": false
+        },
+        {
+          "id": "6151",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "11180",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "7390",
+          "parent": 1,
+          "probe": 0,
+          "null": 3,
+          "passed": false
+        },
+        {
+          "id": "1155",
+          "parent": 5,
+          "probe": 4,
+          "null": 1,
+          "passed": true
+        },
+        {
+          "id": "6776",
+          "parent": 2,
+          "probe": 3,
+          "null": 5,
+          "passed": false
+        },
+        {
+          "id": "2784",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "11957",
+          "parent": 5,
+          "probe": 6,
+          "null": 7,
+          "passed": false
+        },
+        {
+          "id": "10095",
+          "parent": 5,
+          "probe": 7,
+          "null": 5,
+          "passed": false
+        },
+        {
+          "id": "8345",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "5986",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "5175",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "521",
+          "parent": 6,
+          "probe": 6,
+          "null": 3,
+          "passed": false
+        },
+        {
+          "id": "7191",
+          "parent": 0,
+          "probe": 1,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "7251",
+          "parent": 7,
+          "probe": 7,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "7414",
+          "parent": 1,
+          "probe": 1,
+          "null": 1,
+          "passed": false
+        },
+        {
+          "id": "11346",
+          "parent": 0,
+          "probe": 0,
+          "null": 0,
+          "passed": false
+        },
+        {
+          "id": "4541",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "9974",
+          "parent": 2,
+          "probe": 4,
+          "null": 1,
+          "passed": false
+        },
+        {
+          "id": "681",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "2429",
+          "parent": 8,
+          "probe": 7,
+          "null": 7,
+          "passed": false
+        },
+        {
+          "id": "9129",
+          "parent": 6,
+          "probe": 5,
+          "null": 7,
+          "passed": false
+        },
+        {
+          "id": "2658",
+          "parent": 6,
+          "probe": 5,
+          "null": 4,
+          "passed": false
+        },
+        {
+          "id": "1097",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "3571",
+          "parent": 8,
+          "probe": 8,
+          "null": 7,
+          "passed": false
+        },
+        {
+          "id": "6740",
+          "parent": 8,
+          "probe": 8,
+          "null": 8,
+          "passed": false
+        },
+        {
+          "id": "2204",
+          "parent": 1,
+          "probe": 5,
+          "null": 3,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "by_seed": [
+    {
+      "id": "11881",
+      "wins": 8,
+      "shallow": 0,
+      "detail": 8,
+      "valid": 6,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "olive oil"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "description",
+            "value": "olive oil"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 2299
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "olive oil"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "olive oil"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "olive oil"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "fat free"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "fat free"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1694",
+      "wins": 5,
+      "shallow": 3,
+      "detail": 2,
+      "valid": 6,
+      "fields": [
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 8999
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "non gmo"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 8999
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "max_cents",
+            "value": 8999
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "dietary fiber"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 8999
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "dietary fiber"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "dietary fiber"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3190",
+      "wins": 8,
+      "shallow": 5,
+      "detail": 2,
+      "valid": 6,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 1899
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 1899
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 1899
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "fashion design"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "fashion design"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "fashion design"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "boxer briefs"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "boxer briefs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1947",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "11575",
+      "wins": 7,
+      "shallow": 7,
+      "detail": 0,
+      "valid": 16,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "cruelty free"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "cruelty free"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "sensitive skin"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10638",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "11565",
+      "wins": 7,
+      "shallow": 7,
+      "detail": 0,
+      "valid": 4,
+      "fields": [
+        "description",
+        "features",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "digital camera"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "hard drive"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "description",
+            "value": "hard drive"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "digital camera"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "digital camera"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "digital camera"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "digital camera"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "digital camera"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11217",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "9827",
+      "wins": 1,
+      "shallow": 1,
+      "detail": 0,
+      "valid": 14,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "mobile phone"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "phone holder"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "phone holder"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "yellow"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "dust proof"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 899
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "dust proof"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "dust proof"
+          }
+        ]
+      }
+    },
+    {
+      "id": "825",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "10467",
+      "wins": 1,
+      "shallow": 0,
+      "detail": 1,
+      "valid": 21,
+      "fields": [
+        "description",
+        "features",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "pu leather"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "bar stool"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "bar stool"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "blue"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "dining chair"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "blue"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "easy clean"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "easy clean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4642",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "7673",
+      "wins": 6,
+      "shallow": 3,
+      "detail": 3,
+      "valid": 29,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "option",
+            "key": "size",
+            "value": "1-series"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 10000
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 10000
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "size",
+            "value": "1-series"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "camera tripod"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "size",
+            "value": "1-series"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "easy use"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "easy use"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7187",
+      "wins": 8,
+      "shallow": 4,
+      "detail": 4,
+      "valid": 10,
+      "fields": [
+        "description",
+        "features",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "soy wax"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "soy wax"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "soy wax"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "soy wax"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "soy wax"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "soy wax"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "soy wax"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "dining room"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2827",
+      "wins": 7,
+      "shallow": 3,
+      "detail": 4,
+      "valid": 15,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "home decor"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 999
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 999
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "long lasting"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "long lasting"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "long lasting"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "dining room"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "dining room"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10377",
+      "wins": 7,
+      "shallow": 7,
+      "detail": 0,
+      "valid": 21,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "height adjustable"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "height adjustable"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 7499
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "pendant light"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "pendant light"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "pendant light"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "pendant light"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "pendant light"
+          }
+        ]
+      }
+    },
+    {
+      "id": "731",
+      "wins": 7,
+      "shallow": 6,
+      "detail": 1,
+      "valid": 22,
+      "fields": [
+        "description",
+        "features",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "travel size"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "leak proof"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "leak proof"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "clear"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "travel bottles"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "clear"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "travel bottles"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "body wash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7061",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "9323",
+      "wins": 7,
+      "shallow": 7,
+      "detail": 0,
+      "valid": 13,
+      "fields": [
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 1400
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "hyaluronic acid"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 2405
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "max_cents",
+            "value": 2405
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "animal testing"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 2405
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "animal testing"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "animal testing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4196",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 22,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "hand crafted"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 649
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 649
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "hand crafted"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "hand crafted"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "hand crafted"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "hand crafted"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "hand crafted"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10930",
+      "wins": 8,
+      "shallow": 4,
+      "detail": 4,
+      "valid": 25,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "dry clean"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "polo shirts"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 434
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "slim fit"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "slim fit"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "slim fit"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "mens shirts"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "mens shirts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6662",
+      "wins": 8,
+      "shallow": 7,
+      "detail": 1,
+      "valid": 17,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "mobile phone"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 11999
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 11999
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "coaxial cable"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "coaxial cable"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "coaxial cable"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "coaxial cable"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "coaxial cable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11907",
+      "wins": 8,
+      "shallow": 7,
+      "detail": 1,
+      "valid": 24,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "olive oil"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 2999
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 1147
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "damaged hair"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "damaged hair"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "damaged hair"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "hair oil"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "hair oil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1289",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 24,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "blue"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "button tufted"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "button tufted"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6707",
+      "wins": 8,
+      "shallow": 5,
+      "detail": 3,
+      "valid": 15,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "permanent hair"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "clinically proven"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "permanent hair"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "permanent hair"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "permanent hair"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "beauty salon"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "beauty salon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10159",
+      "wins": 4,
+      "shallow": 4,
+      "detail": 0,
+      "valid": 8,
+      "fields": [
+        "description",
+        "features",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "non slip"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "bunk bed"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "long lasting"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "long lasting"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "long lasting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2641",
+      "wins": 8,
+      "shallow": 7,
+      "detail": 1,
+      "valid": 23,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "dairy free"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 498
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "sea salt"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "dairy free"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "dairy free"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "dairy free"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "dairy free"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "dairy free"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5586",
+      "wins": 8,
+      "shallow": 2,
+      "detail": 6,
+      "valid": 18,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "stainless steel"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 3395
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 1999
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "stainless steel"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "stainless steel"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "stainless steel"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "hair brush"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "hair brush"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9548",
+      "wins": 5,
+      "shallow": 2,
+      "detail": 3,
+      "valid": 19,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "storage box"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 974
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 600
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "orange"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "storage box"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "orange"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "eco friendly"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "eco friendly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11362",
+      "wins": 7,
+      "shallow": 7,
+      "detail": 0,
+      "valid": 24,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 1395
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 2299
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "hair growth"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "max_cents",
+            "value": 1290
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "essential oils"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 1290
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "essential oils"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "essential oils"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7933",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "1598",
+      "wins": 6,
+      "shallow": 0,
+      "detail": 5,
+      "valid": 6,
+      "fields": [
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "black pepper"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 1249
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "gluten free"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "max_cents",
+            "value": 1399
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "gluten free"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 1399
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "gluten free"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "gluten free"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2925",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 22,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 2599
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 2599
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "white finish"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "white finish"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "white finish"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "white finish"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "wood frame"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1961",
+      "wins": 1,
+      "shallow": 0,
+      "detail": 1,
+      "valid": 26,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "yellow"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "oral hygiene"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "natural ingredients"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "quality materials"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "quality materials"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "quality materials"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "quality materials"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "quality materials"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6151",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "11180",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 26,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "ac adapter"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 24800
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 24800
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "audio cable"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "audio cable"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "audio cable"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "audio cable"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "audio cable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7390",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "1155",
+      "wins": 4,
+      "shallow": 0,
+      "detail": 4,
+      "valid": 25,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 1061
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 3939
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "carrying case"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "silver"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "carrying case"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 6999
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "carrying case"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "carrying case"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6776",
+      "wins": 3,
+      "shallow": 0,
+      "detail": 2,
+      "valid": 23,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 13728
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "quad core"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "quad core"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "tf card"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "high definition"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "glass screen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2784",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 10,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "quad core"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 42500
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 42500
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "hard drive"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "hard drive"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "hard drive"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "hard drive"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "hard drive"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11957",
+      "wins": 6,
+      "shallow": 0,
+      "detail": 6,
+      "valid": 13,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "high resolution"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "power amplifier"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "power amplifier"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "max_cents",
+            "value": 2898
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "high resolution"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 2898
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "wireless remote"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "wireless remote"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10095",
+      "wins": 7,
+      "shallow": 6,
+      "detail": 1,
+      "valid": 18,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "machine washable"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "eco friendly"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "makeup remover"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "machine washable"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "machine washable"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "machine washable"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "eye makeup"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "eye makeup"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8345",
+      "wins": 8,
+      "shallow": 6,
+      "detail": 2,
+      "valid": 24,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "anti aging"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 1149
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 799
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "anti aging"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "anti aging"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "anti aging"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "anti aging"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "anti aging"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5986",
+      "wins": 8,
+      "shallow": 5,
+      "detail": 2,
+      "valid": 28,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "heavy duty"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 1899
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 699
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "heavy duty"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "heavy duty"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "heavy duty"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "heavy duty"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "heavy duty"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5175",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "521",
+      "wins": 6,
+      "shallow": 5,
+      "detail": 1,
+      "valid": 30,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "green"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 2569
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "parfum spray"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "alcohol free"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "alcohol free"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "alcohol free"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "alcohol free"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "alcohol free"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7191",
+      "wins": 1,
+      "shallow": 1,
+      "detail": 0,
+      "valid": 3,
+      "fields": [
+        "features"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "power cable"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "power adapter"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "power cable"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "power adapter"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "power adapter"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "power adapter"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "power adapter"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "power adapter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7251",
+      "wins": 7,
+      "shallow": 5,
+      "detail": 2,
+      "valid": 28,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "dietary fiber"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "low carb"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "low carb"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "plant based"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "plant based"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "plant based"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "plant based"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "plant based"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7414",
+      "wins": 1,
+      "shallow": 0,
+      "detail": 1,
+      "valid": 22,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 1369
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "description",
+            "value": "long lasting"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "highly pigmented"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "max_cents",
+            "value": 1309
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "high quality"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "max_cents",
+            "value": 1309
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "high quality"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "high quality"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11346",
+      "wins": 0,
+      "shallow": 0,
+      "detail": 0,
+      "valid": 0,
+      "fields": [],
+      "choices": {
+        "random": [],
+        "outcome-only": [],
+        "trajectory": [],
+        "decision-evidence": [],
+        "success-only": [],
+        "no-cost": [],
+        "cost-only": [],
+        "always-detail": []
+      }
+    },
+    {
+      "id": "4541",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 1,
+      "fields": [
+        "features"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "imported zipper"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9974",
+      "wins": 4,
+      "shallow": 0,
+      "detail": 4,
+      "valid": 27,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "natural ingredients"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "description",
+            "value": "keto friendly"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 1698
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "flavor name",
+            "value": "sweet citrus"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "black pepper"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "flavor name",
+            "value": "sweet citrus"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "black pepper"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "black pepper"
+          }
+        ]
+      }
+    },
+    {
+      "id": "681",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 17,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "title",
+            "value": "stainless steel"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "stainless steel"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "stainless steel"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "high quality"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "high quality"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "high quality"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "high quality"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "high quality"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2429",
+      "wins": 7,
+      "shallow": 7,
+      "detail": 0,
+      "valid": 26,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "samsung galaxy"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "fast charging"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "description",
+            "value": "pro max"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "power adapter"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "power adapter"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "power adapter"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "power adapter"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "power adapter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9129",
+      "wins": 5,
+      "shallow": 0,
+      "detail": 5,
+      "valid": 26,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "office desk"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 13998
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "black"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "storage space"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2658",
+      "wins": 5,
+      "shallow": 0,
+      "detail": 5,
+      "valid": 28,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "features",
+            "value": "cotton spandex"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "black"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 2999
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "description",
+            "value": "daily wear"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "description",
+            "value": "daily wear"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "daily wear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1097",
+      "wins": 8,
+      "shallow": 6,
+      "detail": 2,
+      "valid": 15,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "option",
+            "key": "color",
+            "value": "white"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "tea bags"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "description",
+            "value": "herbal tea"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "bpa free"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "bpa free"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "bpa free"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "bpa free"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "bpa free"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3571",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 14,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "wine cabinet"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "title",
+            "value": "home decor"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "title",
+            "value": "home decor"
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "wine cabinet"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "wine cabinet"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "wine cabinet"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "wine cabinet"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "wine cabinet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6740",
+      "wins": 8,
+      "shallow": 8,
+      "detail": 0,
+      "valid": 25,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "option",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "max_cents",
+            "value": 898
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "features",
+            "value": "low sodium"
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 898
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "non gmo"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "non gmo"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "non gmo"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "non gmo"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "description",
+            "value": "black pepper"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2204",
+      "wins": 5,
+      "shallow": 5,
+      "detail": 0,
+      "valid": 10,
+      "fields": [
+        "description",
+        "features",
+        "max_cents",
+        "title"
+      ],
+      "choices": {
+        "random": [
+          {
+            "field": "description",
+            "value": "bad breath"
+          }
+        ],
+        "outcome-only": [
+          {
+            "field": "max_cents",
+            "value": 990
+          }
+        ],
+        "trajectory": [
+          {
+            "field": "max_cents",
+            "value": 1999
+          }
+        ],
+        "decision-evidence": [
+          {
+            "field": "features",
+            "value": "fresh breath"
+          }
+        ],
+        "success-only": [
+          {
+            "field": "features",
+            "value": "fresh breath"
+          }
+        ],
+        "no-cost": [
+          {
+            "field": "features",
+            "value": "fresh breath"
+          }
+        ],
+        "cost-only": [
+          {
+            "field": "features",
+            "value": "fresh breath"
+          }
+        ],
+        "always-detail": [
+          {
+            "field": "features",
+            "value": "fresh breath"
+          }
+        ]
+      }
+    }
+  ]
+}

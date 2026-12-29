@@ -23,7 +23,7 @@ def search(browser, task):
     return routes
 
 
-def offers(task, routes):
+def offers(task, routes, limit=6):
     raw = defaultdict(dict)
     for asin in routes:
         p = product(asin)
@@ -72,7 +72,7 @@ def offers(task, routes):
     menu = []
     for field in COST:
         values = sorted(raw[field].values(), key=lambda e: digest([task["id"], e]))
-        menu.extend(values[:6])
+        menu.extend(values[:limit])
     return sorted(menu, key=lambda e: digest([e, task["id"]]))
 
 
@@ -116,6 +116,13 @@ def evidence(task, rows, edit):
     wins = [r for r in rows if r["ok"]]
     failed = [outcome(r["frames"][-1]) for r in rows if not r["ok"] and r["frames"][-1]["done"]]
     fields = [seen(r, edit) for r in wins]
+    available = [True] * len(wins)
+    if task.get("navigation") == "verify-v2" and edit["field"] == "option":
+        # A non-existent option is outside Phi(o), not missed evidence.
+        available = [
+            edit["key"] in {k.lower() for k in (product(r["frames"][-1]["asin"]).get("options") or {})}
+            for r in wins
+        ]
     excluded = [r["repeat"] for r in wins if not meets(outcome(r["frames"][-1]), edit)]
     if edit["field"] == "max_cents":
         errors = sum(o["cents"] >= task["below"] for o in failed)
@@ -123,7 +130,15 @@ def evidence(task, rows, edit):
         errors = 0  # seed tasks have no required selection
     else:
         errors = sum(
-            any(not meets(o, dict(field="phrase", value=v)) for v in task["terms"]) for o in failed
+            (
+                any(not meets(o, dict(field="phrase", value=v)) for v in task["terms"])
+                or (
+                    task.get("navigation") == "verify-v2"
+                    and "title" in task
+                    and not contains(o["title"], task["title"])
+                )
+            )
+            for o in failed
         )
     return dict(
         first_observed=fields,
@@ -132,7 +147,10 @@ def evidence(task, rows, edit):
         excluded=excluded,
         q=len(excluded) / len(wins) if wins else None,
         cost=COST[edit["field"]],
-        u=fields.count(None) / len(wins) if wins else None,
+        u=sum(first is None and exists for first, exists in zip(fields, available, strict=True)) / len(wins)
+        if wins
+        else None,
+        available=available,
         errors=errors,
         expected_action={
             "features": "click[features]",

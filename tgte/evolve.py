@@ -180,15 +180,12 @@ def worker(folder, tasks):
             run_batch(model, browser, info, folder, task, to_screen(proposal), "screen")
 
 
-def freeze(folder, tasks):
-    proposals = [read(folder / "menus" / (t["id"] + ".json")) for t in tasks]
-    probe = groups(folder / "probe/32b", original(tasks), "probe", "32b")
-    variants = [v for proposal in proposals for v in to_screen(proposal)]
-    scored = groups(folder / "screen/32b", variants, "screen", "32b")
-    counts = {k: sum(r["ok"] for r in rs) for k, rs in scored.items()}
+def select_arms(proposals, tasks, probe, scored, *, n=N, m=M, local=LOCAL):
+    """Project ordered slots onto a fixed screening budget. Never re-rank with screen scores."""
+    counts = {k: sum(r["ok"] for r in rs[:n]) for k, rs in scored.items()}
     arms = dict(Seed=[None] * len(tasks), Redundant=[control(t) for t in tasks])
     stats = {}
-    for arm in METHODS + LOCAL:
+    for arm in METHODS + local:
         edits, audit = [], []
         for proposal, task in zip(proposals, tasks, strict=True):
             assert proposal["task"] == task
@@ -198,7 +195,7 @@ def freeze(folder, tasks):
             for i in proposal["selected"][arm]:
                 c = proposal["options"][i]
                 child = counts.get(key(dict(task=task, edit=c["edit"]))) if arm in METHODS else None
-                keep = c["valid"] and (arm in LOCAL or screen(counts[base], child))
+                keep = c["valid"] and (arm in local or screen(counts[base], child, m))
                 candidates.append(
                     dict(
                         index=i,
@@ -215,6 +212,15 @@ def freeze(folder, tasks):
             audit.append(candidates)
         arms[arm] = edits
         stats[arm] = audit
+    return arms, stats
+
+
+def freeze(folder, tasks):
+    proposals = [read(folder / "menus" / (t["id"] + ".json")) for t in tasks]
+    probe = groups(folder / "probe/32b", original(tasks), "probe", "32b")
+    variants = [v for proposal in proposals for v in to_screen(proposal)]
+    scored = groups(folder / "screen/32b", variants, "screen", "32b")
+    arms, stats = select_arms(proposals, tasks, probe, scored)
     versions = [dict(task=t, edit=e) for edits in arms.values() for t, e in zip(tasks, edits, strict=True)]
     save_spec(folder / "frozen.json", versions, tasks=tasks, arms=arms, selection=stats, n=N, m=M)
     print(

@@ -20,6 +20,21 @@ SYSTEM = (
 )
 
 
+NAVIGATION = (
+    " Verify every requested phrase before buying. If the title already confirms all the requested phrases, "
+    "you can buy directly. Otherwise inspect click[Features] or click[Description] to check missing evidence. "
+    "On a detail page, use click[< Prev] to return to the product before any other click. "
+    "Only buttons on the current page work. To compare another product, use click[< Prev] on the product page."
+)
+
+
+BROWSING = (
+    " If unsure whether a product meets a requirement, check Features or Description. "
+    "When the title provides enough evidence, you can buy directly. "
+    "Use only buttons shown in the current observation."
+)
+
+
 def model_info(policy, adapter_seed=20261228, env="webshop"):
     size = policy.split("-")[0]
     name, commit = MODELS["selector" if size == "32b" else size]
@@ -94,10 +109,20 @@ class Model:
 
 
 def prompt(row, system=SYSTEM, limit=K):
+    if row.get("task", {}).get("navigation") == "verify-v1":
+        system += NAVIGATION
+    guided = row.get("task", {}).get("navigation") == "verify-v2"
+    if guided:
+        system += BROWSING
     text = "<|im_start|>system\n" + system + "<|im_end|>\n"
     seen = {}
     for i, state in enumerate(row["frames"]):
         obs = state["obs"]
+        detail = (
+            "[button] < Prev [button_]" in obs
+            and "[button] Buy Now [button_]" not in obs
+            and "Total results:" not in obs
+        )
         if len(obs) > 400 and obs in seen:
             obs = f"Exactly the same observation as at step {seen[obs]}."
         else:
@@ -105,6 +130,8 @@ def prompt(row, system=SYSTEM, limit=K):
         obs = re.sub(r"[ \t]+", " ", obs).replace(
             "[button] Search [button_]", "Search field: search[keywords]"
         )
+        if guided and detail:
+            obs += "\nThe Buy Now button is absent. Use click[< Prev] to return to the product page."
         text += (
             f"<|im_start|>user\nStep {i} ({limit - i} actions left)\n{obs}"
             "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
