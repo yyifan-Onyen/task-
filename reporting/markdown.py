@@ -208,6 +208,40 @@ def probe_feedback(s):
     ]
 
 
+def alf_outcomes(s):
+    rows = []
+    for m in s.plan["models"]:
+        for arm in s.plan["arms"]:
+            r = s.alf_rate(m, arm)
+            rows.append(
+                [
+                    m.upper(),
+                    ARM[arm],
+                    r["no_pickup"],
+                    r["no_tool"],
+                    r["after_tool"],
+                    r["other_incomplete"],
+                    r["success"],
+                ]
+            )
+    a = one(s.alf_pairs, model="8b", winner="baseline")
+    b = one(s.alf_pairs, model="8b", winner="self")
+    return [
+        "## ALFWorld 从头测试时在哪里停下",
+        "在主表产生后，逐条查找原生环境的确认消息，区分未拿到目标物品、拿到但未按要求处理、"
+        "处理后仍失败和其余题拿到后失败。拿错类别不计入拿到。每行合并 134 题的三个种子，"
+        "共 402 次交互，四类失败与成功互斥。",
+        grid(["模型", "方案", "未拿到目标", "拿到未处理", "处理后失败", "其余题拿到后失败", "成功"], rows),
+        f"需要清洗、加热或冷却的 75 题共 225 次交互，8B 普通组成功 {s.alf_rate('8b', 'baseline', 'tool')['success']} 次，"
+        f"自主组成功 {s.alf_rate('8b', 'self', 'tool')['success']} 次。其余 59 题分别成功 "
+        f"{s.alf_rate('8b', 'baseline', 'other')['success']} 和 {s.alf_rate('8b', 'self', 'other')['success']} 次。",
+        f"逐题、逐种子配对，8B 只有普通组成功的 {a['n']} 对中，自主组有 {a['no_pickup']} 次未拿到目标。"
+        f"只有自主组成功的 {b['n']} 对中，普通组有 {b['no_pickup']} 次未拿到目标。"
+        "这是对[已记录结果](../../results/alf_outcomes.csv)的事后描述，无法据此把差距归因给特定训练事件。"
+        "另见[仅一方成功的配对](../../results/alf_discordant.csv)。",
+    ]
+
+
 def extended_table(s):
     rows = []
     for m in s.plan["models"]:
@@ -391,6 +425,7 @@ def render(directory):
         "每格依次列出仅自主组成功、仅普通组成功的题数。两个模型在相同分区上评测，每个末次权重每道题从零步贪心执行一次。"
         "先在同一道题上平均三个训练种子的差异，再按题平均。主区间在房间、任务类型或商品类别内配对抽题 20,000 次。",
         paired_table(s),
+        *alf_outcomes(s),
         "## ScienceWorld 的全部 1,819 个测试变体",
         extended_table(s),
         f"主实验连同原版及补充测试，共 {integer(total_eval)} 次从头评测。此表合并原有 240 题与其余 1,579 题，每题计一次，"

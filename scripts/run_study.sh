@@ -23,6 +23,7 @@ if [[ -n "${REPEAT_SCOPE:-}" ]]; then
     CUDA_VISIBLE_DEVICES="" .venv/bin/python -m scripts.compare_repeat --scope "$REPEAT_SCOPE"
 fi
 bash scripts/check_evaluation.sh
+CUDA_VISIBLE_DEVICES="" .venv/bin/python -m scripts.alf_outcomes
 CUDA_VISIBLE_DEVICES="" .venv/bin/python -m scripts.diagnostics --replays
 CUDA_VISIBLE_DEVICES="" .venv/bin/python -m scripts.execution
 bash scripts/verify_results.sh

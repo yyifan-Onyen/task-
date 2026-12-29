@@ -12,6 +12,7 @@ from fontTools.ttLib import TTFont
 from playwright.sync_api import sync_playwright
 from pptx import Presentation
 
+from reporting.paper import SECTIONS
 from reporting.printfile import DATA, launch
 from reporting.summary import Study, pct, pp
 from tgte.io import load, save
@@ -160,7 +161,7 @@ if __name__ == "__main__":
     for name in ["slides", "report"]:
         pages = pdf_report(base / f"TGTE-{name}.pdf", args.checks, name)
         if name == "report":
-            assert len(pages) == 13 + int((args.results / "deferral/summary.json").exists())
+            assert len(pages) == len(SECTIONS) - int(source.control is None)
         first = normalized(pages[0])
         for m, e in source.cells:
             for arm in ("base", "baseline", "self", "reference"):

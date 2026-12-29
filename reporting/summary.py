@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import defaultdict
 from statistics import mean
 
+from tgte.exposure import table
 from tgte.io import load
 from tgte.study import protocol
 
@@ -74,7 +75,8 @@ class Study:
         self.decoder = load(dir / "decoder_check.json")
         self.visits = load(dir / "handoffs.json")
         self.course = load(dir / "course_example.json")
-        self.slide_pages = 14 + int(self.control is not None) + int(bool(self.course))
+        self.slide_pages = 15 + int(self.control is not None) + int(bool(self.course))
+        self.read_alf(dir)
         selfs = {
             (r["model"], r["env"], r["seed"]): r["final_adapter"]
             for r in self.data["training"]
@@ -97,6 +99,28 @@ class Study:
 
     def average(self, first="self", second="baseline"):
         return one(self.data["macro"], first=first, second=second)
+
+    def read_alf(self, directory):
+        def counts(name):
+            return [
+                {k: (int(v) if v.isdigit() else v) for k, v in r.items()} for r in table(directory / name)
+            ]
+
+        self.alf = counts("alf_outcomes.csv")
+        self.alf_pairs = counts("alf_discordant.csv")
+        for model in self.plan["models"]:
+            for arm in ["base", *self.plan["arms"]]:
+                row = self.alf_rate(model, arm)
+                rate = self.rate(model, "alfworld", arm)
+                assert row["success"] == rate["wins"] and row["n"] == rate["trials"]
+                for k in ("success", "n", "no_pickup"):
+                    assert row[k] == sum(self.alf_rate(model, arm, scope)[k] for scope in ("tool", "other"))
+            comparisons = self.effect(model, "alfworld")["paired"]
+            for arm, k in [("baseline", "losses"), ("self", "wins")]:
+                assert one(self.alf_pairs, model=model, winner=arm)["n"] == sum(x[k] for x in comparisons)
+
+    def alf_rate(self, model, arm, scope="all"):
+        return one(self.alf, model=model, arm=arm, scope=scope)
 
     def access_rows(self, arm):
         rows = []

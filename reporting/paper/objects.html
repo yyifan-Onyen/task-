@@ -1,0 +1,26 @@
+<h2>从头做家务时，模型在哪一步停下？</h2>
+<p class="lead">针对 ALFWorld 的 134 道未见题，逐步查找模拟器是否确认模型拿到了目标物品。其中 75 题要求清洗、加热或冷却，再检查模拟器是否确认对同一编号的物品做了指定处理。</p>
+<h3>每种方案都从头尝试 402 次</h3>
+<div class="scroll"><table>
+<thead><tr><th>模型与方案</th><th>未拿到目标</th><th>拿到但未处理</th><th>处理后失败</th><th>其余题拿到后失败</th><th>成功</th></tr></thead>
+<tbody>{% for m in plan.models %}{% for arm in plan.arms %}
+{% set r=s.alf_rate(m,arm) %}
+<tr{% if loop.first %} class="divide"{% endif %}><th scope="row">{{ m.upper() }}　{{ ARM[arm] }}</th>
+<td>{{ r.no_pickup }}</td><td>{{ r.no_tool }}</td><td>{{ r.after_tool }}</td><td>{{ r.other_incomplete }}</td><td class="accent">{{ r.success }}</td></tr>
+{% endfor %}{% endfor %}</tbody></table></div>
+<p class="note">需要处理物品的任务包括清洗 31 题、加热 23 题、冷却 21 题。其余 59 题包括放置、拿两件和灯下查看。每题在三个训练种子下各做一次。每行的四类失败和成功互斥。拿错类别不计入拿到，两件任务从拿起第一件算起。</p>
+{% set regular=s.alf_rate('8b','baseline') %}
+{% set own=s.alf_rate('8b','self') %}
+<div class="hero">
+<b>8B 自主组比普通组少成功 {{ regular.success-own.success }} 次，未拿到目标的次数由 {{ regular.no_pickup }} 增至 {{ own.no_pickup }}。</b>
+<p>需要处理的 225 次测试中，普通组成功 {{ s.alf_rate('8b','baseline','tool').success }} 次，自主组成功 {{ s.alf_rate('8b','self','tool').success }} 次。其余 177 次测试中，两组分别成功 {{ s.alf_rate('8b','baseline','other').success }} 次和 {{ s.alf_rate('8b','self','other').success }} 次。两组成功次数相同时，具体做对的题目仍可能不同。</p>
+</div>
+<h3>如果同一道题只有一组成功，另一组停在哪一步？</h3>
+<div class="scroll tight"><table>
+<thead><tr><th>模型</th><th>成功方</th><th>另一方</th><th>配对数</th><th>未拿到目标</th><th>未处理</th><th>处理后失败</th><th>其余题拿到后失败</th></tr></thead>
+<tbody>{% for p in s.alf_pairs %}
+<tr{% if loop.index==3 %} class="divide"{% endif %}><th scope="row">{{ p.model.upper() }}</th><td>{{ SHORT[p.winner] }}</td><td>{{ SHORT[p.loser] }}</td><td>{{ p.n }}</td><td class="accent">{{ p.no_pickup }}</td><td>{{ p.no_tool }}</td><td>{{ p.after_tool }}</td><td>{{ p.other_incomplete }}</td></tr>
+{% endfor %}</tbody></table></div>
+{% set p=one(s.alf_pairs,model='8b',winner='baseline') %}{% set q=one(s.alf_pairs,model='8b',winner='self') %}
+<p>8B 只有普通组成功的 {{ p.n }} 对中，自主组有 {{ p.no_pickup }} 次未拿到目标。只有自主组成功的 {{ q.n }} 对中，普通组有 {{ q.no_pickup }} 次未拿到目标。两边也都出现了拿到目标后仍失败的情况。</p>
+<p class="note">这是主表产生后补充的描述性分析。同一题和种子的两组各自决定整条路线。只按模拟器第一次测试时的结果统计，这些观察无法确认是哪一次训练导致了变化。</p>

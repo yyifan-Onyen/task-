@@ -30,6 +30,11 @@ SECTIONS = [
         "起点的后续",
         "访问明细见 results/handoff_visits.csv.gz。事件计数与涉及的位置数分开统计。",
     ),
+    (
+        "objects",
+        "拿取与处理",
+        "仅使用 ALFWorld 第一次测试的确认消息。逐题证据见 results/alf_events.csv.gz。",
+    ),
     ("secondary", "参考组与补充评测", "完整 ScienceWorld 测试集已含主测试的 240 题。"),
     ("control", "补充对照", "只推迟题目的对照单独训练，不计入主实验预算。"),
     ("seeds", "分种子明细", "20261228、20261229、20261230 是随机种子编号。"),

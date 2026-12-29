@@ -13,6 +13,8 @@ CSV 使用带 BOM 的 UTF-8，压缩文件采用 gzip。可直接使用 `pandas.
 ## 测试与统计
 
 - `primary.json` 在补充评测全部产生之前单独保存了六项主比较。只使用 `part=test` 的 17,480 条记录。执行 `python -m scripts.reproduce --primary-only` 可在 CPU 上重算三个方案的差值和区间。完整复算还会将该文件与含 ScienceWorld 补充集的汇总逐项交叉检查。
+- `alf_events.csv.gz` 保存 ALFWorld 主测试中模拟器对拿取、清洗、加热和冷却的确认步骤与原文。编号从 1 开始，0 代表未发生。逐条对照测试记录得到 `alf_outcomes.csv`。范围 `all` 含 134 题，`tool` 是其中需处理物品的 75 题，`other` 为其余 59 题。各列依次计未拿到目标、拿到但未完成处理、处理后未成功、其余题拿到后未成功和最终成功。按题和种子计数，原版每题只跑一次。
+- `alf_discordant.csv` 仅计普通与自主中只有一方成功的配对，列出另一方停下的位置。该项分析在主表产生后补充。解压轨迹包后，使用 `python -m scripts.alf_outcomes --verify --raw` 从完整观察重新核对每次确认，不加 `--raw` 则使用随附的确认记录复算。
 
 | 文件 | 口径 |
 |---|---|

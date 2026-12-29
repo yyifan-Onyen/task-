@@ -15,6 +15,7 @@ sha256sum --quiet --check configs/{protocol,analysis,extended,deferral,repeat,ru
 "$python_bin" -m scripts.verify_tables
 "$python_bin" -m scripts.reproduce
 "$python_bin" -m scripts.handoffs --verify
+"$python_bin" -m scripts.alf_outcomes --verify
 if [[ -f results/cache_recovery.json ]]; then
     "$python_bin" -m scripts.check_cache_recovery --verify
 fi

@@ -311,9 +311,69 @@ def curriculum(deck, s):
     )
 
 
+def alfworld(deck, s):
+    p = Page(deck, "从头测试   /   ALFWorld", "拿到目标物品后，还有多少任务没做完？", 11, s.slide_pages)
+    p.text(
+        43,
+        122,
+        875,
+        30,
+        "每行合计 402 次测试。用模拟器的确认消息区分四类失败，成功以原生环境的最终判分为准。",
+        14.5,
+        MUTED,
+    )
+    rows = []
+    for model in s.plan["models"]:
+        for arm, name in [("baseline", "普通 GRPO"), ("self", "自主选点"), ("reference", "32B 选点")]:
+            r = s.alf_rate(model, arm)
+            rows.append(
+                [
+                    model.upper(),
+                    name,
+                    r["no_pickup"],
+                    r["no_tool"],
+                    r["after_tool"],
+                    r["other_incomplete"],
+                    r["success"],
+                ]
+            )
+    p.table(
+        ["模型", "方案", "未拿到目标", "拿到未处理", "处理后失败", "其余题拿到后失败", "成功"],
+        rows,
+        [76, 147, 122, 122, 123, 167, 119],
+        y=159,
+        rh=33,
+        highlight=(2, 6),
+        numeric=range(2, 7),
+        size=15.3,
+    )
+    x = s.alf_rate("8b", "baseline", "tool")
+    y = s.alf_rate("8b", "self", "tool")
+    p.text(
+        43,
+        394,
+        875,
+        35,
+        f"需要清洗、加热或冷却的 {x['n']} 次测试中，8B 普通组成功 {x['success']} 次，自主组成功 {y['success']} 次。",
+        14.5,
+        MUTED,
+    )
+    a = one(s.alf_pairs, model="8b", winner="baseline")
+    b = one(s.alf_pairs, model="8b", winner="self")
+    p.foot(
+        f"8B 只有普通组成功的 {a['n']} 对中，自主组有 {a['no_pickup']} 次没拿到目标物品",
+        f"只有自主组成功的 {b['n']} 对中，普通组有 {b['no_pickup']} 次没拿到目标。分步统计为事后描述，无法确定训练中的原因。",
+    )
+    p.note(
+        "同一模型、同一道题和同一训练种子为一对。每行汇总 134 道题的三个种子。75 题需对目标物品做指定处理，"
+        "其余 59 题包括放置、拿两件和灯下查看。拿错物品不计入拿到。两件任务以第一件为准。"
+        "这四类失败与成功互斥。数据来自 results/alf_outcomes.csv 和 results/alf_discordant.csv。"
+    )
+
+
 def expanded(deck, s):
     p = Page(
-        deck, "补充评测   /   ScienceWorld", "把测试扩展到全部 1,819 题，结论会变吗？", 11, s.slide_pages
+        deck, "补充评测   /   ScienceWorld", "把测试扩展到全部 1,819 题，结论会变吗？", 12, s.slide_pages
     )
     rows = []
     for m in ("4b", "8b"):
@@ -575,9 +635,10 @@ def build(source, dest):
     exposure(deck, s)
     feedback(deck, s)
     curriculum(deck, s)
+    alfworld(deck, s)
     expanded(deck, s)
     if s.course:
-        return_episode(deck, s.course, 12, s.slide_pages)
+        return_episode(deck, s.course, 13, s.slide_pages)
     if s.control:
         supplement(deck, s)
     replay_checks(deck, s.qa, s.slide_pages - 2, s.slide_pages)
