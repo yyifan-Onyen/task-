@@ -73,3 +73,7 @@ CSV 使用带 BOM 的 UTF-8，压缩文件采用 gzip。可直接使用 `pandas.
 - 其中 `first_contrast`、`same_first`、`all_probes_win` 三行单独构成一个互斥划分，依次表示试做的首步与回报均有分歧、首步相同而回报有差异、四次全胜。三个子集的各项计数之和等于 `all`。这个拆分是主表产生后的描述性检查。
 - `train_episodes.csv.gz` 中的 `first_action_class` 按组内实际交给环境的第一条新命令编码。相同命令编号相同，按出现顺序从 0 开始，每组重置，残组留空。`immediate_at_selected` 为原选中深度有首步与回报同时不同的组数。`immediate_first_visit` 和 `signal_first_visit` 分别限于该处第一次完整训练组的首步分歧和回报差。准备期的 `first_contrast` 来自试做。
 - `baseline_attempts` 是对应普通组在末段之前独立尝试此题的轨迹数。`baseline_hits` 要求抵达相同可见历史再做新选择，`baseline_wins` 只统计这些命中轨迹的成功数。`baseline_access` 将三项依次区分为未抽到题、做过但未命中、命中但均失败、命中且有成功。汇总表中对应 `baseline_` 开头的四行互斥。
+
+## 交付文件完整性
+
+`archives.sha256` 记录独立交付的大文件压缩包的 SHA-256。各包内也有逐文件校验清单。训练权重可以直接对照 `adapter_index.csv` 中的 `weights_sha256` 和 `config_sha256`，无需依赖相同的 ZIP 实现。原始基座、优化器状态和开发调试结果未作为正式适配器发布。

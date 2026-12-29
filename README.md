@@ -27,7 +27,7 @@
 
 ## 本次提交的进度
 
-54 次主训练和 60 项主测试已完成逐种子审计。主表已固定，包含原版模型的 17,480 次从头测试。ScienceWorld 其余变体的测试尚在运行。后续的补充结果、完整审计与报告将另行提交。当前可以在 CPU 上复算主表。
+54 次主训练和 60 项主测试已完成逐种子审计。主表已固定，包含原版模型的 17,480 次从头测试。ScienceWorld 其余变体的测试尚在运行。后续的补充结果、完整审计与报告将另行提交。[独立环境重审](results/audit.json)覆盖 54 次训练和全部主测试，跳过 0 项。此次尚未包含补充集，故 `full=false`。当前可以在 CPU 上复算主表。
 
 ```bash
 uv venv --python 3.11 .venv-check
@@ -83,6 +83,8 @@ source scripts/runtime.sh
 export HF_HOME="$PWD/.cache/huggingface"
 bash scripts/setup.sh all
 ```
+
+本机为 A100。若需要从源代码编译 FlashAttention，可在安装前执行 `export FLASH_ATTN_CUDA_ARCHS=80 MAX_JOBS=4 NVCC_THREADS=2`，只编译这批机器所需的架构。使用其他 GPU 时应按实际硬件选择架构。
 
 Linux x86-64 的 Conda 发行包 SHA-256 和解析后的 Python 依赖在 [requirements/linux-64](requirements/linux-64)。[实机记录](results/environment.json)保存本次使用的硬件及包版本。三个模拟器用隔离安装再次验证了小组重置与动作复现。新装参考选点环境单独解析 vLLM 的 NumPy、OpenCV 与 CUTLASS 依赖。实机共享环境沿用已有的可用组合，实际完成的提名和训练日志分别保存。
 
@@ -186,6 +188,8 @@ python3 -m scripts.trace webshop test --model 4b --arm baseline --task 0 --membe
 ## 使用适配器
 
 每个规模的每种方案单独打包。解压所需的 `TGTE-4B-self.zip` 等文件到项目目录，保持 `runs/` 目录结构。主实验的[索引](results/adapter_index.csv)记录每个目录对应的基础模型修订、参数数目、配置和权重哈希。只推迟题目的索引另存于 `results/deferral/`。
+
+下载交付的压缩包后，可在放置压缩包的目录用 GNU `sha256sum --check --ignore-missing <项目目录>/results/archives.sha256` 核对已有文件。仓库随附[原始归档的 SHA-256](results/archives.sha256)和各次训练的权重文件哈希。基础模型和大文件在仓库外保存。
 
 在本机项目环境下可用以下命令加载 4B 自主组第一种子的 ALFWorld 策略。
 
