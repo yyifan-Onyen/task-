@@ -24,6 +24,7 @@ def material():
         ".gitignore",
         ".gitattributes",
         "pyproject.toml",
+        "docs/goal-start-selection.md",
         "docs/protocol.md",
         "docs/mechanism.md",
     ):
