@@ -1,0 +1,5 @@
+# The reference selector runs out-of-process and never trains a policy.
+vllm==0.22.1
+transformers==5.5.4
+tokenizers==0.22.2
+huggingface_hub==1.33.0

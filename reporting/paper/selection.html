@@ -1,0 +1,25 @@
+{% set init=s.data.initial %}
+{% set picks=s.data.selection %}
+{% set nt=s.prep_total('tasks') %}
+{% set sel=s.prep_total('selected','self') %}
+{% set bad=s.prep_total('all_fail') %}
+{% set sf=s.prep_total('recovered','self') %}
+<h2>哪些题能从中途练习？</h2>
+<p class="lead">两个模型共采集 {{ integer(s.prep_total('initial_episodes')) }} 条初始轨迹。在 {{ integer(nt) }} 个模型与训练题组合中，{{ s.prep_total('mixed') }} 个有成有败，{{ integer(bad) }} 个全败，{{ s.prep_total('all_success') }} 个全胜。自主组最终为 {{ sel }} 个组合选到了中间起点，占 {{ pct(sel/nt) }}。</p>
+<h3>自主组选中的位置</h3>
+<div class="scroll"><table><thead><tr><th>模型与环境</th><th>训练题</th><th>有成有败</th><th>采用起点</th><th>有首步差异</th><th>全败后成功</th><th>暂缓题</th></tr></thead>
+<tbody>{% for m,e in s.cells %}{% set b=s.start(m,e) %}{% set r=s.pick(m,e) %}
+<tr{% if loop.index==4 %} class="divide"{% endif %}><th scope="row">{{ m.upper() }}　{{ ENV[e] }}</th><td>{{ b.tasks }}</td><td>{{ b.mixed }}</td><td class="accent">{{ r.selected }}</td><td>{{ r.immediate }}</td><td>{{ r.recovered }}</td><td>{{ r.deferred }}</td></tr>
+{% endfor %}</tbody>
+<tfoot><tr><th>合计</th><td>{{ integer(nt) }}</td><td>{{ s.prep_total('mixed') }}</td><td>{{ sel }}</td><td>{{ s.prep_total('immediate','self') }}</td><td>{{ sf }}</td><td>{{ s.prep_total('deferred','self') }}</td></tr></tfoot>
+</table></div>
+<p class="note">有首步差异指至少一对试做在接手后的第一步动作不同，且最终回报不同。它与“全败后成功”可重叠。只暂缓没有可用中间位置且初始等分全败的题。</p>
+<h3>相同候选名额下，两种选法留下了不同的练习</h3>
+<div class="scroll tight"><table>
+<thead><tr><th>准备阶段</th><th>自主选点</th><th>32B 参考选点</th></tr></thead>
+<tbody>{% for label,key in [('提名位置','slots'),('未通过回放检查','rejected'),('实际试做轨迹','probes'),('可解且有回报差或成功记录的候选','useful'),('最终采用的起点','selected'),('其中有首步差异','immediate'),('其中四次试做全胜','uniform_wins'),('其中初始全败、试做成功','recovered'),('候选复验和试做回放动作','both'),('小模型试做生成 token','probe_tokens')] %}
+<tr><th scope="row">{{ label }}</th>
+{% for arm in ['self','reference'] %}<td{% if key in ['immediate','recovered','probe_tokens'] %} class="{{ 'accent' if arm=='self' else 'sea' }}"{% endif %}>{{ integer(s.prep_total('validation_actions',arm)+s.prep_total('probe_replays',arm) if key=='both' else s.prep_total(key,arm)) }}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>
+<p><b>多数全败题仍须从头开始。</b> 自主组在 {{ integer(bad) }} 个全败组合中仅挽回 {{ sf }} 个，占 {{ pct(sf/bad) }}。参考组在更多全败题上选到了位置，四次续做全胜的也更多。全胜组当次无法产生回报差。</p>
+<p class="note">共用的初始采样生成 {{ integer(s.prep_total('initial_tokens')) }} 个 token。参考组调用 32B {{ integer(s.prep_total('selector_calls')) }} 次，输入 {{ integer(s.prep_total('selector_input_tokens')) }} 个 token，其中 {{ integer(s.prep_total('selector_cached')) }} 个命中缓存，输出 {{ integer(s.prep_total('selector_output_tokens')) }} 个 token。准备结果跨种子复用。</p>

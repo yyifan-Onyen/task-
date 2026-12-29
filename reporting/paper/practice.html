@@ -1,0 +1,23 @@
+<h2>模型亲自练到了哪些选择？</h2>
+<p class="lead">固定自主组采用的 308 个位置，逐条查找三组训练轨迹。只有同一道题、相同的初始观察、相同的前缀动作与观察，并且由模型亲自发出下一步动作，才算练习一次。晚于该处接手的轨迹不计入。</p>
+<h3>每十万训练 token 抵达目标并做出选择的次数</h3>
+<div class="scroll"><table>
+<thead><tr><th>模型与环境</th><th colspan="3">亲自选择</th><th colspan="3">其中优势非零</th></tr>
+<tr><th></th>{% for key in ['encounters','with_signal'] %}{% for a in plan.arms %}<th{% if a=='self' %} class="accent"{% endif %}>{{ SHORT[a] }}</th>{% endfor %}{% endfor %}</tr></thead>
+<tbody>{% for m,e in s.cells %}
+<tr{% if loop.index==4 %} class="divide"{% endif %}><th scope="row">{{ m.upper() }}　{{ ENV[e] }}</th>
+{% for key in ['encounters','with_signal'] %}{% for a in plan.arms %}<td{% if a=='self' %} class="accent"{% endif %}>{{ fmt(s.frequency(m,e,a,key)) }}</td>{% endfor %}{% endfor %}</tr>
+{% endfor %}</tbody>
+<tfoot><tr><th>六项等权平均</th>{% for key in ['encounters','with_signal'] %}{% for a in plan.arms %}<td{% if a=='self' %} class="accent"{% endif %}>{{ fmt(s.average_frequency(a,key)) }}</td>{% endfor %}{% endfor %}</tr></tfoot>
+</table></div>
+<p class="note">只计完整组中的轨迹，每条最多一次。非零优势表示该条轨迹的回报权重不为零。模型沿其他路线到达的相似状态不会被合并。分母包含预算结束时残组消耗的 token。</p>
+<h3>换一个参照位置，或把回放去掉</h3>
+<div class="scroll tight"><table>
+<thead><tr><th>优势非零的练习次数，每十万 token</th><th>普通 GRPO</th><th>自主选点</th><th>32B 选点</th></tr></thead>
+<tbody>{% for desc,target,cohort,phase in [('自主目标中首步有差异的 139 题','self','immediate','all'),('自主目标中起初全败的 35 题','self','recovered','all'),('32B 参考组选出的 311 个位置','reference','all','all'),('最后阶段从头做原题，查找自主位置','self','all','final')] %}
+<tr><th scope="row">{{ desc }}</th>{% for a in plan.arms %}<td>{{ fmt(s.average_frequency(a,'with_signal',target=target,cohort=cohort,phase=phase),2) }}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>
+<p class="note">各行均为六项等权平均。末行只用最后阶段实际生成量作分母，此时三组都从零步开始。采用位置不同、题目队列不同，训练期频次可能变化。</p>
+<h3>为什么抵达次数不能单独回答研究问题</h3>
+<p>直接回放会使模型更容易出现在预选位置。即使随后的四条轨迹全都成功，完全相同的回报也不会给出组内优势。反过来，在有部分分的环境中，四次全败仍可能有训练信号。</p>
+<p class="note">训练时另统计较宽的环境标记。成功拿起物品、接通电路或收到搜索结果后，还需由模型发出一个新动作。统计见 training.csv 的 opportunities 列。三种标记只覆盖部分任务。</p>

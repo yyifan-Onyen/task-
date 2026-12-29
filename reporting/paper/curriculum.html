@@ -1,0 +1,29 @@
+<h2>从局部回到全程，训练信号怎样变化？</h2>
+<p class="lead">把训练生成量分为十段。前八段允许从中间接手，最后两段所有题从第一步出发。短轨迹能在同样的 token 预算内多做几题，但只有组内存在回报差时才会产生非零优势。</p>
+<h3>各预算阶段从中途接手的完整组占比</h3>
+<figure class="decile-frame">
+<div class="key"><b class="accent">自主选点</b><b class="sea">32B 参考选点</b><span>普通组全程为零</span></div>
+<div class="deciles">
+{% for j in range(1,11) %}
+{% set a=s.decile('self',j,'continued_groups','groups') %}{% set b=s.decile('reference',j,'continued_groups','groups') %}
+<div{% if j>8 %} class="tail"{% endif %}><strong class="accent">{{ pct(a) }}</strong><strong class="sea">{{ pct(b) }}</strong>
+<div class="pair"><span style="height:{{ a*100 }}%"></span><span style="height:{{ b*100 }}%"></span></div>
+<small>{{ j*10 }}%</small></div>
+{% endfor %}
+</div>
+<figcaption>横轴是每段预算的结束位置。按批开始时已用的生成量分段，先合并同一规模和环境的三个种子，再对六项等权平均。末段的零值来自强制回到原始起点的规则。</figcaption></figure>
+<h3>完整组、有效组和更新次数</h3>
+<div class="scroll"><table><thead><tr><th>训练方案</th><th>完整组</th><th>有效组</th><th>更新</th><th>中途接手</th><th>提前次数</th><th>退回次数</th></tr></thead>
+<tbody>{% for arm in plan.arms %}<tr><th scope="row">{{ ARM[arm] }}</th>
+{% for k in ['groups','active_groups','updates','continued_groups','advance','rollback'] %}<td{% if k=='active_groups' %} class="accent"{% endif %}>{{ integer(s.total(k,arm)) }}</td>{% endfor %}</tr>{% endfor %}
+</tbody></table></div>
+<p class="note">每个方案合计 18 次训练。一批只要有一个有效组就更新一次。提前与退回按发生事件计数，同一题可能多次调整。训练中因回放不一致而改从头开始的事件共 {{ integer(s.total('invalid_replay')) }} 次。</p>
+<h3>每十万训练 token 产生多少个有效组</h3>
+<div class="scroll tight"><table>
+<thead><tr><th>模型与环境</th><th>普通</th><th>自主</th><th>参考</th><th>自主 − 普通</th><th>自主组非零优势 token 占比</th></tr></thead>
+<tbody>{% for m,e in s.cells %}{% set diff=s.signal_change(m,e) %}
+<tr{% if loop.index==4 %} class="divide"{% endif %}><th scope="row">{{ m.upper() }}　{{ ENV[e] }}</th>
+{% for a in plan.arms %}<td>{{ fmt(s.cell_mean(m,e,a,'active_groups_per_100k')) }}</td>{% endfor %}
+<td class="{{ tone(diff) }}">{{ '%+.1f'|format(diff)|replace('-','−') }}</td><td>{{ pct(s.cell_mean(m,e,'self','signal_token_share')) }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p class="note">六项中 {{ avg_more_signals }} 项的自主组每十万 token 有效组数更高。回报存在差异的组包括部分得分不同、但四次都没有成功的情况。自主组中这类组共 {{ integer(s.total('partial_signal_groups','self')) }} 个。</p>

@@ -1,0 +1,11 @@
+{
+  "arm": "deferred",
+  "description": "Supplementary control. Reuse exactly the self arm's list of deferred task IDs, remove every handoff and train on original tasks only.",
+  "source": "self",
+  "seeds": [20261228, 20261229, 20261230],
+  "comparison": [["self", "deferred"], ["deferred", "baseline"]],
+  "primary_population": "main",
+  "optional_population": "full",
+  "inherit_from": "configs/study.json",
+  "selection_by": "available GPU time only, in whole sets of six cells per matched seed"
+}

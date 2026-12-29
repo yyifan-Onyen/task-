@@ -1,0 +1,29 @@
+{
+  "title": "Trajectory-Guided Task Evolution for LLM Agent Post-Training",
+  "models": ["4b", "8b"],
+  "arms": ["baseline", "self", "reference"],
+  "seeds": [20261228, 20261229, 20261230],
+  "preparation_seed": 20261228,
+  "group": 4,
+  "temperature": 0.9,
+  "evaluation_temperature": 0.0,
+  "selector_batch": 5,
+  "policy": {"lr": 0.000015, "last_fraction": 0.20, "micro_tokens": 8192, "save_every": 6},
+  "envs": {
+    "alfworld": {
+      "budget": 786432, "batch": 32, "pages": 300,
+      "initial_batch": {"4b": 48, "8b": 48},
+      "probe_batch": {"4b": 40, "8b": 32}, "test_batch": 40
+    },
+    "sciworld": {
+      "budget": 458752, "batch": 24, "pages": 336,
+      "initial_batch": {"4b": 32, "8b": 32},
+      "probe_batch": {"4b": 32, "8b": 32}, "test_batch": 32
+    },
+    "webshop": {
+      "budget": 229376, "batch": 32, "pages": 296,
+      "initial_batch": {"4b": 48, "8b": 36},
+      "probe_batch": {"4b": 40, "8b": 32}, "test_batch": 32
+    }
+  }
+}

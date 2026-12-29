@@ -1,0 +1,26 @@
+--- a/tgte/rollout.py
++++ b/tgte/rollout.py
+@@ -241,6 +241,7 @@
+ 
+         d = self.decoder
+         d.reset()
++        initial_width = len(slots)
+         pieces = {i: self.chat.live(trials[i]) for i in slots}
+         limit = MAX_ACTION[self.env.env]
+         while slots and remaining[0] != 0:
+@@ -251,8 +252,13 @@
+             except CacheCapacity:
+                 # The engine checks capacity before sampling any tokens.
+                 # Preserve native environments and rebuild only their KV state.
+-                if len(slots) < 2:
+-                    raise
++                if len(slots) == 1:
++                    if initial_width == 1:
++                        raise  # Even a fresh cache cannot hold this one history.
++                    # The other rows have ended but still own pages. Refill
++                    # only the last live row, preserving its RNG and environment.
++                    self.counts["last_slot_rebuilds"] += 1
++                    return self._continue(trials, slots, generator, temperature, remaining)
+                 self.counts["batch_splits"] += 1
+                 cut = len(slots) // 2
+                 self._continue(trials, slots[:cut], generator, temperature, remaining)

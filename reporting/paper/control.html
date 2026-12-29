@@ -1,0 +1,27 @@
+{% set sd=one(control.macro,first='self',second='deferred') %}
+{% set db=one(control.macro,first='deferred',second='baseline') %}
+<h2>如果只推迟难题，始终从头练习呢？</h2>
+<p class="lead">自主组除了改变接手位置，也会暂时搁置一批起初等分全败的题。为了区分这两种变化，补充训练沿用了完全相同的 {{ s.prep_total('deferred','self') }} 个暂缓组合，清空所有中间起点，全程从第一步出发。</p>
+<div class="hero"><b>相同暂缓名单下，自主减只推迟的平均差为 <span class="{{ tone(sd.delta) }}">{{ pp(sd.delta) }} 个百分点</span>。</b>
+<p>按题配对的 95% 区间为 {{ bounds(sd.ci) }}。只推迟相对普通组的平均差为 {{ pp(db.delta) }} 个百分点，区间为 {{ bounds(db.ci) }}。</p></div>
+<h3>按相同训练种子重新配对</h3>
+<div class="scroll"><table>
+<thead><tr><th>模型与环境</th><th>普通组</th><th>只推迟</th><th>自主组</th><th>自主 − 只推迟</th><th>95% 区间</th></tr></thead>
+<tbody>{% for m,e in s.cells %}
+{% set r=one(control.contrasts,model=m,env=e,population='main',first='self',second='deferred') %}
+<tr{% if loop.index==4 %} class="divide"{% endif %}><th scope="row">{{ m.upper() }}　{{ ENV[e] }}</th>
+{% for arm in ['baseline','deferred','self'] %}<td>{{ pct(one(control.rates,model=m,env=e,population='main',arm=arm).success,2) }}</td>{% endfor %}
+<td class="{{ tone(r.delta) }}">{{ pp(r.delta) }}</td><td>{{ bounds(r.ci) }}</td></tr>
+{% endfor %}</tbody>
+<tfoot><tr><th>六项等权平均</th><td>{{ pct(db.right,2) }}</td><td>{{ pct(sd.right,2) }}</td><td>{{ pct(sd.left,2) }}</td><td>{{ pp(sd.delta) }}</td><td>{{ bounds(sd.ci) }}</td></tr></tfoot>
+</table></div>
+<p class="note">此项对照在主实验开始训练后、首个训练后模型评测前写定，属于补充分析。覆盖 {{ control.seeds|length }} 个配对种子，全部 {{ control.training|length }} 次训练均从初始权重重新开始，共额外生成 {{ integer(control.training|sum(attribute='generated')) }} 个 token。使用主测试题，差值单位为百分点。</p>
+{% if control.extended %}<h3>ScienceWorld 完整集的对照</h3>
+<div class="scroll tight"><table><thead><tr><th>规模</th><th>只推迟</th><th>自主组</th><th>自主 − 只推迟</th><th>95% 区间</th></tr></thead>
+<tbody>{% for m in plan.models %}
+{% set r=one(control.contrasts,model=m,env='sciworld',population='full',first='self',second='deferred') %}
+<tr><th scope="row">{{ m.upper() }}　1,819 题</th><td>{{ pct(r.right,2) }}</td><td>{{ pct(r.left,2) }}</td><td class="{{ tone(r.delta) }}">{{ pp(r.delta) }}</td><td>{{ bounds(r.ci) }}</td></tr>
+{% endfor %}</tbody></table></div>{% endif %}
+<h3>这一对照能排除什么</h3>
+<p>两组面对相同的初期暂缓规则。剩余差异涵盖从中间接手、缩短路径、改变每批组内的回报分布、逐步交还步骤以及由此引起的访问顺序变化。它们没有被逐项分离。</p>
+<p class="note">只推迟组仍需知道哪些题没有合适的起点，因此要复用自主组准备阶段的信息。此项对照用于理解机制，不能据此推断准备开销可以省略。</p>

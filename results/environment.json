@@ -1,0 +1,131 @@
+{
+  "platform": "Linux x86_64",
+  "devices": [
+    {
+      "index": 0,
+      "name": "NVIDIA A100-PCIE-40GB",
+      "memory_mib": 40960,
+      "capability": "8.0",
+      "driver": "615.78.08"
+    },
+    {
+      "index": 1,
+      "name": "NVIDIA A100-PCIE-40GB",
+      "memory_mib": 40960,
+      "capability": "8.0",
+      "driver": "615.78.08"
+    },
+    {
+      "index": 2,
+      "name": "NVIDIA A100-PCIE-40GB",
+      "memory_mib": 40960,
+      "capability": "8.0",
+      "driver": "615.78.08"
+    },
+    {
+      "index": 3,
+      "name": "NVIDIA A100-PCIE-40GB",
+      "memory_mib": 40960,
+      "capability": "8.0",
+      "driver": "615.78.08"
+    }
+  ],
+  "training": {
+    "python": "3.11.18",
+    "packages": {
+      "torch": "2.11.0",
+      "flash-attn": "2.8.3",
+      "trl": "1.4.0",
+      "transformers": "5.5.4",
+      "tokenizers": "0.22.2",
+      "peft": "0.22.0",
+      "datasets": "4.8.5",
+      "huggingface-hub": "1.33.0",
+      "accelerate": "1.16.0",
+      "safetensors": "0.8.0",
+      "scipy": "1.17.1",
+      "numpy": "1.26.4"
+    }
+  },
+  "torch_cuda": "13.0",
+  "selector": {
+    "python": "3.11.18",
+    "packages": {
+      "vllm": "0.22.1",
+      "torch": "2.11.0",
+      "transformers": "5.5.4",
+      "numpy": "1.26.4",
+      "opencv-python-headless": "4.11.0.86",
+      "nvidia-cutlass-dsl": "4.2.1"
+    }
+  },
+  "simulators": {
+    "alfworld": {
+      "python": "3.9.23",
+      "packages": {
+        "alfworld": "0.3.3",
+        "textworld": "1.7.0",
+        "fast-downward-textworld": "20.6.4",
+        "numpy": "1.26.4",
+        "gym": "0.26.2",
+        "torch": "2.8.0",
+        "spacy": "3.7.5"
+      }
+    },
+    "sciworld": {
+      "python": "3.8.20",
+      "packages": {
+        "scienceworld": "1.2.3",
+        "py4j": "0.10.9.9"
+      },
+      "java": "openjdk version \"11.0.1\" 2018-10-16 LTS"
+    },
+    "webshop": {
+      "python": "3.8.20",
+      "packages": {
+        "gym": "0.23.1",
+        "pyserini": "0.17.0",
+        "faiss": "1.7.4",
+        "pyjnius": "1.7.0",
+        "numpy": "1.22.4",
+        "beautifulsoup4": "4.11.1",
+        "spacy": "3.3.0",
+        "pydantic": "1.8.2",
+        "typing-extensions": "4.5.0"
+      },
+      "java": "openjdk version \"11.0.1\" 2018-10-16 LTS"
+    }
+  },
+  "inputs": {
+    "alfworld": {
+      "train": {
+        "games": 240,
+        "manifest_sha256": "dee08c4514f02927c7b9a8cbd59ccfa3c7a829dc0f565810c994c12fc1253764"
+      },
+      "dev": {
+        "games": 12,
+        "manifest_sha256": "96a63b7f44aca74cc0f94f23aa782219ee396183dd2146c254485bea19e6a562"
+      },
+      "test": {
+        "games": 134,
+        "manifest_sha256": "e908232182a57546f4a2aa997e829136aa679bfdd51c5cc13e38f1360fb4a6b8"
+      }
+    },
+    "scienceworld_jar_sha256": "f4e1fdce0cdabe1bab7128a7e78ea820210d9db3c28d7272bcbbc3f3a1c5f0d7",
+    "webshop": {
+      "goals": 12087,
+      "ordered_goals_sha256": "6061831c42211a850573fed16a40ff4ccb2826845c50d9e31e7c4be3e7943944"
+    }
+  },
+  "manifests": {
+    "analysis.sha256": "e7151bf322cdb376156e91f8f1c38181a1ca5a6652878c60851b1d0da8768293",
+    "deferral.sha256": "61b4be881375111ddc6f018129cb12e37d09e3778649fac60cddb5e5c80ddfdc",
+    "extended.sha256": "4505ee6a8410139b3bc161791ff4be42b99e6f6f61b258799a49e83d4715194b",
+    "protocol.sha256": "5e30e6b58ce34720526e2372a79b84cde98f2e5d96463ddfa64b9e0bf4303ff5",
+    "repeat.sha256": "d0586a9c5ecebcd25765117aef803323e20938d3e28e6b59c9e039ff40d1e199",
+    "runtime.sha256": "28a0b62fab603e36d8eb9a3d3da47ccdb4eda0da6528a5c19b889e46895b3cac",
+    "runtime.v1.sha256": "7328ed0e96954eb0f46ee0eb529db18ad91b826eda4877d2397d98717dd7f8e2",
+    "webshop_data.sha256": "e4a62c689953d92fcdceac1bbe01c10a8cf0f81267c23b8c5e2a4bf1c336a2a9",
+    "webshop_source.sha256": "b6a7f906a223ab42ee66d4a2553b1d29956b8a229f76d224825994ca8e17b41d"
+  }
+}
