@@ -74,7 +74,7 @@ class Study:
         self.decoder = load(dir / "decoder_check.json")
         self.visits = load(dir / "handoffs.json")
         self.course = load(dir / "course_example.json")
-        self.slide_pages = 13 + int(self.control is not None) + int(bool(self.course))
+        self.slide_pages = 14 + int(self.control is not None) + int(bool(self.course))
         selfs = {
             (r["model"], r["env"], r["seed"]): r["final_adapter"]
             for r in self.data["training"]
@@ -108,6 +108,32 @@ class Study:
         for k in ("positions", "signal_at_selected_positions", "immediate_at_selected_positions"):
             assert sum(r[k] for r in rows) == total[k]
         return rows
+
+    def probe_rows(self, arm):
+        labels = [
+            ("first_contrast", "首步与回报均不同"),
+            ("same_first", "首步相同，回报不同"),
+            ("all_probes_win", "四次均成功"),
+        ]
+        rows = [dict(one(self.visits, arm=arm, condition=k), label=label) for k, label in labels]
+        total = one(self.visits, arm=arm, condition="all")
+        for key in (
+            "positions",
+            "signal_first_visit_positions",
+            "signal_at_selected_positions",
+            "immediate_first_visit_positions",
+            "advances_to_origin_positions",
+        ):
+            assert sum(r[key] for r in rows) == total[key]
+        return rows
+
+    def recommendation(self):
+        lo, hi = self.principal["joint_ci"]
+        if lo > 0:
+            return "自主组选点后平均成功率更高，使用前仍应计入准备成本。"
+        if hi < 0:
+            return "若目标是从头完成未见任务，本轮结果支持优先采用普通 GRPO。"
+        return "若目标是从头完成未见任务，本轮建议优先用普通 GRPO，省去选点和试做成本。"
 
     def rate(self, m, e, arm, pop="main"):
         return one(self.data["rates"], model=m, env=e, arm=arm, population=pop)

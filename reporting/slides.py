@@ -173,12 +173,77 @@ def exposure(deck, s):
     )
     a = s.average_frequency("baseline", "with_signal")
     b = s.average_frequency("self", "with_signal")
+    final_a = s.average_frequency("baseline", "with_signal", phase="final")
+    final_b = s.average_frequency("self", "with_signal", phase="final")
     p.foot(
         f"每十万 token，目标处带非零优势的练习平均为普通组 {a:.1f} 次、自主组 {b:.1f} 次",
-        "六项等权。目标由自主组预先定义，直接从目标接手会提高抵达率。训练次数与未见成功率分开判断。",
+        f"六项等权。直接在目标处接手会增加抵达机会。末段统一从头练习时，普通组为 {final_a:.1f} 次、自主组为 {final_b:.1f} 次。",
     )
     p.note(
         "每条轨迹最多命中一次。只计已完成的四条一组，生成量分母含不完整残组。有效组指四条回报存在差异的组。按 32B 目标与按训练末段统计的对照见 results/exposure.csv。"
+    )
+
+
+def feedback(deck, s):
+    p = Page(
+        deck,
+        "探索性分析   /   自主组的试做与训练",
+        "哪些位置在训练时更常出现回报差？",
+        9,
+        s.slide_pages,
+    )
+    rows = s.probe_rows("self")
+    total = sum(v["positions"] for v in rows)
+    p.text(
+        43,
+        123,
+        874,
+        30,
+        f"将每个选中位置和每个训练种子配对，共 {integer(total)} 个组合。按四次试做的表现分为三类。",
+        15,
+        MUTED,
+    )
+    for x, label in [
+        (43, "试做时的表现"),
+        (277, "第一组训练即有回报差"),
+        (643, "至少一组有差"),
+        (795, "曾提前至零步"),
+    ]:
+        p.text(x, 165, 220 if x < 640 else 123, 26, label, 13, MUTED, True, "left" if x < 640 else "right")
+    p.line(42, 195, 918, 195, INK, 1.3)
+    for j, r in enumerate(rows):
+        y = 198 + 61 * j
+        n = r["positions"]
+        a = r["signal_first_visit_positions"] / n
+        p.text(43, y + 3, 224, 29, r["label"], 16, INK, True)
+        p.text(43, y + 32, 224, 22, f"{n} 个组合", 12.5, MUTED)
+        p.rect(277, y + 20, 230, 15, LIGHT)
+        if a:
+            p.rect(277, y + 20, 230 * a, 15, BLUE)
+        p.text(515, y + 10, 87, 34, pct(a), 17, BLUE, True, "right")
+        for x, key in [(639, "signal_at_selected_positions"), (791, "advances_to_origin_positions")]:
+            p.text(x, y + 10, 127, 34, pct(r[key] / n), 17, INK, True, "right")
+        p.line(42, y + 58, 918, y + 58, FAINT)
+    p.text(
+        43,
+        387,
+        875,
+        42,
+        "前两列比例只看直接从选中位置接手的组。末列只计按连续全胜规则提前至原始起点的情况。",
+        13.7,
+        MUTED,
+    )
+    p.foot(
+        "试做四次全胜的位置更常提前到原题，直接接手时较少出现回报差",
+        "各类任务的难度、环境和访问次数不同。这里描述训练过程，删掉哪类起点能提高测试成绩仍需单独验证。",
+    )
+    p.note(
+        "主表产生后补充的描述性拆分。首步指接手后的第一条新命令。第一类要求同组至少有一对轨迹的首步与回报均不同。"
+        "按位置和种子组合计数，未重访也计入分母。同一个位置的三个种子共享试做记录。详细数据见 results/handoffs.csv。"
+        + " ".join(
+            f"{r['label']}，第一组有回报差 {r['signal_first_visit_positions']} / {r['positions']}。"
+            for r in rows
+        )
     )
 
 
@@ -187,7 +252,7 @@ def curriculum(deck, s):
         deck,
         "课程与成本   /   训练生成量逐项相等",
         "有多少次真的把前面的步骤交还给了模型？",
-        9,
+        10,
         s.slide_pages,
     )
     p.text(
@@ -248,7 +313,7 @@ def curriculum(deck, s):
 
 def expanded(deck, s):
     p = Page(
-        deck, "补充评测   /   ScienceWorld", "把测试扩展到全部 1,819 题，结论会变吗？", 10, s.slide_pages
+        deck, "补充评测   /   ScienceWorld", "把测试扩展到全部 1,819 题，结论会变吗？", 11, s.slide_pages
     )
     rows = []
     for m in ("4b", "8b"):
@@ -489,8 +554,8 @@ def decision(deck, s):
         p.text(235, y + 11, 678, 40, headline, 17.0, INK, True)
         p.text(235, y + 52, 681, 32, sub, 13.3, MUTED)
     p.foot(
-        s.uncertainty().rstrip("。"),
-        "后续应将选点开销也计入总预算，独立重采初始轨迹，并分别检验起点提前与失败退回的作用。",
+        s.recommendation().rstrip("。"),
+        "后续可在总成本对齐的条件下独立重采初始轨迹，检验只选试做回报有差异的位置能否提高完整成功率。",
     )
     p.note(
         "主比较使用每个任务上三个配对种子的平均差。所有六项等权，高阶模型只提供位置标签。次要比较和训练期指标用于解释结果，不用于改选训练种子或检查点。"
@@ -508,10 +573,11 @@ def build(source, dest):
     preparation_cost(deck, s.data, 6, s.slide_pages)
     forest(deck, s)
     exposure(deck, s)
+    feedback(deck, s)
     curriculum(deck, s)
     expanded(deck, s)
     if s.course:
-        return_episode(deck, s.course, 11, s.slide_pages)
+        return_episode(deck, s.course, 12, s.slide_pages)
     if s.control:
         supplement(deck, s)
     replay_checks(deck, s.qa, s.slide_pages - 2, s.slide_pages)

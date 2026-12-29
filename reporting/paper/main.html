@@ -18,5 +18,5 @@
 <h3>如何解读</h3>
 <p><b>不同环境。</b> {{ s.conclusion() }}。差值最高的是 {{ s.effect_name(best) }}（{{ pp(best.delta) }}），最低的是 {{ s.effect_name(worst) }}（{{ pp(worst.delta) }}）。{{ highseeds }} 项在三个种子上都更高，{{ lowseeds }} 项都更低。</p>
 <p><b>练习与迁移。</b> 每十万训练 token，在自主组选出的位置亲自做决定且优势非零的次数，普通组平均为 {{ fmt(s.average_frequency('baseline','with_signal')) }} 次，自主组为 {{ fmt(s.average_frequency('self','with_signal')) }} 次。能否改善完整任务，仍要看上表的从头成功率。</p>
-<p><b>预算边界。</b> 三组的策略训练合计生成 {{ integer(s.total('generated')) }} 个 token。自主组还需初始采样与候选试做。表中对齐训练时实际生成量，选点组额外使用的计算量另列。</p>
+<p><b>训练选择。</b> {{ s.recommendation() }} 三组的策略训练合计生成 {{ integer(s.total('generated')) }} 个 token。各组对齐训练生成量，准备开销另计。</p>
 <p class="note">主实验共 54 次独立训练和 {{ integer(episodes) }} 次测试交互，含未训练模型和 ScienceWorld 补充集。不同种子复用选点结果。{% if control %}另有 {{ control.training|length }} 次只推迟题目的补充训练，单独报告。{% endif %}</p>

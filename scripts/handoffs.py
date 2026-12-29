@@ -125,6 +125,13 @@ def access_summary(counts, arm):
 
 def records(root):
     starts = list(table(root / "task_starts.csv"))
+    for r in starts:
+        if int(r["depth"]):
+            rewards = [float(v) for v in r["rewards"].split("|")]
+            assert len(rewards) == GROUP
+            pairs = sum(a != b for a, b in combinations(rewards, 2))
+            assert int(r["immediate_pairs"]) <= pairs == int(r["difference_pairs"])
+            assert (pairs == 0) == (int(r["wins"]) == GROUP)
     baseline = baseline_access(table(root / "train_episodes.csv.gz"))
     raw = table(root / "train_episodes.csv.gz")
     for trial, rows in groupby(raw, key=run_key):
@@ -202,6 +209,7 @@ def summarize(rows, training):
             ("mixed_probes", lambda r: 0 < r["probe_wins"] < GROUP),
             ("partial_only", lambda r: r["probe_wins"] == 0),
             ("first_contrast", lambda r: bool(r["first_contrast"])),
+            ("same_first", lambda r: not r["first_contrast"] and r["probe_wins"] < GROUP),
             ("original_failure", lambda r: bool(r["original_fail"])),
         ]:
             cells.append(dict(arm=arm, condition=condition, **counts([r for r in subset if fn(r)])))

@@ -180,6 +180,34 @@ def feedback(s):
     return message
 
 
+def probe_feedback(s):
+    rows = []
+    for arm in ("self", "reference"):
+        for r in s.probe_rows(arm):
+            n = r["positions"]
+            values = [
+                f"{r[k]}（{pct(r[k] / n)}）"
+                for k in (
+                    "signal_first_visit_positions",
+                    "signal_at_selected_positions",
+                    "advances_to_origin_positions",
+                )
+            ]
+            rows.append([ARM[arm], r["label"], n, *values])
+    return [
+        "## 试做的表现能否提示哪里更容易练出回报差",
+        "在主表产生后，我们按试做表现把已选位置拆成三类。每个位置和每个种子计作一个组合。"
+        "首步指模型接手后的第一条新命令。第一类要求存在一对试做，首步和回报同时不同。",
+        grid(
+            ["方案", "试做表现", "组合数", "首组有回报差", "至少一组有回报差", "曾提前到原题"],
+            rows,
+        ),
+        "前两列计数只看直接从选中位置接手的组，末列只统计按全胜规则提前至零步。"
+        "四次试做都成功的位置，直接接手时较少出现回报差，但更常触发提前至零步。"
+        "不同位置的难度、环境和重访次数都有差别。这个事后拆分不能证明去掉全胜位置能提高未见任务的成功率。",
+    ]
+
+
 def extended_table(s):
     rows = []
     for m in s.plan["models"]:
@@ -302,6 +330,7 @@ def render(directory):
         "# 从成败轨迹选择起点，能否提高未见任务的完整成功率？",
         "Qwen3-4B 与 Qwen3-8B · ALFWorld、ScienceWorld、WebShop · 2026 年 12 月 29 日",
         findings(s),
+        s.recommendation(),
         main_table(s),
         f"{s.conclusion()}。原版是未经本轮训练的模型，另外三列各取三个配对种子的平均。"
         f"普通组相对原版相差 {pp(s.avg_change('baseline', 'base'))} 个百分点，自主组相差 {pp(s.avg_change('self', 'base'))} 个百分点。"
@@ -326,10 +355,24 @@ def render(directory):
         f"{s.average_frequency('self', 'with_signal'):.1f} 次。若改以参考组选的位置为参照，普通组与自主组分别为 "
         f"{s.average_frequency('baseline', 'with_signal', target='reference'):.1f} 和 "
         f"{s.average_frequency('self', 'with_signal', target='reference'):.1f} 次。"
-        "机会的改变与未见题的迁移需要分别检验。",
+        f"最后阶段两组都从头做原题时，以自主组位置为参照，普通组为 "
+        f"{s.average_frequency('baseline', 'with_signal', phase='final'):.1f} 次，自主组为 "
+        f"{s.average_frequency('self', 'with_signal', phase='final'):.1f} 次。"
+        "末段各组的任务顺序和策略仍不同，频次变化无法单独证明哪项能力发生了改变。",
+        f"8B 的 ALFWorld 能说明两项指标为何需要分开看。预选位置的非零优势练习从每十万 token "
+        f"{s.frequency('8b', 'alfworld', 'baseline', 'with_signal'):.1f} 次变为 "
+        f"{s.frequency('8b', 'alfworld', 'self', 'with_signal'):.1f} 次，"
+        f"测试成功率从 {pct(s.rate('8b', 'alfworld', 'baseline')['success'], 2)} 变为 "
+        f"{pct(s.rate('8b', 'alfworld', 'self')['success'], 2)}。",
         *access(s),
+        *probe_feedback(s),
         "## 训练预算与额外成本",
         training_table(s),
+        f"对全部训练题计数，自主组比普通组多 {integer(s.total('groups', 'self') - s.total('groups', 'baseline'))} 个完整组，"
+        f"其中有回报差的组数净增 {integer(s.total('active_groups', 'self') - s.total('active_groups', 'baseline'))}。"
+        f"优势非零的动作 token 从 {integer(s.total('signal_tokens', 'baseline'))} 增至 {integer(s.total('signal_tokens', 'self'))}，"
+        f"增幅为 {pct(s.total('signal_tokens', 'self') / s.total('signal_tokens', 'baseline') - 1, 2)}。"
+        "这些汇总按实际条数累加，与按六项等权统计的指定位置频次口径不同。",
         feedback(s),
         "使用四张 A100 40 GB 并行运行独立实验。TRL 1.4.0 的 GRPOTrainer 处理组内优势和策略损失，"
         "BF16 基座只更新注意力投影的秩 16 LoRA。每组同题同起点同历史，仅接手后新生成的动作 token 参与损失。"

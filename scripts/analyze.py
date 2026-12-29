@@ -54,10 +54,10 @@ def summarize_train(plan, out, workers):
     return dict(training=training_rows, curve=trajectory)
 
 
-def ledger(plan):
+def ledger(plan, *, extended=True):
     for size in plan["models"]:
         for env in plan["envs"]:
-            parts = ["test", "extended"] if env == "sciworld" else ["test"]
+            parts = ["test", "extended"] if extended and env == "sciworld" else ["test"]
             for arm in ["base", *plan["arms"]]:
                 for seed in [None] if arm == "base" else plan["seeds"]:
                     yield from evaluations(size, env, arm, seed, parts)
@@ -92,8 +92,16 @@ def summarize_test(plan, out, *, source=evaluations, contrasts=None, extended=Tr
     csv_file(out / "contrasts.csv", scalar)
     csv_file(out / "paired.csv", paired)
     if source is evaluations:
-        csv_file(out / "test_episodes.csv.gz", ledger(plan))
+        csv_file(out / "test_episodes.csv.gz", ledger(plan, extended=extended))
     return dict(test_by_seed=per_seed, rates=means, contrasts=effects, macro=overall)
+
+
+def primary_results(data):
+    """Keep the original held-out set accessible separately from the expanded sample."""
+    return {
+        key: [row for row in data[key] if row["population"] == "main"]
+        for key in ("test_by_seed", "rates", "contrasts")
+    } | {"macro": data["macro"]}
 
 
 def main():
@@ -112,6 +120,7 @@ def main():
         assert audit["full"] and len(audit["training"]) == 54 and len(audit["evaluation"]) == 80
         data.update(summarize_train(p, args.out, args.workers))
         data.update(summarize_test(p, args.out))
+        save(args.out / "primary.json", primary_results(data))
         save(args.out / "summary.json", data)
         save(args.out / "audit.json", audit)
     print("Saved", args.out, f"in {time.monotonic() - start:.1f}s")

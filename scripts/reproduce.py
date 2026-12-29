@@ -36,10 +36,13 @@ def check_equal(predicted, observed, key="summary"):
         assert predicted == observed, (key, predicted, observed)
 
 
-def read_ledger(path, plan, *, include_base=True, extended=True):
+def read_ledger(path, plan, *, include_base=True, extended=True, primary_only=False):
     ledger = defaultdict(list)
     with gzip.open(path, "rt", encoding="utf-8-sig", newline="") as f:
         for record in csv.DictReader(f):
+            if primary_only and record["part"] == "extended":
+                assert not extended and record["env"] == "sciworld"
+                continue
             for k in ("success", "actions", "tokens", "at_limit", "opportunity"):
                 record[k] = int(record[k])
             record["reward"] = float(record["reward"])
@@ -105,18 +108,34 @@ def verify_costs(summary, plan):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", type=Path, default=Path("results"))
+    parser.add_argument(
+        "--primary-only",
+        action="store_true",
+        help="Recompute the original six comparisons from test episodes alone",
+    )
     args = parser.parse_args()
     if not __debug__:
         raise RuntimeError("Assertions must be enabled")
     plan = protocol()
-    data = load(args.results / "summary.json")
-    verify_costs(data, plan)
-    if (args.results / "train_episodes.csv.gz").is_file():
+    if args.primary_only:
+        data = load(args.results / "primary.json")
+    else:
+        from scripts.analyze import primary_results
+
+        data = load(args.results / "summary.json")
+        verify_costs(data, plan)
+        check_equal(primary_results(data), load(args.results / "primary.json"), "primary")
+    if not args.primary_only and (args.results / "train_episodes.csv.gz").is_file():
         count = verify_training(args.results, data, plan)
         check_equal(list(exposure_summary(args.results)), load(args.results / "exposure.json"), "exposure")
         print("Checked", count, "training trajectory slots, update counts and exact encounters")
-    ledger = read_ledger(args.results / "test_episodes.csv.gz", plan)
-    print("Checked", sum(map(len, ledger.values())), "episodes and all training budgets")
+    ledger = read_ledger(
+        args.results / "test_episodes.csv.gz",
+        plan,
+        extended=not args.primary_only,
+        primary_only=args.primary_only,
+    )
+    print("Checked", sum(map(len, ledger.values())), "held-out episodes")
 
     def reader(model, env, arm, seed, parts):
         for part in parts:
@@ -128,7 +147,7 @@ def main():
     draws = defaultdict(list)
     for size in plan["models"]:
         for env in plan["envs"]:
-            for pop in ["main", "full"] if env == "sciworld" else ["main"]:
+            for pop in ["main", "full"] if not args.primary_only and env == "sciworld" else ["main"]:
                 runs, averages, comparisons = evaluate_cell(plan, size, env, pop, source=reader)
                 rates.extend(runs)
                 aggregate.extend(averages)
@@ -152,6 +171,15 @@ def main():
         ("macro", avg),
     ]:
         check_equal(expected, data[key], key)
+    for r in avg:
+        print(
+            "Equal-weight mean",
+            r["first"],
+            "vs",
+            r["second"],
+            f"{100 * r['left']:.2f}% vs {100 * r['right']:.2f}%",
+            f"({100 * r['delta']:+.2f} pp, 95% [{100 * r['ci'][0]:+.2f}, {100 * r['ci'][1]:+.2f}])",
+        )
     print("All counts, paired success-rate differences and intervals reproduced.")
 
 

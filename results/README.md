@@ -12,6 +12,8 @@ CSV 使用带 BOM 的 UTF-8，压缩文件采用 gzip。可直接使用 `pandas.
 
 ## 测试与统计
 
+- `primary.json` 在补充评测全部产生之前单独保存了六项主比较。只使用 `part=test` 的 17,480 条记录。执行 `python -m scripts.reproduce --primary-only` 可在 CPU 上重算三个方案的差值和区间。完整复算还会将该文件与含 ScienceWorld 补充集的汇总逐项交叉检查。
+
 | 文件 | 口径 |
 |---|---|
 | test_episodes.csv.gz | 一行对应一条独立从零步开始的模型测试轨迹。保留任务分层、成败、原生回报、步数、生成量与是否抵达指定环境标记 |
@@ -66,5 +68,6 @@ CSV 使用带 BOM 的 UTF-8，压缩文件采用 gzip。可直接使用 `pandas.
 
 `handoffs.csv` 与 `handoffs.json` 按选点组与条件给出计数。以 `_positions` 结尾的数值是至少出现一次此情况的位置与种子组合数，以 `_groups` 结尾的是事件所在组数。条件同时包含全体、试做全胜或部分成功、只产生部分得分差异、首步分歧及初始全败，不可直接相加。`course_example.json` 记录首次实际退回对应题目的所有完整组及接手后第一步。
 
+- 其中 `first_contrast`、`same_first`、`all_probes_win` 三行单独构成一个互斥划分，依次表示试做的首步与回报均有分歧、首步相同而回报有差异、四次全胜。三个子集的各项计数之和等于 `all`。这个拆分是主表产生后的描述性检查。
 - `train_episodes.csv.gz` 中的 `first_action_class` 按组内实际交给环境的第一条新命令编码。相同命令编号相同，按出现顺序从 0 开始，每组重置，残组留空。`immediate_at_selected` 为原选中深度有首步与回报同时不同的组数。`immediate_first_visit` 和 `signal_first_visit` 分别限于该处第一次完整训练组的首步分歧和回报差。准备期的 `first_contrast` 来自试做。
 - `baseline_attempts` 是对应普通组在末段之前独立尝试此题的轨迹数。`baseline_hits` 要求抵达相同可见历史再做新选择，`baseline_wins` 只统计这些命中轨迹的成功数。`baseline_access` 将三项依次区分为未抽到题、做过但未命中、命中但均失败、命中且有成功。汇总表中对应 `baseline_` 开头的四行互斥。

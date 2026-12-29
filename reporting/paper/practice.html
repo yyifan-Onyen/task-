@@ -19,5 +19,5 @@
 {% endfor %}</tbody></table></div>
 <p class="note">各行均为六项等权平均。末行只用最后阶段实际生成量作分母，此时三组都从零步开始。采用位置不同、题目队列不同，训练期频次可能变化。</p>
 <h3>为什么抵达次数不能单独回答研究问题</h3>
-<p>直接回放会使模型更容易出现在预选位置。即使随后的四条轨迹全都成功，完全相同的回报也不会给出组内优势。反过来，在有部分分的环境中，四次全败仍可能有训练信号。</p>
+<p>以 8B 的 ALFWorld 为例。自主组比普通组更常在预选位置获得非零优势，次数由每十万 token {{ fmt(s.frequency('8b','alfworld','baseline','with_signal')) }} 次变成 {{ fmt(s.frequency('8b','alfworld','self','with_signal')) }} 次。未见题从头成功率却从 {{ pct(s.rate('8b','alfworld','baseline').success,2) }} 降到 {{ pct(s.rate('8b','alfworld','self').success,2) }}。直接回放使模型更容易出现在选定位置，完成未见题还需要独立走完前面的步骤。</p>
 <p class="note">训练时另统计较宽的环境标记。成功拿起物品、接通电路或收到搜索结果后，还需由模型发出一个新动作。统计见 training.csv 的 opportunities 列。三种标记只覆盖部分任务。</p>

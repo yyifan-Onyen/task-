@@ -36,5 +36,6 @@
 </div>
 {% endfor %}
 </div>
-<p>两次分歧的具体命令可以不同。相同的第一步也可能走向不同结局，因此组内有回报差的范围更广。</p>
-<p class="note">此项探索性诊断是在首批训练后增加的。分组会受题目被抽到的次数和策略水平影响。一次未到达不能证明模型始终到不了，同时发生首步分歧与回报差也不能确定因果。</p>
+{% set first,matching,wins=s.probe_rows('self') %}
+<p>若只要求第一组训练有回报差，自主组在试做时首步与回报均不同的位置为 <b>{{ pct(first.signal_first_visit_positions/first.positions) }}</b>，首步相同但回报不同的位置为 <b>{{ pct(matching.signal_first_visit_positions/matching.positions) }}</b>，试做四次全胜的位置为 <b>{{ pct(wins.signal_first_visit_positions/wins.positions) }}</b>。</p>
+<p class="note">抵达与首步分析在首批训练后增加，末段三类拆分为看到主表后的探索性检查。分歧的具体命令可以不同。分组受题目难度、访问次数和策略水平影响，不能确定因果。</p>

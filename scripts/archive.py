@@ -144,7 +144,8 @@ def weights(out):
 
 
 def write_checksums(out):
-    paths = sorted(x for x in out.glob("TGTE-*") if x.suffix in {".pdf", ".html", ".md", ".pptx", ".zip"})
+    extensions = {".pdf", ".html", ".md", ".pptx", ".zip", ".bundle"}
+    paths = sorted(x for x in out.glob("TGTE-*") if x.is_file() and x.suffix in extensions)
     assert paths
     (out / "TGTE-SHA256.txt").write_text("".join(file_hash(x) + "  " + x.name + "\n" for x in paths))
 
