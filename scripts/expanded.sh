@@ -25,3 +25,4 @@ bash scripts/evaluate-expanded.sh "$dest"
 "$py" -m tgte.diagnostics "$dest" "$results"
 "$py" -m tgte.report "$dest" "$results"
 "$py" -m tgte.audit "$dest" "$results" --workers 10
+"$py" -m tgte.brief "$results"

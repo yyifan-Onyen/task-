@@ -131,7 +131,7 @@ def test_invalid_and_empty_are_charged():
     assert len(to_screen(proposal)) == 2
 
 
-@pytest.mark.parametrize("folder", ["diagnostic", "pilot"])
+@pytest.mark.parametrize("folder", ["diagnostic", "pilot", "expanded"])
 def test_published_results(folder):
     spec = load_spec(f"results/{folder}/frozen.json")
     report = read(f"results/{folder}/summary.json")
@@ -147,7 +147,7 @@ def test_published_results(folder):
                 assert stats["drop"]["estimate"] == 0
 
 
-@pytest.mark.parametrize("folder", ["diagnostic", "pilot"])
+@pytest.mark.parametrize("folder", ["diagnostic", "pilot", "expanded"])
 def test_each_seed_matches_aggregate_and_fallback(folder):
     import csv
 

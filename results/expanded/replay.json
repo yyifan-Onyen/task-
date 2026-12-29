@@ -1,0 +1,13 @@
+{
+  "replayed": {
+    "null": 480,
+    "steps": 78078,
+    "probe": 480,
+    "screen": 2024,
+    "witnesses": 895,
+    "eval": 11776,
+    "matched_witnesses": 40
+  },
+  "batches": 550,
+  "files_sha256": "6d553f86f6ef85942433278d38099017d55363a3e7b1c431f318a4508d93cc48"
+}

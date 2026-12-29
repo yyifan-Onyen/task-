@@ -73,6 +73,15 @@ def analyze(folder, out):
         empirical_null=[empirical_null(parent, probe, null, n, m) for n, m in [(4, 1), (N, M)]],
         by_seed=by_seed,
     )
+    before, after = stats["empirical_null"]
+    old, new = [{r["id"]: int(r["passed"]) for r in x["by_seed"] if r["parent"]} for x in (before, after)]
+    shared = sorted(set(old) & set(new))
+    stats["common_null"] = dict(
+        eligible=len(shared),
+        old=sum(old[k] for k in shared),
+        calibrated=sum(new[k] for k in shared),
+        old_minus_calibrated=interval([old[k] - new[k] for k in shared]),
+    )
     write(out / "diagnostics.json", stats)
     print({k: v for k, v in stats.items() if k not in ("by_seed", "empirical_null")})
     print([(a["false_positives"], a["eligible"]) for a in stats["empirical_null"]])

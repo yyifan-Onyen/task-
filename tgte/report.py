@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 from scipy.optimize import minimize_scalar
 
+from tgte import metrics
 from tgte.core import M, N, digest, load_spec, read, sentence, write
 from tgte.evolve import METHODS
 from tgte.study import groups, interval, key, summary
@@ -108,6 +109,8 @@ def analyze(folder, out):
         assert len({digest(m) for m in meta}) == 1
         report["weights"][model] = {k: v for k, v in meta[0].items() if k not in ("path", "adapter")}
         any_success.update(k for k, rs in data.items() if any(r["ok"] for r in rs))
+        if "matched" in pool:
+            report.setdefault("matched", {})[model] = metrics.paired(pool, data)
         scores[model] = {}
         maps = {}
         for arm, edits in arms.items():
@@ -154,6 +157,16 @@ def analyze(folder, out):
                 report["contrasts"][model + " decision-evidence drop minus " + other] = interval(
                     s[other] - s["decision-evidence"]
                 )
+    if "matched" in pool:
+        report["quality"] = metrics.localization(pool, scores, any_success)
+        report["contrasts"].update(metrics.contrasts(scores))
+        report["joint_zero_sensitivity"] = metrics.sensitivity(pool, scores, report["quality"])
+        report["by_seed_mean"] = {
+            "all": metrics.joint_scores(pool, scores, policies, report["quality"]),
+            "lora": metrics.joint_scores(
+                pool, scores, [p for p in policies if p.endswith("-lora")], report["quality"]
+            ),
+        }
     for size in ("4b", "8b"):
         if size not in scores or size + "-lora" not in scores:
             continue

@@ -177,11 +177,26 @@ def jobs_for(variants, phase, policy, n=N):
             yield dict(**v, repeat=i, seed=int(digest(key)[:8], 16))
 
 
-def execute(variants, phase, policy, out, shard=0, shards=1, batch=32, adapter_seed=20261228):
+def execute(
+    variants,
+    phase,
+    policy,
+    out,
+    shard=0,
+    shards=1,
+    batch=32,
+    adapter_seed=20261228,
+    batch_shard=0,
+    batch_shards=1,
+):
     info = model_info(policy, adapter_seed)
     jobs = list(jobs_for(variants, phase, policy))[shard::shards]
     pending = []
     for start in range(0, len(jobs), batch):
+        # Replicate a slow policy on newly idle cards without changing a batch's
+        # input order, cache key, model, or deterministic per-episode seed.
+        if (start // batch) % batch_shards != batch_shard:
+            continue
         file = out / f"{shard:02}-{start:05}.json"
         chunk = jobs[start : start + batch]
         key = digest([info, phase, K, TEMPERATURE, SYSTEM, chunk])
@@ -211,15 +226,30 @@ def main():
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--batch", type=int, default=32)
+    p.add_argument("--batch-shard", type=int, default=0)
+    p.add_argument("--batch-shards", type=int, default=1)
     p.add_argument("--adapter-seed", type=int, default=20261228)
     a = p.parse_args()
     if not 0 <= a.shard < a.shards:
         p.error("invalid shard")
+    if not 0 <= a.batch_shard < a.batch_shards or a.batch <= 0:
+        p.error("invalid batch assignment")
     if a.phase == "probe":
         variants = [dict(task=t, edit=None) for t in seeds(a.spec)]
     else:
         variants = load_spec(a.spec)["variants"]
-    execute(variants, a.phase, a.policy, a.out, a.shard, a.shards, a.batch, a.adapter_seed)
+    execute(
+        variants,
+        a.phase,
+        a.policy,
+        a.out,
+        a.shard,
+        a.shards,
+        a.batch,
+        a.adapter_seed,
+        a.batch_shard,
+        a.batch_shards,
+    )
 
 
 if __name__ == "__main__":
