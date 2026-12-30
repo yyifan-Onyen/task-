@@ -11,9 +11,19 @@ ROOT = Path("runs/lete/alf")
 OPS = {"clean": ("isClean", "clean"), "heat": ("isHot", "hot"), "cool": ("isCool", "cool")}
 
 
+def unpack_edit(path, ops):
+    """TTE additionally permits one explicit replacement of the destination."""
+    _, obj, _, dest, _ = path.split("/")[1].split("-")
+    if ops and ops[0].startswith("to:"):
+        dest, ops = ops[0][3:], ops[1:]
+        if not re.fullmatch("[A-Za-z]+", dest):
+            raise ValueError(dest)
+    return obj, dest, ops
+
+
 def instantiate(path, ops):
     raw = read(ALF_ROOT / path)
-    _, obj, _, dest, _ = path.split("/")[1].split("-")
+    obj, dest, ops = unpack_edit(path, ops)
     description = (
         "put a " + " ".join([OPS[o][1] for o in ops] + [obj.lower()]) + " in " + dest.lower() + "."
     )
@@ -81,7 +91,8 @@ class EditedHouse(Household):
 
 def route(game, task, ops):
     """Simulate legal actions. The privileged initial facts are confined to verification."""
-    _, obj, _, dest, _ = task["id"].lower().split("/")[1].split("-")
+    obj, dest, ops = unpack_edit(task["id"], ops)
+    obj, dest = obj.lower(), dest.lower()
 
     def name(var):
         return game.game._entity_infos[var.name].name
