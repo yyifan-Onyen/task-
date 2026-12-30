@@ -1,0 +1,7 @@
+# Recorded Python 3.11 environment. FlashAttention must match the installed torch/CUDA build.
+-r inference.txt
+numpy==1.26.4
+peft==0.22.0
+accelerate==1.16.0
+flash-attn==2.8.3
+verl==0.8.0
