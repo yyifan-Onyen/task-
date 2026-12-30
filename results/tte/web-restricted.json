@@ -1,0 +1,13 @@
+{
+  "predictions_sha256": "a2bc3db272604435d56ddad160a7542222b32a6295549d78560ae6143aed2668",
+  "models": [
+    "tte",
+    "structural",
+    "absolute"
+  ],
+  "deployments": 300,
+  "checked_choices": 36000,
+  "checked_scores": 720000,
+  "different_index_within_tolerance": 0,
+  "max_absolute_error": 5.10702591327572e-15
+}
