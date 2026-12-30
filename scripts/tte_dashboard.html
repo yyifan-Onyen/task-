@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跨 Agent 迁移任务编辑经验 · 实验结果</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#fafbf8;--sheet:#ffffff;--ink:#172b32;--sub:#4c6169;--line:#d7e0df;--wash:#edf3f2;
+  --main:#006958;--alt:#934211;--weak:#ecf5f2;--flag:#a63634;
+  font:15px/1.65 "Noto Sans CJK SC",system-ui,"PingFang SC","Microsoft Yahei",sans-serif;
+  color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111a1e;--sheet:#19242a;--ink:#e7efef;--sub:#b1c2ca;--line:#35484e;--wash:#1e3338;
+        --main:#6dd9bd;--alt:#ffb37c;--weak:#193e37;--flag:#ff9e9a}
+}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1140px,94%);padding:36px 0 42px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,34px);line-height:1.4;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:20px;line-height:1.55}h3{font-size:16px}
+.intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+.overline{font:650 12px/1.5 system-ui,sans-serif;letter-spacing:.15em;color:var(--main);margin-bottom:8px}
+.small,small{font-size:13px;color:var(--sub)}
+.filters,.heading,.key{display:flex;align-items:end;flex-wrap:wrap;gap:12px}
+.filters{padding:18px 0 24px;gap:14px 22px}
+label,legend{font-size:13px;color:var(--sub)}
+label{display:flex;flex-direction:column;gap:5px}
+fieldset{padding:0;border:0;margin:0}legend{padding:0 0 5px}
+select,button{font:inherit;font-size:14px;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:7px 10px;min-height:40px}
+button{min-width:42px}
+button:hover,select:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--ink);color:var(--sheet);font-weight:bold;border-color:var(--ink)}
+.nav{display:flex;gap:3px;flex-wrap:wrap}
+section{margin-bottom:30px}
+.heading{justify-content:space-between;align-items:center;margin-bottom:12px}
+.panel{padding:22px 24px;border:1px solid var(--line);background:var(--sheet);border-radius:9px}
+.overview{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(246px,1fr);gap:26px;align-items:center}
+.chartcol{min-width:0}.key{align-items:center;font-size:14px;gap:8px 18px;font-weight:600}
+.teal{color:var(--main)}.orange{color:var(--alt)}
+#chart{display:block;width:100%;margin:12px 0 0;overflow:visible}
+#focus{display:grid;gap:10px;border-left:1px solid var(--line);padding-left:24px}
+#focus strong{font:650 31px/1.2 system-ui,sans-serif;letter-spacing:-.03em}
+#focus .item{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#focus .item b{font-size:18px}
+.datum{border-top:1px solid var(--line);padding-top:12px}
+.note{font-size:13px;color:var(--sub);margin-top:11px}
+.scroller{overflow-x:auto;background:var(--sheet);border:1px solid var(--line);border-radius:7px}
+table{width:100%;font-size:14px;border-spacing:0;text-align:right;white-space:nowrap;line-height:1.6}
+th,td{font-weight:400;border-bottom:1px solid var(--line);padding:9px 13px}
+th{background:var(--wash);font-size:13px;color:var(--sub);font-weight:600}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--sheet);box-shadow:1px 0 0 0 var(--line)}
+th:first-child{background:var(--wash)}
+tr:last-child td{border-bottom:0}
+tr.hilite td,tr.hilite td:first-child{background:var(--weak);font-weight:600}
+tr.comparison td:first-child{color:var(--alt);font-weight:650}
+tbody tr:hover td{background:var(--wash)}
+td.ci{font-size:13px;color:var(--sub)}
+.negative{color:var(--main);font-weight:600}.adverse{color:var(--flag);font-weight:600}
+details{margin-top:12px}summary{font-size:14px;color:var(--main);font-weight:600}
+details p{max-width:90ch;margin:7px 0;font-size:14px}
+footer{border-top:1px solid var(--line);padding-top:15px;display:grid;gap:5px}
+@media(max-width:820px){
+  .overview{grid-template-columns:1fr;gap:14px}
+  #focus{border:0;border-top:1px solid var(--line);padding:14px 0 0}
+  .panel{padding:16px}
+  .heading{align-items:baseline}
+}
+@media(max-width:520px){
+  body{padding-top:16px;font-size:14px}
+  h2{font-size:18px}
+  .filters{gap:12px}select,button{font-size:16px;min-height:44px}
+  select{max-width:100%}label{max-width:100%}.panel{padding:12px}
+  td,th{padding:8px 10px}td:first-child,th:first-child{max-width:132px;white-space:normal;min-width:100px}
+  .small,small,.note{font-size:12px}
+}
+@media print{body{width:100%;padding:0}.scroller{overflow:visible}table,th,td,td.ci{font-size:9px;padding:4px}.heading{break-after:avoid}.panel,tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="intro">
+  <div><p class="overline">TTE &nbsp; / &nbsp; 实验结果</p><h1>编辑经验能否迁移到未见模型？</h1></div>
+  <div class="small" id="total"></div>
+</header>
+<main>
+<div class="filters">
+  <label>环境<select id="env"><option value="web">WebShop</option><option value="alf">ALFWorld</option></select></label>
+  <label>留出方式<select id="split"><option value="family">整个模型家族</option><option value="agent">单个模型</option></select></label>
+  <label>目标模型<select id="model"></select></label>
+  <fieldset><legend>校准题对数</legend><div class="nav" id="budget"></div></fieldset>
+</div>
+<section class="panel">
+  <div class="heading">
+    <div><p class="overline">01 &nbsp; / &nbsp; 难度控制</p><h2>目标模型作答次数与难度偏差</h2></div>
+    <label>对照方法<select id="baseline"></select></label>
+  </div>
+  <div class="overview">
+    <div class="chartcol">
+      <div class="key"><span class="teal">● &nbsp;TTE</span><span class="orange" id="other"></span></div>
+      <svg id="chart" role="img" aria-label="各交互成本下的平均绝对偏差与 95% 区间"></svg>
+      <p class="note">横轴为单个目标模型在一折中的实际作答次数。纵轴为逐题成功率到 0.5 的绝对偏差，越低越好。竖线为 95% 区间，相同开销的区间线略向两侧错开。连线只连接实测点。</p>
+    </div>
+    <div id="focus" aria-live="polite"></div>
+  </div>
+</section>
+<section>
+  <div class="heading">
+    <div><p class="overline">02 &nbsp; / &nbsp; 逐方法比较</p><h2 id="methodHeading"></h2></div>
+    <label>指标<select id="metric">
+      <option value="1">平均绝对偏差 ↓</option>
+      <option value="2">适中比例 ↑</option>
+      <option value="3">全部改法预测 MAE ↓</option>
+    </select></label>
+  </div>
+  <div class="scroller"><table aria-label="逐方法分数和配对差值"><thead id="methodHead"></thead><tbody id="methods"></tbody></table></div>
+  <p class="note" id="methodNote"></p>
+  <details><summary>各项开销和数据来源</summary>
+    <p>目标开销合计校准原题、校准改题、测试原题与候选试做。相同原题只计算一次八次作答。独立复测另列。各行是单个目标模型在一折中单独运行时所需的次数，跨预算和方法会复用已采集的记录。</p>
+    <p>直接搬用、源实测平均及其试做版本额外访问源模型在测试题上的候选成绩。它们和只使用训练题的拟合方法所需的源数据不同。随机和不做个性化校准的方法可能没有用满目标预算。名称含“试做”的方法用剩余预算给候选排序。</p>
+    <p>“直接预测成功率”和 TTE 使用相同的任务特征、原题分数及校准样本。“仅结构特征的增量”将原题得分移出共享函数和方向函数，使用它构造标签、校准残差及最终成功率。</p>
+    <div class="scroller"><table aria-label="作答成本拆分"><thead><tr><th>方法</th><th>校准原题</th><th>校准改题</th><th>测试原题</th><th>候选试做</th><th>目标合计</th><th>独立评测</th><th>源训练题</th><th>源测试题</th></tr></thead><tbody id="costs"></tbody></table></div>
+  </details>
+</section>
+<section>
+  <div class="heading">
+    <div><p class="overline">03 &nbsp; / &nbsp; 编辑效果</p><h2>不同模型对编辑的反应有多一致？</h2></div>
+    <label>作答记录<select id="mode"><option value="first">首轮 8 次</option><option value="second">独立复测 8 次</option><option value="sixteen">合并 16 次</option></select></label>
+  </div>
+  <p class="small" id="pairNote" style="margin-bottom:10px"></p>
+  <div class="scroller"><table aria-label="模型对之间的相关系数"><thead><tr><th>模型对</th><th>改后相关</th><th>增量相关</th><th>增量减改后</th><th>差值 95% 区间</th><th>同题秩相关</th><th>可算秩相关的题数</th><th>共同全错</th></tr></thead><tbody id="pairs"></tbody></table></div>
+  <p class="note">改后成功率与难度增量用 Pearson 相关，增量等于原题成功率减去改题成功率。同一道题中的改法排序用 Spearman 相关，任一侧无差异时跳过。共同全错是两个模型对同一改法都没有成功的比例。合并轮次只用于可靠性检查。</p>
+</section>
+</main>
+<footer class="small">
+  <p>WebShop 有 200 道原题，每题 20 个改法。ALFWorld 有 100 道原题，每题 10 个改法。每个版本首轮与独立复测各作答 8 次。模型同一条件重复选中同一版本时，共用一组复测。</p>
+  <p>对固定预测及选择，按原题配对重采样 10,000 次，报告百分位区间。区间未校正多重比较，也不反映重训或更换模型的不确定性。购物按明示要求二值计分，家务按 TextWorld 胜利标记计分。</p>
+</footer>
+<script>
+"use strict";
+const D = /* RESULT_DATA */;
+const el = id => document.getElementById(id);
+const value = id => el(id).value;
+const models = {macro:"六模型等权平均",q4:"Qwen3 4B",q8:"Qwen3 8B",l3:"Llama 3.2 3B",l8:"Llama 3.1 8B",g4:"Gemma 3 4B",g12:"Gemma 3 12B"};
+const budgets = [0,8,16,32,64];
+const integer = n => n.toLocaleString("zh-CN");
+const decimal = (n,k=4) => n==null ? "—" : n.toFixed(k).replace("-","−");
+const signed = (n,k=4) => n==null ? "—" : (n>0?"+":"")+decimal(n,k);
+const range = (lo,hi,k=4) => "["+decimal(lo,k)+", "+decimal(hi,k)+"]";
+const pct = n => n==null ? "—" : decimal(100*n,2)+"%";
+const names = D.names;
+let selected=32;
+for(const [id,title] of Object.entries(models)) el("model").add(new Option(title,id));
+for(const [id,title] of Object.entries(names)) if(id!=="tte") el("baseline").add(new Option(title,id));
+el("baseline").value="absolute";
+el("total").textContent="6 个模型  ·  "+integer(D.episodes)+" 次作答  ·  "+integer(D.actions)+" 个动作";
+for(const k of budgets){
+  const btn=document.createElement("button");
+  btn.textContent=k;btn.type="button";btn.value=k;
+  btn.addEventListener("click",()=>{selected=k;render();});
+  el("budget").append(btn);
+}
+const current = () => D[value("env")][value("split")][value("model")];
+function plot(){
+  const data=current(), baseline=value("baseline"), host=el("chart"), width=host.clientWidth;
+  if(width<100)return;
+  const h=width<450?232:263;
+  const left=43, right=width-24, top=17, bottom=h-35;
+  const online=budgets.map(k=>[k,data[k].tte]);
+  const other=budgets.map(k=>[k,data[k][baseline]]);
+  const rows=online.concat(other);
+  const x0=Math.min(...rows.map(r=>r[1][0][0])), x1=Math.max(...rows.map(r=>r[1][0][0]));
+  const low=Math.min(...rows.map(r=>r[1][1][1])),high=Math.max(...rows.map(r=>r[1][1][2]));
+  const step=Math.max(.01,Math.ceil((high-low)/.05)/100);
+  const y0=Math.max(0,Math.floor((low-.006)/step)*step);
+  const y1=y0 + Math.max(3,Math.ceil((high+.005-y0)/step))*step;
+  const X=n=>left+(right-left)*(n-x0)/(x1-x0);
+  const Y=n=>bottom-(bottom-top)*(n-y0)/(y1-y0);
+  const svg=[];
+  const ln=(x,y,x2,y2,c,extra="")=>svg.push('<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" '+extra+'/>');
+  const label=(x,y,s,a)=>svg.push('<text x="'+x+'" y="'+y+'" fill="var(--sub)" text-anchor="'+a+'" font-size="12">'+s+'</text>');
+  for(let n=y0;n<=y1+.00001;n+=step){
+    ln(left,Y(n),right,Y(n),"var(--line)");
+    label(left-8,Y(n)+4,n.toFixed(2),"end");
+  }
+  const ticks=Array.from(new Set(rows.map(r=>r[1][0][0]))).sort((a,b)=>a-b);
+  const focusX=data[selected].tte[0][0];
+  const shown=[focusX];
+  for(const n of [ticks[0],ticks.at(-1),...ticks]){
+    if(shown.every(t=>Math.abs(X(n)-X(t))>37)) shown.push(n);
+  }
+  for(const n of shown)label(X(n),bottom+22,n,"middle");
+  ln(X(focusX),top,X(focusX),bottom,"var(--sub)",'stroke-dasharray="3 4" opacity=".6"');
+  for(const [list,c,second] of [[other,"var(--alt)",true],[online,"var(--main)",false]]){
+    const unique=Array.from(new Map(list.map(r=>[r[1][0][0],r[1]])).values());
+    const points=unique.map(r=>X(r[0][0])+","+Y(r[1][0])).join(" ");
+    if(unique.length>1)svg.push('<polyline points="'+points+'" fill="none" stroke="'+c+'" stroke-width="2.1" '+(second?'stroke-dasharray="6 4"':'')+'/>');
+    for(const row of unique){
+      const x=X(row[0][0]),y=Y(row[1][0]),hi=Y(row[1][2]),lo=Y(row[1][1]);
+      const mark=row[0][0]===data[selected][second?baseline:"tte"][0][0];
+      const stroke='stroke-width="1.25" opacity=".68"';
+      const overlap=(second?online:other).some(d=>d[1][0][0]===row[0][0]);
+      const wx=overlap?x+(second?4:-4):x;
+      ln(wx,hi,wx,lo,c,stroke);ln(wx-3,hi,wx+3,hi,c,stroke);ln(wx-3,lo,wx+3,lo,c,stroke);
+      const r=(mark?5:3.3)+(second?1.5:0);
+      if(second) svg.push('<rect x="'+(x-r)+'" y="'+(y-r)+'" width="'+(r*2)+'" height="'+(r*2)+'" fill="var(--sheet)" stroke="'+c+'" stroke-width="2"/>');
+      else svg.push('<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>');
+    }
+  }
+  host.setAttribute("height",h);
+  host.innerHTML=svg.join("");
+}
+function table(){
+  const rows=current()[selected], m=Number(value("metric")), isRate=m===2;
+  const format=n=>isRate?pct(n):decimal(n);
+  const diff=n=>isRate?signed(100*n,2):signed(n);
+  const ci=(lo,hi)=>isRate?range(100*lo,100*hi,2):range(lo,hi);
+  const name=["","偏差","适中比例","预测 MAE"][m];
+  const choice=value("baseline");
+  el("methodHeading").textContent=selected+" 对校准预算下的"+name;
+  el("methodHead").innerHTML="<tr><th>方法</th><th>"+name+"</th><th>95% 区间"+(isRate?"（%）":"")+"</th><th>TTE 减对照"+(isRate?"（百分点）":"")+"</th><th>差值 95% 区间</th><th>目标作答</th><th>源作答</th></tr>";
+  const body=[],cost=[];
+  for(const [id,label] of Object.entries(names)){
+    const row=rows[id],c=row[0],v=row[m];
+    const start='<tr class="'+(id==="tte"?"hilite":id===choice?"comparison":"")+'"><td>'+label+'</td>';
+    cost.push(start+[4,5,6,7,0,1,2,3].map(idx=>"<td>"+integer(c[idx])+"</td>").join("")+"</tr>");
+    if(!v)continue;
+    const good=isRate?v[4]>0:v[5]<0;
+    const bad=isRate?v[5]<0:v[4]>0;
+    const styling=good?"negative":bad?"adverse":"";
+    const g=id==="tte"?"—":diff(v[3]);
+    const interval=id==="tte"?"—":ci(v[4],v[5]);
+    body.push(start+"<td>"+format(v[0])+'</td><td class="ci">'+ci(v[1],v[2])+'</td><td class="'+styling+'">'+g+'</td><td class="ci">'+interval+"</td><td>"+integer(c[0])+"</td><td>"+integer(c[2]+c[3])+"</td></tr>");
+  }
+  el("methods").innerHTML=body.join("");
+  el("costs").innerHTML=cost.join("");
+  const text=["","偏差越低越好。","适中指八次中成功二至六次，含端点。比例越高越好。","MAE 衡量所有测试改法上的成功率预测误差，越低越好。试做策略不预测完整菜单，故另列在开销表。"][m];
+  el("methodNote").textContent=text+"差值为 TTE 减该行方法。绿色和红色分别表示区间全在有利或不利于 TTE 的一侧。源作答合计训练和测试题开销。";
+}
+function correlations(){
+  const chosen=value("model");
+  const totals={all:"全部 15 对",across:"跨族 12 对",family:"同族 3 对"};
+  const results=D[value("env")].transfer[value("mode")];
+  const html=[];
+  for(const [id,v] of Object.entries(results)){
+    const pair=id.split("-");
+    if(chosen!=="macro" && !pair.includes(chosen) && !(id in totals)) continue;
+    const title=totals[id]||pair.map(a=>models[a]).join(" × ");
+    const val=n=>v[n]?decimal(v[n][0],3):"—";
+    const ci=v[2]?range(v[2][1],v[2][2],3):"—";
+    html.push('<tr class="'+(id==="all"?"hilite":"")+'"><td>'+title+"</td><td>"+val(0)+"</td><td>"+val(1)+"</td><td>"+(v[2]?signed(v[2][0],3):"—")+'</td><td class="ci">'+ci+"</td><td>"+val(3)+"</td><td>"+(v[5]??"—")+"</td><td>"+pct(v[4]?.[0])+"</td></tr>");
+  }
+  el("pairs").innerHTML=html.join("");
+  el("pairNote").textContent="前三行始终汇总六模型。"+(chosen==="macro"?"下方列出全部模型对。":"下方只列包含 "+models[chosen]+" 的模型对。")+"相关分析按环境和作答轮次计算，与留出方式和校准预算无关。";
+}
+function render(){
+  for(const b of el("budget").children) b.setAttribute("aria-pressed",Number(b.value)===selected);
+  const rows=current()[selected],base=value("baseline"),v=rows[base][1],ref=rows.tte[1];
+  el("other").textContent="□  "+names[base];
+  el("focus").innerHTML='<div><p class="small">TTE 平均绝对偏差 · '+selected+' 对校准</p><strong class="teal">'+decimal(ref[0])+'</strong><p class="small">95% 区间 '+range(ref[1],ref[2])+'</p></div>'+
+    '<div class="item"><span>'+names[base]+'</span><b class="orange">'+decimal(v[0])+'</b></div>'+
+    '<div class="datum"><div class="item"><span>配对差值</span><b>'+signed(v[3])+'</b></div><p class="small">TTE 减对照 · 95% 区间 '+range(v[4],v[5])+'</p></div>'+
+    '<div class="datum small">每折目标作答 '+integer(rows.tte[0][0])+' 次，对照 '+integer(rows[base][0][0])+' 次。两种方法各另计 '+integer(rows.tte[0][1])+' 次独立评测。</div>';
+  table();correlations();plot();
+}
+for(const id of ["env","split","model","metric","baseline","mode"])el(id).addEventListener("change",render);
+render();
+new ResizeObserver(plot).observe(document.querySelector(".chartcol"));
+</script>
+</body>
+</html>

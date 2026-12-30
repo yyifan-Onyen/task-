@@ -315,3 +315,17 @@ def test_svd_and_augmented_least_squares_agree_with_original_fit():
         expected, _ = model.predict(which, measured, np.arange(2), b[:2])
         restricted = learn(source, m)(xx, obs, y, 16)
         np.testing.assert_allclose(restricted, expected.ravel(), atol=1e-12)
+
+
+def test_dashboard_has_an_explicit_label_and_independent_cost_for_every_method():
+    from scripts.tte_dashboard import NAMES, reduce_row
+    from tgte.tte_select import METHODS, cost
+
+    assert set(NAMES) == set(METHODS)
+    repeated = {"point": 0.2, "ci95": [0.15, 0.25]}
+    d = {m: repeated for m in ["deviation", "moderate"]}
+    c = cost("probe_shared", 32, 40, 40, 120, 20, 4)
+    row = reduce_row(dict(**d, tte_minus=d, cost_per_fold=c))
+    assert row[0] == [832, 320, 80640, 0, 0, 0, 320, 512]
+    assert row[1] == [0.2, 0.15, 0.25, 0.2, 0.15, 0.25]
+    assert row[3] is None
