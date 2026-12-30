@@ -203,7 +203,7 @@ def build(partial=False, workers=6):
         data[p], cost[p] = records("screen", p, partial)
     for v in specs:
         if not all(key(v) in data[p] for p in POLICIES):
-            continue
+            break  # Only a contiguous prefix can establish the first 120 eligible parents.
         t = v["task"]
         rows = [data[p][key(v)] for p in POLICIES]
         wins = [sum(r["ok"] for r in rr) for rr in rows]
@@ -245,13 +245,14 @@ def build(partial=False, workers=6):
         "cost",
         cost,
     )
-    if not partial:
+    if not partial or len(pool) >= 120:
         assert len(variants) == 480 and len({key(v) for v in variants}) == 480
-        save_spec(RESULT / "pilot.json", variants, seed=SEED, policies=POLICIES)
+        save_spec(RESULT / "pilot.json", variants, seed=SEED, policies=list(POLICIES))
+        write(RESULT / "witnesses.json", verified)
+    if not partial:
         write(
             RESULT / "selection.json", dict(screen=screen, cost=cost, pilot=pool[:120], reserve=pool[120:])
         )
-        write(RESULT / "witnesses.json", verified)
 
 
 if __name__ == "__main__":
