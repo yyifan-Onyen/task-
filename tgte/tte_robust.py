@@ -7,11 +7,12 @@ import json
 import numpy as np
 
 from tgte.core import N, digest, instruction, read, write
+from tgte.tte_inventory import web_subsets
 from tgte.tte_method import augment, fit_sources, matrix, rasch_difficulty
 from tgte.tte_panel import ALIASES, BUDGETS, SPLITS, Panel, floor, sources, ties
 from tgte.tte_pool import R, load_gzip, save_gzip
-from tgte.tte_results import PRIMARY, choices, chosen_scores, open_frozen, outcomes
-from tgte.tte_select import SourceFit, adapt, preference
+from tgte.tte_results import PRIMARY, choices, chosen_scores, open_frozen, outcomes, test_predictions
+from tgte.tte_select import PROBES, SourceFit, adapt, preference
 from tgte.tte_stats import bootstrap, interval
 
 REPEATS = 20
@@ -103,8 +104,11 @@ def sample_weights(panel, variant):
         return weights / weights.sum(1, keepdims=True)
     if variant == "all":
         return bootstrap(len(panel.ids))
-    drop = {"conflict"} if variant == "no_conflicts" else {"conflict", "unclear"}
-    excluded = {r["parent"] for r in read(R / "web-review.json")["sample"] if r["rating"] in drop}
+    if variant in ("no_conflicts", "no_flags"):
+        drop = {"conflict"} if variant == "no_conflicts" else {"conflict", "unclear"}
+        excluded = {r["parent"] for r in read(R / "web-review.json")["sample"] if r["rating"] in drop}
+    else:
+        excluded = set(panel.ids) - web_subsets(panel)[variant]
     ids = [idx for idx, i in enumerate(panel.ids) if i not in excluded]
     assert len(ids) == len(panel.ids) - len(excluded)
     raw = bootstrap(len(ids))
@@ -114,16 +118,22 @@ def sample_weights(panel, variant):
 
 
 def sensitivities(panel, records, y, stress, split):
-    variants = ["all"] + (["by_floor"] if panel.env == "alf" else ["no_conflicts", "no_flags"])
+    variants = ["all"] + (
+        ["by_floor"] if panel.env == "alf" else ["no_conflicts", "no_flags", *web_subsets(panel)]
+    )
     metrics = {m: outcomes(chosen_scores(y, choices(records, PRIMARY, m))) for m in ("tte", *BASELINES)}
+    for m in metrics:
+        if m not in PROBES:
+            p = np.stack([test_predictions(records, a, PRIMARY, m) for a in ALIASES])
+            metrics[m]["prediction_mae"] = abs(p - y).mean(-1)
     metrics["full_trial"] = outcomes(chosen_scores(y, np.array(stress["full"])))
     metrics["uniform_expected"] = {m: t.mean(-1) for m, t in outcomes(y).items()}
     report = {}
     for variant in variants:
         w = sample_weights(panel, variant)
         out = {}
-        for label in ["deviation", "moderate"]:
-            rows = {m: vals[label].mean(0) for m, vals in metrics.items()}
+        for label in ["deviation", "moderate", "prediction_mae"]:
+            rows = {m: vals[label].mean(0) for m, vals in metrics.items() if label in vals}
             out[label] = {
                 m: dict(score=interval(w @ v), tte_minus=interval(w @ (rows["tte"] - v)))
                 for m, v in rows.items()

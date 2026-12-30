@@ -21,6 +21,7 @@ audit_first_measurements() {
 }
 
 report_measurements() {
+    "$py" -m tgte.tte_inventory "$1"
     "$py" -m tgte.tte_stats "$1"
     "$py" -m tgte.tte_results "$1"
     "$py" -m tgte.tte_effects "$1"
@@ -49,6 +50,7 @@ for env in "${envs[@]}"; do
                 scripts/env_python.sh alfworld -m tgte.tte_house
             fi
             "$py" -m tgte.tte_panel "$env"
+            "$py" -m tgte.tte_inventory "$env" --collect
             "$py" -m tgte.tte_verify "$env" --workers "${TTE_WORKERS:-8}"
             ;;
         all)

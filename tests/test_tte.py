@@ -273,3 +273,22 @@ def test_edit_classes_partition_and_constant_prediction_control():
     perfect = control(y, y)["macro"]
     assert perfect["mse_minus_flat"]["point"] == pytest.approx(-y.var(-1).mean())
     assert perfect["rank"]["point"] == pytest.approx(1)
+
+
+def test_reproduce_screening_without_catalog_and_cross_fold_duplicates():
+    from tgte.core import read
+    from tgte.tte_inventory import describe, web_subsets
+    from tgte.tte_pool import R
+    from tgte.tte_robust import sample_weights
+
+    for env in ["web", "alf"]:
+        p = Panel.open(env)
+        assert describe(p) == read(R / f"{env}-inventory.json")
+    web = Panel.open("web")
+    sub = web_subsets(web)
+    assert sub["no_shared_product"] <= sub["no_shared_witness"]
+    assert sub["no_pilot"] & sub["no_shared_product"] == sub["no_pilot_or_shared_product"]
+    for k, members in sub.items():
+        w = sample_weights(web, k)
+        np.testing.assert_allclose(w.sum(1), 1)
+        assert {web.ids[i] for i in np.flatnonzero(w[0])} == members

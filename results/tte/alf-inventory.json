@@ -1,0 +1,63 @@
+{
+  "screened": 346,
+  "verified": 185,
+  "chosen": 100,
+  "choices": 10,
+  "edits": 1000,
+  "digest": "a38a8d1aa4c0d1c9c506015ffcb9bac190496fb112e0eccc32c5f1c37054b465",
+  "original_actions": {
+    "min": 4,
+    "median": 5.0,
+    "max": 6,
+    "total": 458
+  },
+  "edit_actions": {
+    "min": 4,
+    "median": 7.0,
+    "max": 11,
+    "total": 7215
+  },
+  "sources": {
+    "train": 95,
+    "valid_unseen": 5
+  },
+  "floors": 27,
+  "floors_by_fold": [
+    6,
+    6,
+    4,
+    5,
+    6
+  ],
+  "objects": {
+    "Apple": 13,
+    "Mug": 18,
+    "Potato": 18,
+    "Egg": 21,
+    "Plate": 8,
+    "Tomato": 12,
+    "Cup": 10
+  },
+  "destinations": {
+    "GarbageCan": 13,
+    "CoffeeMachine": 6,
+    "Cabinet": 7,
+    "SideTable": 8,
+    "Fridge": 26,
+    "Microwave": 16,
+    "CounterTop": 5,
+    "SinkBasin": 13,
+    "Shelf": 4,
+    "DiningTable": 2
+  },
+  "replacements": {
+    "DiningTable": 19,
+    "CounterTop": 28,
+    "Cabinet": 8,
+    "Shelf": 4,
+    "SinkBasin": 28,
+    "Fridge": 9,
+    "Microwave": 2,
+    "SideTable": 2
+  }
+}

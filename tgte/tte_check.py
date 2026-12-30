@@ -8,6 +8,7 @@ from collections import Counter, defaultdict
 import numpy as np
 
 from tgte.core import N, digest, instruction, read, write
+from tgte.tte_inventory import describe
 from tgte.tte_panel import ALIASES, BUDGETS, SPLITS, Panel
 from tgte.tte_pool import R
 from tgte.tte_results import open_frozen
@@ -109,6 +110,7 @@ def main():
     out = {}
     for env in ["web", "alf"]:
         panel = Panel.open(env)
+        assert describe(panel) == read(R / f"{env}-inventory.json")
         records = open_frozen(panel)
         replays = check_seeds(panel, seen)
         exports = check_export(panel, records)

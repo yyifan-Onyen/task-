@@ -1,0 +1,72 @@
+{
+  "screened": 526,
+  "verified": 479,
+  "chosen": 200,
+  "choices": 20,
+  "edits": 4000,
+  "digest": "1f91d6e05464a24816c1791475ddfc02e939856c5dbaeb96c943f254ef854bf4",
+  "original_actions": {
+    "min": 3,
+    "median": 3.0,
+    "max": 5,
+    "total": 619
+  },
+  "edit_actions": {
+    "min": 3,
+    "median": 5.0,
+    "max": 11,
+    "total": 22472
+  },
+  "distinct_eligible": 479,
+  "categories": {
+    "beauty": 61,
+    "electronics": 75,
+    "garden": 34,
+    "grocery": 29,
+    "fashion": 1
+  },
+  "n_distinct_witnesses": 1459,
+  "n_distinct_products": 4050,
+  "subsets": {
+    "no_pilot": {
+      "parents": 142,
+      "by_fold": [
+        29,
+        30,
+        29,
+        26,
+        28
+      ]
+    },
+    "no_shared_witness": {
+      "parents": 155,
+      "by_fold": [
+        31,
+        31,
+        28,
+        33,
+        32
+      ]
+    },
+    "no_shared_product": {
+      "parents": 120,
+      "by_fold": [
+        29,
+        25,
+        16,
+        24,
+        26
+      ]
+    },
+    "no_pilot_or_shared_product": {
+      "parents": 95,
+      "by_fold": [
+        24,
+        20,
+        12,
+        20,
+        19
+      ]
+    }
+  }
+}
