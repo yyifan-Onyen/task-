@@ -1,0 +1,5452 @@
+{
+  "variants": [
+    {
+      "task": {
+        "id": "7121",
+        "original": "i'm looking for a body brush to remove dead skin, and price lower than 60.00 dollars",
+        "terms": [
+          "body",
+          "brush",
+          "remove",
+          "dead skin"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4466",
+        "original": "i want a low carb cake, and price lower than 50.00 dollars",
+        "terms": [
+          "low carb",
+          "cake"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10214",
+        "original": "i want a 1080p hd camera, and price lower than 140.00 dollars",
+        "terms": [
+          "1080p",
+          "hd",
+          "camera"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4582",
+        "original": "i'm looking for a pair of stainless steel barber's scissors for cutting hair, and price lower than 40.00 dollars",
+        "terms": [
+          "stainless steel",
+          "barber",
+          "scissors",
+          "cutting",
+          "hair"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "scissors",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11326",
+        "original": "i am looking for a 10pcs rose gold brush set, and price lower than 40.00 dollars",
+        "terms": [
+          "10pcs",
+          "rose gold",
+          "brush",
+          "set"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2825",
+        "original": "i am looking for a wireless fast charger that goes with my iphone, and price lower than 40.00 dollars",
+        "terms": [
+          "wireless",
+          "fast",
+          "charger",
+          "iphone"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "charger",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3969",
+        "original": "i would like a alcohol free fragrance, and price lower than 70.00 dollars",
+        "terms": [
+          "fragrance",
+          "alcohol free"
+        ],
+        "below": 7000,
+        "category": "beauty",
+        "title": "fragrance",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11695",
+        "original": "i am looking for a toothpaste that would freshen breath, and price lower than 140.00 dollars",
+        "terms": [
+          "toothpaste",
+          "freshen",
+          "breath"
+        ],
+        "below": 14000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1404",
+        "original": "i am looking for sulfate free shampoo that repairs damaged hair, and price lower than 60.00 dollars",
+        "terms": [
+          "sulfate free",
+          "shampoo",
+          "repairs",
+          "damaged hair"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6370",
+        "original": "i need an adapter with output protection, and price lower than 100.00 dollars",
+        "terms": [
+          "adapter",
+          "output protection"
+        ],
+        "below": 10000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11466",
+        "original": "i want a hair removal epilator, and price lower than 100.00 dollars",
+        "terms": [
+          "hair removal",
+          "epilator"
+        ],
+        "below": 10000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5478",
+        "original": "i need a gold plated hdmi cable, and price lower than 70.00 dollars",
+        "terms": [
+          "gold plated",
+          "hdmi cable"
+        ],
+        "below": 7000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2642",
+        "original": "i am looking for oil free toner, and price lower than 40.00 dollars",
+        "terms": [
+          "oil free",
+          "toner"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5943",
+        "original": "i would like a carrying case for my vita, and price lower than 40.00 dollars",
+        "terms": [
+          "carrying case",
+          "vita"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "case",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10415",
+        "original": "i want to buy a toothbrush for sensitive teeth, and price lower than 40.00 dollars",
+        "terms": [
+          "toothbrush",
+          "sensitive teeth"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "toothbrush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10373",
+        "original": "i need cupcake toppers for a birthday party, and price lower than 20.00 dollars",
+        "terms": [
+          "cupcake",
+          "toppers",
+          "birthday party"
+        ],
+        "below": 2000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6119",
+        "original": "i need some candle sconces for the living room, and price lower than 50.00 dollars",
+        "terms": [
+          "candle",
+          "sconces",
+          "living room"
+        ],
+        "below": 5000,
+        "category": "garden",
+        "title": "candle",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3419",
+        "original": "i would like a high gloss coffee table, and price lower than 310.00 dollars",
+        "terms": [
+          "high gloss",
+          "coffee table"
+        ],
+        "below": 31000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2926",
+        "original": "i need a fluoride free toothpaste, and price lower than 130.00 dollars",
+        "terms": [
+          "fluoride free",
+          "toothpaste"
+        ],
+        "below": 13000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10856",
+        "original": "i need a long sleeve casual jacket for women, and price lower than 50.00 dollars",
+        "terms": [
+          "long sleeve",
+          "casual",
+          "jacket",
+          "women"
+        ],
+        "below": 5000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8944",
+        "original": "i am looking for an easy to install wall mounted cd player, and price lower than 100.00 dollars",
+        "terms": [
+          "easy to install",
+          "wall mounted",
+          "cd",
+          "player"
+        ],
+        "below": 10000,
+        "category": "electronics",
+        "title": "player",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3058",
+        "original": "i want notmilk chocolate plant-based milk, and price lower than 50.00 dollars",
+        "terms": [
+          "notmilk",
+          "chocolate",
+          "plant based",
+          "milk"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "title": "milk",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10331",
+        "original": "i want a high definition germerse portable projector, and price lower than 80.00 dollars",
+        "terms": [
+          "high definition",
+          "germerse",
+          "portable",
+          "projector"
+        ],
+        "below": 8000,
+        "category": "electronics",
+        "title": "projector",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "626",
+        "original": "i need a long lasting perfume that is unisex and alcohol free, and price lower than 60.00 dollars",
+        "terms": [
+          "long lasting",
+          "perfume",
+          "unisex",
+          "alcohol free"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "perfume",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6239",
+        "original": "i'm looking for a carrying case for hair cutting accessories, and price lower than 40.00 dollars",
+        "terms": [
+          "carrying case",
+          "hair cutting",
+          "accessories"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "case",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10140",
+        "original": "i am looking for high quality toothbrush containers, and price lower than 30.00 dollars",
+        "terms": [
+          "high quality",
+          "toothbrush",
+          "containers"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "toothbrush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3694",
+        "original": "i would like a non toxic nail polish set, and price lower than 30.00 dollars",
+        "terms": [
+          "non toxic",
+          "nail polish",
+          "set"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "polish",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11684",
+        "original": "i need a long lasting tv stand in white color, and price lower than 220.00 dollars",
+        "terms": [
+          "long lasting",
+          "tv stand",
+          "white",
+          "color"
+        ],
+        "below": 22000,
+        "category": "garden",
+        "title": "tv",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1225",
+        "original": "i am looking for fragrance free foaming cream cleanser, and price lower than 40.00 dollars",
+        "terms": [
+          "fragrance free",
+          "foaming",
+          "cream",
+          "cleanser"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "cream",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11802",
+        "original": "i am looking for non toxic makeup remover, and price lower than 140.00 dollars",
+        "terms": [
+          "non toxic",
+          "makeup",
+          "remover"
+        ],
+        "below": 14000,
+        "category": "beauty",
+        "title": "remover",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5109",
+        "original": "i need a manual toothbrush for bad breath, and price lower than 20.00 dollars",
+        "terms": [
+          "manual",
+          "toothbrush",
+          "bad breath"
+        ],
+        "below": 2000,
+        "category": "beauty",
+        "title": "toothbrush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11834",
+        "original": "can you look and find me some water resistant eyeliner?, and price lower than 50.00 dollars",
+        "terms": [
+          "look",
+          "water resistant",
+          "eyeliner"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "eyeliner",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7895",
+        "original": "i want to find an extra soft toothbrush that can help with sensitive teeth, and price lower than 30.00 dollars",
+        "terms": [
+          "extra",
+          "soft",
+          "toothbrush",
+          "sensitive teeth"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "toothbrush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2031",
+        "original": "i am looking for a travel mirror that is easy to carry, and price lower than 40.00 dollars",
+        "terms": [
+          "travel",
+          "mirror",
+          "easy to carry"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4102",
+        "original": "i want a television stand with storage space, and price lower than 330.00 dollars",
+        "terms": [
+          "stand",
+          "television",
+          "storage space"
+        ],
+        "below": 33000,
+        "category": "garden",
+        "title": "stand",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2271",
+        "original": "i would like a surveillance camera with aaa batteries included, and price lower than 60.00 dollars",
+        "terms": [
+          "surveillance",
+          "camera",
+          "aaa batteries",
+          "included"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2123",
+        "original": "looking for travel accessories bottles for travel size, and price lower than 40.00 dollars",
+        "terms": [
+          "travel",
+          "accessories",
+          "bottles",
+          "travel size"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "bottles",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5708",
+        "original": "i am looking for a teeth whitening toothpaste, and price lower than 40.00 dollars",
+        "terms": [
+          "teeth whitening",
+          "toothpaste"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6705",
+        "original": "i'm looking for a tea tree oil shampoo, and price lower than 140.00 dollars",
+        "terms": [
+          "tea tree",
+          "oil",
+          "shampoo"
+        ],
+        "below": 14000,
+        "category": "beauty",
+        "title": "tea",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11519",
+        "original": "i want to buy a double-sided shower brush, and price lower than 30.00 dollars",
+        "terms": [
+          "double sided",
+          "shower",
+          "brush"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9519",
+        "original": "i need a coaxial cable with an audio adapter, and price lower than 40.00 dollars",
+        "terms": [
+          "coaxial cable",
+          "audio",
+          "adapter"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4802",
+        "original": "i am looking for  video recording camera that is easy to use, and price lower than 100.00 dollars",
+        "terms": [
+          "video",
+          "recording",
+          "camera",
+          "easy to use"
+        ],
+        "below": 10000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1567",
+        "original": "i am looking for a dual band ac/dc adapter for a zboost, and price lower than 40.00 dollars",
+        "terms": [
+          "dual band",
+          "ac",
+          "dc",
+          "adapter",
+          "zboost"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7573",
+        "original": "i'm looking for a toothpaste vegan with coconut oil, and price lower than 40.00 dollars",
+        "terms": [
+          "toothpaste",
+          "vegan",
+          "coconut oil"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10759",
+        "original": "find me a sulfate free shampoo for repairing my damaged hair, and price lower than 40.00 dollars",
+        "terms": [
+          "sulfate free",
+          "shampoo",
+          "repairing",
+          "damaged hair"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3097",
+        "original": "i need an eye cream for dark circles, and price lower than 190.00 dollars",
+        "terms": [
+          "eye cream",
+          "dark circles"
+        ],
+        "below": 19000,
+        "category": "beauty",
+        "title": "eye cream",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7612",
+        "original": "i would like to get some portable bluetooth speakers with stereo sound, and price lower than 60.00 dollars",
+        "terms": [
+          "portable",
+          "bluetooth",
+          "speakers",
+          "stereo sound"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "title": "speakers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6408",
+        "original": "i need birthday candles for my birthday cake, and price lower than 30.00 dollars",
+        "terms": [
+          "birthday",
+          "candles",
+          "birthday cake"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "candles",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2533",
+        "original": "i need a table lamp with bronze finish for my living room, and price lower than 370.00 dollars",
+        "terms": [
+          "table lamp",
+          "bronze finish",
+          "living room"
+        ],
+        "below": 37000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "728",
+        "original": "i would like a storage case for my dentures, and price lower than 140.00 dollars",
+        "terms": [
+          "storage case",
+          "dentures"
+        ],
+        "below": 14000,
+        "category": "beauty",
+        "title": "case",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3175",
+        "original": "i would like a pack of butter cookies from trader joe, and price lower than 40.00 dollars",
+        "terms": [
+          "pack",
+          "butter",
+          "cookies",
+          "trader joe"
+        ],
+        "below": 4000,
+        "category": "grocery",
+        "title": "cookies",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6550",
+        "original": "i want a eye shadow stick, and price lower than 40.00 dollars",
+        "terms": [
+          "eye shadow",
+          "stick"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5640",
+        "original": "i'm locking for a bathroom lighting over modern style mirror, and price lower than 100.00 dollars",
+        "terms": [
+          "bathroom",
+          "lighting",
+          "over",
+          "modern",
+          "style",
+          "mirror"
+        ],
+        "below": 10000,
+        "category": "garden",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5700",
+        "original": "i need an easy to install pendant light for ceiling, and price lower than 160.00 dollars",
+        "terms": [
+          "easy to install",
+          "pendant light",
+          "ceiling"
+        ],
+        "below": 16000,
+        "category": "garden",
+        "title": "light",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6728",
+        "original": "i'm looking for a splitter for high speed coaxial cable, and price lower than 40.00 dollars",
+        "terms": [
+          "splitter",
+          "high speed",
+          "coaxial cable"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3953",
+        "original": "i'm looking for a beauty salon table towel, and price lower than 40.00 dollars",
+        "terms": [
+          "beauty salon",
+          "table",
+          "towel"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6931",
+        "original": "i want sure unscented, anti-perspirant deodorant, and price lower than 70.00 dollars",
+        "terms": [
+          "sure",
+          "unscented",
+          "anti perspirant",
+          "deodorant"
+        ],
+        "below": 7000,
+        "category": "beauty",
+        "title": "deodorant",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9326",
+        "original": "i need to buy a high performance tablet with 4g, and price lower than 310.00 dollars",
+        "terms": [
+          "high performance",
+          "tablet",
+          "4g"
+        ],
+        "below": 31000,
+        "category": "electronics",
+        "title": "tablet",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8664",
+        "original": "i need a shirt with regular fit, and price lower than 100.00 dollars",
+        "terms": [
+          "shirt",
+          "regular fit"
+        ],
+        "below": 10000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11098",
+        "original": "i am looking for comfortable fit slim jeans, and price lower than 80.00 dollars",
+        "terms": [
+          "comfortable fit",
+          "slim",
+          "jeans"
+        ],
+        "below": 8000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10847",
+        "original": "smart tv flat screen stereo sound, and price lower than 870.00 dollars",
+        "terms": [
+          "smart",
+          "tv",
+          "flat",
+          "screen",
+          "stereo sound"
+        ],
+        "below": 87000,
+        "category": "electronics",
+        "title": "tv",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10665",
+        "original": "i'm looking for a pokemon toothbrush, and price lower than 50.00 dollars",
+        "terms": [
+          "pokemon",
+          "toothbrush"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "toothbrush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7216",
+        "original": "i would like a body scrub that is eco friendly, and price lower than 40.00 dollars",
+        "terms": [
+          "body",
+          "scrub",
+          "eco friendly"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "scrub",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3508",
+        "original": "i want a smakn high speed hdmi cable, and price lower than 140.00 dollars",
+        "terms": [
+          "smakn",
+          "high speed",
+          "hdmi cable"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2935",
+        "original": "i'm looking for a desktop pc with an intel core i5 processor, and price lower than 150.00 dollars",
+        "terms": [
+          "desktop",
+          "pc",
+          "intel core",
+          "i5",
+          "processor"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "title": "desktop",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11366",
+        "original": "i'm looking for a neck cushion for a hair salon shampoo bowl , and price lower than 40.00 dollars",
+        "terms": [
+          "neck",
+          "cushion",
+          "hair salon",
+          "shampoo",
+          "bowl"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2218",
+        "original": "i am looking for a noise cancelling  computer headsets, and price lower than 50.00 dollars",
+        "terms": [
+          "noise cancelling",
+          "computer",
+          "headsets"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "computer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10964",
+        "original": "i would like a high performance quad core tablet, and price lower than 130.00 dollars",
+        "terms": [
+          "high performance",
+          "quad core",
+          "tablet"
+        ],
+        "below": 13000,
+        "category": "electronics",
+        "title": "tablet",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8381",
+        "original": "i am in the need of an end table that has to be put together, and price lower than 130.00 dollars",
+        "terms": [
+          "end",
+          "table",
+          "together"
+        ],
+        "below": 13000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1554",
+        "original": "i want a beige with trundle twin bed with a wood frame, and price lower than 310.00 dollars",
+        "terms": [
+          "beige",
+          "trundle",
+          "twin",
+          "bed",
+          "wood frame"
+        ],
+        "below": 31000,
+        "category": "garden",
+        "title": "bed",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7352",
+        "original": "i am looking for quaker chewy granola bars that are individually wrapped, and price lower than 30.00 dollars",
+        "terms": [
+          "quaker",
+          "chewy",
+          "granola",
+          "bars",
+          "individually wrapped"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "bars",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9719",
+        "original": "i really need a hair comb for hair styling, and price lower than 40.00 dollars",
+        "terms": [
+          "really",
+          "hair",
+          "comb",
+          "hair styling"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "comb",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9618",
+        "original": "i am looking for an easy to use makeup lip brush, and price lower than 40.00 dollars",
+        "terms": [
+          "easy to use",
+          "makeup",
+          "lip",
+          "brush"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5101",
+        "original": "i am looking for a wall mounted mirror for the living room, and price lower than 250.00 dollars",
+        "terms": [
+          "wall mounted",
+          "mirror",
+          "living room"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8308",
+        "original": "i am looking for noise cancelling earbuds for iphone, and price lower than 40.00 dollars",
+        "terms": [
+          "noise cancelling",
+          "earbuds",
+          "iphone"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "earbuds",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7503",
+        "original": "i am looking for a snacks gift basket, and price lower than 60.00 dollars",
+        "terms": [
+          "gift basket",
+          "snacks"
+        ],
+        "below": 6000,
+        "category": "grocery",
+        "title": "gift basket",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11832",
+        "original": "i need a hair styling comb, and price lower than 30.00 dollars",
+        "terms": [
+          "hair styling",
+          "comb"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11785",
+        "original": "i need a wireless bluetooth speaker compatible for my smart watch, and price lower than 150.00 dollars",
+        "terms": [
+          "wireless bluetooth",
+          "speaker",
+          "compatible",
+          "smart",
+          "watch"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "title": "speaker",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1351",
+        "original": "i would like a quad i5 core desktop tower, and price lower than 230.00 dollars",
+        "terms": [
+          "quad",
+          "i5",
+          "core",
+          "desktop",
+          "tower"
+        ],
+        "below": 23000,
+        "category": "electronics",
+        "title": "desktop",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2752",
+        "original": "i need an easy to carry tripod made of carbon fiber for my camera, and price lower than 140.00 dollars",
+        "terms": [
+          "easy to carry",
+          "tripod",
+          "carbon fiber",
+          "camera"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "title": "tripod",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4891",
+        "original": "i'm looking for sulfate and paraben free conditioner, and price lower than 30.00 dollars",
+        "terms": [
+          "sulfate",
+          "paraben free",
+          "conditioner"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "conditioner",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6114",
+        "original": "find a high quality makeup brush, and price lower than 340.00 dollars",
+        "terms": [
+          "makeup brush",
+          "high quality"
+        ],
+        "below": 34000,
+        "category": "beauty",
+        "title": "makeup brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "978",
+        "original": "i need cupcake toppers for a baby shower, and price lower than 30.00 dollars",
+        "terms": [
+          "cupcake",
+          "toppers",
+          "baby shower"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5254",
+        "original": "i am looking for easy to use thanksgiving themed cupcake toppers, and price lower than 20.00 dollars",
+        "terms": [
+          "easy to use",
+          "thanksgiving",
+          "themed",
+          "cupcake",
+          "toppers"
+        ],
+        "below": 2000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11606",
+        "original": "i would like to get some argan oil to treat my damaged hair, and price lower than 40.00 dollars",
+        "terms": [
+          "argan oil",
+          "treat",
+          "damaged hair"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6067",
+        "original": "i'm looking for a rejuvenating oil serum for damaged hair, and price lower than 60.00 dollars",
+        "terms": [
+          "rejuvenating",
+          "oil",
+          "serum",
+          "damaged hair"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2439",
+        "original": "i am looking for a remote control for my blu ray player, and price lower than 40.00 dollars",
+        "terms": [
+          "remote",
+          "control",
+          "blu ray",
+          "player"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "player",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10530",
+        "original": "i need a long lasting organic deodorant, and price lower than 40.00 dollars",
+        "terms": [
+          "long lasting",
+          "organic",
+          "deodorant"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "deodorant",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4752",
+        "original": "i would like a brush set for synthetic hair, and price lower than 80.00 dollars",
+        "terms": [
+          "brush",
+          "set",
+          "synthetic hair"
+        ],
+        "below": 8000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1645",
+        "original": "i am looking for individually wrapped chocolate bars, and price lower than 70.00 dollars",
+        "terms": [
+          "individually wrapped",
+          "chocolate",
+          "bars"
+        ],
+        "below": 7000,
+        "category": "grocery",
+        "title": "bars",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11130",
+        "original": "i want a high definition 3d video projector, and price lower than 390.00 dollars",
+        "terms": [
+          "high definition",
+          "3d",
+          "video",
+          "projector"
+        ],
+        "below": 39000,
+        "category": "electronics",
+        "title": "projector",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "932",
+        "original": "i am looking for dual band cellular booster, and price lower than 190.00 dollars",
+        "terms": [
+          "dual band",
+          "cellular",
+          "booster"
+        ],
+        "below": 19000,
+        "category": "electronics",
+        "title": "booster",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2775",
+        "original": "i would like a chocolate gift basket, and price lower than 60.00 dollars",
+        "terms": [
+          "chocolate",
+          "gift basket"
+        ],
+        "below": 6000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4495",
+        "original": "i am looking for a plug and play ps2 to hdmi converter adapter, and price lower than 50.00 dollars",
+        "terms": [
+          "plug",
+          "play",
+          "ps2",
+          "hdmi",
+          "converter",
+          "adapter"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7433",
+        "original": "i need bar stool and table set, and price lower than 140.00 dollars",
+        "terms": [
+          "bar",
+          "stool",
+          "table",
+          "set"
+        ],
+        "below": 14000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11899",
+        "original": "i need a mid century coffee table, and price lower than 480.00 dollars",
+        "terms": [
+          "mid century",
+          "coffee table"
+        ],
+        "below": 48000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11025",
+        "original": "i would like a fast charging station, and price lower than 50.00 dollars",
+        "terms": [
+          "fast charging",
+          "station"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9589",
+        "original": "add to my list cupcake toppers decorations for my birthday party, and price lower than 20.00 dollars",
+        "terms": [
+          "list",
+          "cupcake",
+          "toppers",
+          "decorations",
+          "birthday party"
+        ],
+        "below": 2000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5034",
+        "original": "i am looking for a hair loss shampoo for damaged hair, and price lower than 30.00 dollars",
+        "terms": [
+          "hair loss",
+          "shampoo",
+          "damaged hair"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6617",
+        "original": "i want buy a large wall mounted storage organizer basket , and price lower than 80.00 dollars",
+        "terms": [
+          "large",
+          "wall mounted",
+          "storage",
+          "organizer",
+          "basket"
+        ],
+        "below": 8000,
+        "category": "garden",
+        "title": "organizer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7429",
+        "original": "find me a high power waterproof binoculars for bird watching, and price lower than 280.00 dollars",
+        "terms": [
+          "high power",
+          "waterproof",
+          "binoculars",
+          "bird watching"
+        ],
+        "below": 28000,
+        "category": "electronics",
+        "title": "binoculars",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11424",
+        "original": "i am looking for a computer gaming chair that has lumbar support, and price lower than 110.00 dollars",
+        "terms": [
+          "computer",
+          "gaming",
+          "chair",
+          "lumbar support"
+        ],
+        "below": 11000,
+        "category": "garden",
+        "title": "computer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8037",
+        "original": "i am looking for foldable wireless bluetooth headphones, and price lower than 60.00 dollars",
+        "terms": [
+          "foldable",
+          "wireless bluetooth",
+          "headphones"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "title": "headphones",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1682",
+        "original": "i need a cruelty free face mist, and price lower than 60.00 dollars",
+        "terms": [
+          "cruelty free",
+          "face mist"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7094",
+        "original": "i want anti aging collagen cream for face, and price lower than 60.00 dollars",
+        "terms": [
+          "anti aging",
+          "collagen",
+          "cream",
+          "face"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "cream",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5752",
+        "original": "i need long lasting deodorant, and price lower than 70.00 dollars",
+        "terms": [
+          "long lasting",
+          "deodorant"
+        ],
+        "below": 7000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4846",
+        "original": "please find me a gluten free coffee creamer, and price lower than 130.00 dollars",
+        "terms": [
+          "gluten free",
+          "coffee creamer"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "creamer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7355",
+        "original": "i would like a dual band ac adapter, and price lower than 50.00 dollars",
+        "terms": [
+          "adapter",
+          "dual band",
+          "ac"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2685",
+        "original": "i want hands free and bluetooth headphones, and price lower than 40.00 dollars",
+        "terms": [
+          "hands free",
+          "bluetooth",
+          "headphones"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "headphones",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4250",
+        "original": "i need some binoculars for bird watching, and price lower than 180.00 dollars",
+        "terms": [
+          "binoculars",
+          "bird watching"
+        ],
+        "below": 18000,
+        "category": "electronics",
+        "title": "binoculars",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11006",
+        "original": "i want to find earbuds that are very lightweight, and price lower than 50.00 dollars",
+        "terms": [
+          "earbuds",
+          "very",
+          "lightweight"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "earbuds",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9239",
+        "original": "i'm looking for vanilla meringues cookies, fat and gluten free, and price lower than 50.00 dollars",
+        "terms": [
+          "vanilla",
+          "meringues",
+          "cookies",
+          "fat",
+          "gluten free"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "title": "cookies",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3831",
+        "original": "i'm looking for a contemporary style coffee table with tempered glass, and price lower than 210.00 dollars",
+        "terms": [
+          "contemporary style",
+          "coffee table",
+          "tempered glass"
+        ],
+        "below": 21000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11784",
+        "original": "i'm looking for a edible cupcakes cookies toppers, and price lower than 40.00 dollars",
+        "terms": [
+          "edible",
+          "cupcakes",
+          "cookies",
+          "toppers"
+        ],
+        "below": 4000,
+        "category": "grocery",
+        "title": "cookies",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6353",
+        "original": "can you get me a whitening toothpaste that is for sensitive teeth?, and price lower than 70.00 dollars",
+        "terms": [
+          "whitening",
+          "toothpaste",
+          "sensitive teeth"
+        ],
+        "below": 7000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3399",
+        "original": "i want a teeth whitening toothpaste that removes plaque stains, and price lower than 30.00 dollars",
+        "terms": [
+          "teeth whitening",
+          "toothpaste",
+          "removes",
+          "plaque",
+          "stains"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10504",
+        "original": "i'm looking for wireless bluetooth speaker for home, and price lower than 40.00 dollars",
+        "terms": [
+          "wireless bluetooth",
+          "speaker",
+          "home"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "speaker",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4347",
+        "original": "i am looking for a table lamp for my living room, and price lower than 80.00 dollars",
+        "terms": [
+          "table lamp",
+          "living room"
+        ],
+        "below": 8000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1227",
+        "original": "i would like a high def gold plated hdmi cable, and price lower than 60.00 dollars",
+        "terms": [
+          "high",
+          "def",
+          "gold plated",
+          "hdmi cable"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1386",
+        "original": "i need to buy some shave oil for dry skin with argan oil in it, and price lower than 130.00 dollars",
+        "terms": [
+          "shave",
+          "oil",
+          "dry skin",
+          "argan oil"
+        ],
+        "below": 13000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8038",
+        "original": "i would like to get a perfect fruit gift basket, and price lower than 130.00 dollars",
+        "terms": [
+          "perfect",
+          "fruit",
+          "gift basket"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "basket",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11997",
+        "original": "i need a laundry bag for my travel, and price lower than 30.00 dollars",
+        "terms": [
+          "laundry bag",
+          "travel"
+        ],
+        "below": 3000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10789",
+        "original": "i want to find sugar free shortbread cookies that are ready to eat, and price lower than 60.00 dollars",
+        "terms": [
+          "sugar free",
+          "shortbread",
+          "cookies",
+          "ready to eat"
+        ],
+        "below": 6000,
+        "category": "grocery",
+        "title": "cookies",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10590",
+        "original": "buy me a new flat-packed bed frame, and price lower than 330.00 dollars",
+        "terms": [
+          "new",
+          "flat",
+          "packed",
+          "bed",
+          "frame"
+        ],
+        "below": 33000,
+        "category": "garden",
+        "title": "bed",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7642",
+        "original": "i am looking for a hair styling mirror, and price lower than 30.00 dollars",
+        "terms": [
+          "hair styling",
+          "mirror"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3410",
+        "original": "i'm looking for vanity lights for dining room, and price lower than 200.00 dollars",
+        "terms": [
+          "lights",
+          "vanity",
+          "dining room"
+        ],
+        "below": 20000,
+        "category": "garden",
+        "title": "lights",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8683",
+        "original": "i want a high power professional stereo bluetooth speaker, and price lower than 470.00 dollars",
+        "terms": [
+          "high power",
+          "professional",
+          "stereo",
+          "bluetooth",
+          "speaker"
+        ],
+        "below": 47000,
+        "category": "electronics",
+        "title": "speaker",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10814",
+        "original": "i am looking for some keto snacks that are grain free, and price lower than 40.00 dollars",
+        "terms": [
+          "keto",
+          "snacks",
+          "grain free"
+        ],
+        "below": 4000,
+        "category": "grocery",
+        "title": "snacks",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2259",
+        "original": "i am looking for a high resolution telescope with a phone adapter, and price lower than 90.00 dollars",
+        "terms": [
+          "high resolution",
+          "telescope",
+          "phone",
+          "adapter"
+        ],
+        "below": 9000,
+        "category": "electronics",
+        "title": "telescope",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11501",
+        "original": "i am looking for a high definition video projector, and price lower than 170.00 dollars",
+        "terms": [
+          "high definition",
+          "video",
+          "projector"
+        ],
+        "below": 17000,
+        "category": "electronics",
+        "title": "projector",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3232",
+        "original": "i would like a body scrub for dry skin, and price lower than 40.00 dollars",
+        "terms": [
+          "body",
+          "scrub",
+          "dry skin"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "scrub",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5598",
+        "original": "i want a serum made from hyaluronic acid, and price lower than 80.00 dollars",
+        "terms": [
+          "serum",
+          "hyaluronic acid"
+        ],
+        "below": 8000,
+        "category": "beauty",
+        "title": "serum",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4866",
+        "original": "gluten free meatballs, and price lower than 140.00 dollars",
+        "terms": [
+          "gluten free",
+          "meatballs"
+        ],
+        "below": 14000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3797",
+        "original": "i am looking for a rectangular sofa table for my living room, and price lower than 440.00 dollars",
+        "terms": [
+          "rectangular",
+          "sofa",
+          "table",
+          "living room"
+        ],
+        "below": 44000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3903",
+        "original": "i am looking for a skin brush with natural bristles and a long handle, and price lower than 50.00 dollars",
+        "terms": [
+          "skin",
+          "brush",
+          "natural",
+          "bristles",
+          "long handle"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4157",
+        "original": "find a dress suitable for hand wash, and price lower than 180.00 dollars",
+        "terms": [
+          "dress",
+          "hand wash"
+        ],
+        "below": 18000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2448",
+        "original": "i'm looking for a digital camera with an optical zoom and stereo sound, and price lower than 150.00 dollars",
+        "terms": [
+          "digital",
+          "camera",
+          "optical zoom",
+          "stereo sound"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7996",
+        "original": "i am looking for some ready to eat graham crackers, and price lower than 120.00 dollars",
+        "terms": [
+          "ready to eat",
+          "graham",
+          "crackers"
+        ],
+        "below": 12000,
+        "category": "grocery",
+        "title": "crackers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9256",
+        "original": "i want gluten free faris gourmet popcorn, and price lower than 60.00 dollars",
+        "terms": [
+          "gluten free",
+          "faris",
+          "gourmet",
+          "popcorn"
+        ],
+        "below": 6000,
+        "category": "grocery",
+        "title": "popcorn",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10589",
+        "original": "i need a floor lamp for my living room, and price lower than 250.00 dollars",
+        "terms": [
+          "floor lamp",
+          "living room"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10177",
+        "original": "i want to find shampoo that is made with argan oil, and price lower than 120.00 dollars",
+        "terms": [
+          "shampoo",
+          "argan oil"
+        ],
+        "below": 12000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2605",
+        "original": "i'm looking for waterproof wildlife hunting trail camera, and price lower than 70.00 dollars",
+        "terms": [
+          "waterproof",
+          "wildlife",
+          "hunting",
+          "trail camera"
+        ],
+        "below": 7000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11183",
+        "original": "i'm looking a pocket telescope with high definition for bird watching, and price lower than 30.00 dollars",
+        "terms": [
+          "pocket",
+          "telescope",
+          "high definition",
+          "bird watching"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "telescope",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2907",
+        "original": "i am looking for a craft table with steel frame that comes with a padded stool, and price lower than 210.00 dollars",
+        "terms": [
+          "craft",
+          "table",
+          "steel frame",
+          "padded",
+          "stool"
+        ],
+        "below": 21000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1272",
+        "original": "i am looking for a high performance 4g lte android tablet, and price lower than 320.00 dollars",
+        "terms": [
+          "high performance",
+          "4g lte",
+          "android",
+          "tablet"
+        ],
+        "below": 32000,
+        "category": "electronics",
+        "title": "tablet",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2452",
+        "original": "i'm looking for non-dairy, lactose free chocolate chips, and price lower than 40.00 dollars",
+        "terms": [
+          "non dairy",
+          "lactose free",
+          "chocolate",
+          "chips"
+        ],
+        "below": 4000,
+        "category": "grocery",
+        "title": "chips",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6417",
+        "original": "i want to find a professional tripod that is heavy duty, and price lower than 50.00 dollars",
+        "terms": [
+          "professional",
+          "tripod",
+          "heavy duty"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "tripod",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11499",
+        "original": "i am looking for a travel size whitening toothpaste, and price lower than 20.00 dollars",
+        "terms": [
+          "travel size",
+          "whitening",
+          "toothpaste"
+        ],
+        "below": 2000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "893",
+        "original": "i am looking for a long lasting lip balm, and price lower than 50.00 dollars",
+        "terms": [
+          "long lasting",
+          "lip",
+          "balm"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "balm",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6732",
+        "original": "i am looking for some gluten free powder coffee creamer, and price lower than 80.00 dollars",
+        "terms": [
+          "gluten free",
+          "powder",
+          "coffee creamer"
+        ],
+        "below": 8000,
+        "category": "grocery",
+        "title": "powder",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11264",
+        "original": "i need a tripod that is made of carbon fiber, and price lower than 230.00 dollars",
+        "terms": [
+          "tripod",
+          "carbon fiber"
+        ],
+        "below": 23000,
+        "category": "electronics",
+        "title": "tripod",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8121",
+        "original": "i want a wireless bluetooth headset, and price lower than 40.00 dollars",
+        "terms": [
+          "wireless",
+          "bluetooth",
+          "headset"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8205",
+        "original": "i would like a white contemporary modern style bed, and price lower than 300.00 dollars",
+        "terms": [
+          "white",
+          "contemporary",
+          "modern",
+          "style",
+          "bed"
+        ],
+        "below": 30000,
+        "category": "garden",
+        "title": "bed",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6850",
+        "original": "i'm looking for men hair removal cream, and price lower than 40.00 dollars",
+        "terms": [
+          "men",
+          "hair removal",
+          "cream"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "cream",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8279",
+        "original": "i would like a shampoo to help my dry hair, and price lower than 90.00 dollars",
+        "terms": [
+          "shampoo",
+          "dry hair"
+        ],
+        "below": 9000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9570",
+        "original": "i am looking for an end table that has a white finish, and price lower than 160.00 dollars",
+        "terms": [
+          "end",
+          "table",
+          "white finish"
+        ],
+        "below": 16000,
+        "category": "garden",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8489",
+        "original": "i need a facial scrub that is anti aging and is made of natural ingredients, and price lower than 60.00 dollars",
+        "terms": [
+          "facial",
+          "scrub",
+          "anti aging",
+          "natural ingredients"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "scrub",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6606",
+        "original": "i am looking for a kit of teeth whitening & sensitive teeth, and price lower than 90.00 dollars",
+        "terms": [
+          "kit",
+          "teeth whitening",
+          "sensitive teeth"
+        ],
+        "below": 9000,
+        "category": "beauty",
+        "title": "kit",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1233",
+        "original": "i would like a body wash made of seed oil, and price lower than 40.00 dollars",
+        "terms": [
+          "body",
+          "wash",
+          "seed oil"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5852",
+        "original": "i am looking for a high power monocular with phone holder, and price lower than 70.00 dollars",
+        "terms": [
+          "high power",
+          "monocular",
+          "phone",
+          "holder"
+        ],
+        "below": 7000,
+        "category": "electronics",
+        "title": "monocular",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1174",
+        "original": "i want to find vanity light fixtures that i can put in my bathroom, and price lower than 150.00 dollars",
+        "terms": [
+          "vanity light",
+          "fixtures",
+          "bathroom"
+        ],
+        "below": 15000,
+        "category": "garden",
+        "title": "light",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7259",
+        "original": "i need a nightstand for storage space, and price lower than 770.00 dollars",
+        "terms": [
+          "nightstand",
+          "storage space"
+        ],
+        "below": 77000,
+        "category": "garden",
+        "title": "nightstand",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11004",
+        "original": "i am looking for a headset that is certified refurbished, and price lower than 80.00 dollars",
+        "terms": [
+          "headset",
+          "certified refurbished"
+        ],
+        "below": 8000,
+        "category": "electronics",
+        "title": "headset",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5544",
+        "original": "i'm looking for organic shampoo for thinning hair and hair loss, and price lower than 60.00 dollars",
+        "terms": [
+          "organic",
+          "shampoo",
+          "thinning",
+          "hair",
+          "hair loss"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6717",
+        "original": "i am looking for a bathroom light  with  farmhouse vanity light, and price lower than 130.00 dollars",
+        "terms": [
+          "bathroom",
+          "light",
+          "farmhouse",
+          "vanity light"
+        ],
+        "below": 13000,
+        "category": "garden",
+        "title": "light",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11242",
+        "original": "i want children's mousse teeth whitening toothpaste, and price lower than 30.00 dollars",
+        "terms": [
+          "children",
+          "mousse",
+          "teeth whitening",
+          "toothpaste"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8383",
+        "original": "i want a lenovo thinkcentre quad core desktop pc, and price lower than 250.00 dollars",
+        "terms": [
+          "lenovo",
+          "thinkcentre",
+          "quad core",
+          "desktop",
+          "pc"
+        ],
+        "below": 25000,
+        "category": "electronics",
+        "title": "desktop",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10340",
+        "original": "i am looking for a anti aging and long lasting lip balm, and price lower than 50.00 dollars",
+        "terms": [
+          "anti aging",
+          "long lasting",
+          "lip",
+          "balm"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "balm",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2437",
+        "original": "i need a wall lamp that has a bronze finish, and price lower than 70.00 dollars",
+        "terms": [
+          "wall lamp",
+          "bronze finish"
+        ],
+        "below": 7000,
+        "category": "garden",
+        "title": "wall lamp",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2133",
+        "original": "i am looking for eyeshadow that is cruelty free, and price lower than 40.00 dollars",
+        "terms": [
+          "eyeshadow",
+          "cruelty free"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "eyeshadow",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10270",
+        "original": "i need an easy to carry headset for audio, and price lower than 80.00 dollars",
+        "terms": [
+          "easy to carry",
+          "headset",
+          "audio"
+        ],
+        "below": 8000,
+        "category": "electronics",
+        "title": "headset",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1345",
+        "original": "i want to buy a high performance s-video cable, and price lower than 140.00 dollars",
+        "terms": [
+          "high performance",
+          "video",
+          "cable"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9660",
+        "original": "i would like a tablet that has a 1080p screen, and price lower than 150.00 dollars",
+        "terms": [
+          "tablet",
+          "1080p",
+          "screen"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "title": "tablet",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11736",
+        "original": "i want a 1080p smart home surveillance camera, and price lower than 50.00 dollars",
+        "terms": [
+          "1080p",
+          "smart",
+          "home",
+          "surveillance",
+          "camera"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4228",
+        "original": "i am looking for easy to use travel bottles, and price lower than 40.00 dollars",
+        "terms": [
+          "easy to use",
+          "travel bottles"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "bottles",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2602",
+        "original": "i would like a monocular for my bird watching, and price lower than 70.00 dollars",
+        "terms": [
+          "monocular",
+          "bird watching"
+        ],
+        "below": 7000,
+        "category": "electronics",
+        "title": "monocular",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5314",
+        "original": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars",
+        "terms": [
+          "wireless",
+          "outdoor",
+          "security",
+          "camera",
+          "motion detection"
+        ],
+        "below": 9000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2458",
+        "original": "i would like a argan oil hair treatment, and price lower than 70.00 dollars",
+        "terms": [
+          "argan oil",
+          "hair treatment"
+        ],
+        "below": 7000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5632",
+        "original": "i am looking for water resistant camera housing, and price lower than 410.00 dollars",
+        "terms": [
+          "water resistant",
+          "camera",
+          "housing"
+        ],
+        "below": 41000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9517",
+        "original": "i would like a low carb bagel, and price lower than 50.00 dollars",
+        "terms": [
+          "low carb",
+          "bagel"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9133",
+        "original": "i would like a great snack gift basket, and price lower than 110.00 dollars",
+        "terms": [
+          "great",
+          "snack",
+          "gift basket"
+        ],
+        "below": 11000,
+        "category": "grocery",
+        "title": "basket",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10914",
+        "original": "i need a fast charging headset, and price lower than 60.00 dollars",
+        "terms": [
+          "fast charging",
+          "headset"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11478",
+        "original": "i want a gift basket village celebration gift box, and price lower than 90.00 dollars",
+        "terms": [
+          "gift basket",
+          "village",
+          "celebration",
+          "gift",
+          "box"
+        ],
+        "below": 9000,
+        "category": "grocery",
+        "title": "basket",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7449",
+        "original": "i need a shampoo set that is paraben free, and price lower than 80.00 dollars",
+        "terms": [
+          "shampoo",
+          "set",
+          "paraben free"
+        ],
+        "below": 8000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1669",
+        "original": "i'm looking for water resistant telescope for bird watching, and price lower than 100.00 dollars",
+        "terms": [
+          "water resistant",
+          "telescope",
+          "bird watching"
+        ],
+        "below": 10000,
+        "category": "electronics",
+        "title": "telescope",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10482",
+        "original": "i am looking for some long lasting easy to carry eyeshadow, and price lower than 50.00 dollars",
+        "terms": [
+          "long lasting",
+          "easy to carry",
+          "eyeshadow"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "eyeshadow",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11678",
+        "original": "i really need a long lasting deodorant, and price lower than 80.00 dollars",
+        "terms": [
+          "really",
+          "long lasting",
+          "deodorant"
+        ],
+        "below": 8000,
+        "category": "beauty",
+        "title": "deodorant",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5169",
+        "original": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars",
+        "terms": [
+          "sulfate free",
+          "conditioner"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "conditioner",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3159",
+        "original": "i am looking for a hair salon capacity spray bottle, and price lower than 50.00 dollars",
+        "terms": [
+          "hair salon",
+          "capacity",
+          "spray",
+          "bottle"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "spray",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6549",
+        "original": "i want a doorbell camera that's 1080p and has motion detection, and price lower than 110.00 dollars",
+        "terms": [
+          "doorbell",
+          "camera",
+          "1080p",
+          "motion detection"
+        ],
+        "below": 11000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4783",
+        "original": "i am looking for a beard oil that will help stimulate hair growth, and price lower than 20.00 dollars",
+        "terms": [
+          "beard",
+          "oil",
+          "will",
+          "stimulate",
+          "hair growth"
+        ],
+        "below": 2000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7470",
+        "original": "i want to buy shaver for women which is easy to clean, and price lower than 40.00 dollars",
+        "terms": [
+          "shaver",
+          "women",
+          "easy to clean"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "shaver",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8772",
+        "original": "i am looking for a fluoride free, paraben free toothpaste, and price lower than 20.00 dollars",
+        "terms": [
+          "fluoride free",
+          "paraben free",
+          "toothpaste"
+        ],
+        "below": 2000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11842",
+        "original": "i am looking for fluoride free all natural toothpaste, and price lower than 130.00 dollars",
+        "terms": [
+          "fluoride free",
+          "all",
+          "natural",
+          "toothpaste"
+        ],
+        "below": 13000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10369",
+        "original": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars",
+        "terms": [
+          "tempered glass",
+          "screen",
+          "protector",
+          "iphone",
+          "13"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "screen",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11617",
+        "original": "find a chair for home office with memory foam seat, and price lower than 250.00 dollars",
+        "terms": [
+          "chair",
+          "home",
+          "office",
+          "memory foam",
+          "seat"
+        ],
+        "below": 25000,
+        "category": "garden",
+        "title": "chair",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8444",
+        "original": "i'm looking for a remote control for my ultra hd tv, and price lower than 50.00 dollars",
+        "terms": [
+          "remote",
+          "control",
+          "ultra hd",
+          "tv"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "tv",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8423",
+        "original": "i am looking for lactose-free non-dairy coffee creamer, and price lower than 130.00 dollars",
+        "terms": [
+          "lactose free",
+          "non dairy",
+          "coffee creamer"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "creamer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11623",
+        "original": "i am looking for a bookcase that is made of engineered wood, and price lower than 310.00 dollars",
+        "terms": [
+          "bookcase",
+          "engineered wood"
+        ],
+        "below": 31000,
+        "category": "garden",
+        "title": "bookcase",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2481",
+        "original": "i need some hair growth formula, and price lower than 50.00 dollars",
+        "terms": [
+          "hair growth",
+          "formula"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "hair growth",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3497",
+        "original": "i am looking for aluminum alloy video camera tripod, and price lower than 150.00 dollars",
+        "terms": [
+          "aluminum alloy",
+          "video",
+          "camera",
+          "tripod"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4201",
+        "original": "i would like to buy kosher certified greek yogurt, and price lower than 130.00 dollars",
+        "terms": [
+          "kosher certified",
+          "greek",
+          "yogurt"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "yogurt",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9070",
+        "original": "i need some gluten free nori, and price lower than 30.00 dollars",
+        "terms": [
+          "gluten free",
+          "nori"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5677",
+        "original": "i am looking for low fat beef jerky, and price lower than 130.00 dollars",
+        "terms": [
+          "jerky",
+          "beef",
+          "low fat"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "jerky",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8150",
+        "original": "i'm looking for a wireless, hands free bluetooth speaker, and price lower than 100.00 dollars",
+        "terms": [
+          "wireless",
+          "hands free",
+          "bluetooth",
+          "speaker"
+        ],
+        "below": 10000,
+        "category": "electronics",
+        "title": "speaker",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10346",
+        "original": "i am looking for a long lasting nail polish, and price lower than 40.00 dollars",
+        "terms": [
+          "long lasting",
+          "nail polish"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "polish",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11895",
+        "original": "i would like some party supplies that are cupcake toppers, and price lower than 30.00 dollars",
+        "terms": [
+          "party supplies",
+          "cupcake",
+          "toppers"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4499",
+        "original": "i'm looking for a outdoor camera with optical zoom and ultra hd, and price lower than 370.00 dollars",
+        "terms": [
+          "outdoor",
+          "camera",
+          "optical zoom",
+          "ultra hd"
+        ],
+        "below": 37000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9397",
+        "original": "i am looking for hair growth oil with natural ingredients, and price lower than 140.00 dollars",
+        "terms": [
+          "hair growth",
+          "oil",
+          "natural ingredients"
+        ],
+        "below": 14000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8307",
+        "original": "i am looking for hd dvd player, and price lower than 90.00 dollars",
+        "terms": [
+          "dvd player",
+          "hd"
+        ],
+        "below": 9000,
+        "category": "electronics",
+        "title": "dvd player",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1077",
+        "original": "i want to find a computer speakers that have a usb port, and price lower than 60.00 dollars",
+        "terms": [
+          "computer",
+          "speakers",
+          "usb port"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "title": "computer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1595",
+        "original": "i want to buy an argan oil hair treatment for damaged hair, and price lower than 40.00 dollars",
+        "terms": [
+          "argan oil",
+          "hair treatment",
+          "damaged hair"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "oil",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8986",
+        "original": "i need a wall lamp that is easy to install, and price lower than 60.00 dollars",
+        "terms": [
+          "wall lamp",
+          "easy to install"
+        ],
+        "below": 6000,
+        "category": "garden",
+        "title": "wall lamp",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1975",
+        "original": "i am looking for a nightstand that is easy to install, and price lower than 390.00 dollars",
+        "terms": [
+          "nightstand",
+          "easy to install"
+        ],
+        "below": 39000,
+        "category": "garden",
+        "title": "nightstand",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5223",
+        "original": "i want a modern tall bookcase for my living room, and price lower than 370.00 dollars",
+        "terms": [
+          "modern",
+          "tall",
+          "bookcase",
+          "living room"
+        ],
+        "below": 37000,
+        "category": "garden",
+        "title": "bookcase",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6026",
+        "original": "i am looking for a floor lamp that has a bronze finish, and price lower than 380.00 dollars",
+        "terms": [
+          "floor lamp",
+          "bronze finish"
+        ],
+        "below": 38000,
+        "category": "garden",
+        "title": "lamp",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5786",
+        "original": "i need a box spring mattress, and price lower than 590.00 dollars",
+        "terms": [
+          "mattress",
+          "box spring"
+        ],
+        "below": 59000,
+        "category": "garden",
+        "title": "mattress",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3479",
+        "original": "i am looking for easy to apply nail mirror powder, and price lower than 30.00 dollars",
+        "terms": [
+          "easy to apply",
+          "nail",
+          "mirror",
+          "powder"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4312",
+        "original": "i would like a hair comb for dry hair, and price lower than 20.00 dollars",
+        "terms": [
+          "hair",
+          "comb",
+          "dry hair"
+        ],
+        "below": 2000,
+        "category": "beauty",
+        "title": "comb",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5890",
+        "original": "find me a carbon fiber tripod stand, and price lower than 200.00 dollars",
+        "terms": [
+          "tripod",
+          "carbon fiber",
+          "stand"
+        ],
+        "below": 20000,
+        "category": "electronics",
+        "title": "tripod",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2354",
+        "original": "i am in need of a power amplifier, and price lower than 630.00 dollars",
+        "terms": [
+          "power amplifier"
+        ],
+        "below": 63000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10234",
+        "original": "i want a slim fit jeans, and price lower than 60.00 dollars",
+        "terms": [
+          "slim fit",
+          "jeans"
+        ],
+        "below": 6000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1072",
+        "original": "i would like a quad core desktop tower, and price lower than 220.00 dollars",
+        "terms": [
+          "desktop",
+          "quad core",
+          "tower"
+        ],
+        "below": 22000,
+        "category": "electronics",
+        "title": "desktop",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3530",
+        "original": "i need an easy to assemble coat rack, and price lower than 140.00 dollars",
+        "terms": [
+          "coat rack",
+          "easy to assemble"
+        ],
+        "below": 14000,
+        "category": "garden",
+        "title": "coat rack",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10784",
+        "original": "i want to buy a birthday cake topper, and price lower than 40.00 dollars",
+        "terms": [
+          "cake topper",
+          "birthday"
+        ],
+        "below": 4000,
+        "category": "grocery",
+        "title": "cake topper",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11811",
+        "original": "looking for gluten free dairy free protein powder, and price lower than 50.00 dollars",
+        "terms": [
+          "gluten free",
+          "dairy free",
+          "protein",
+          "powder"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "title": "powder",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1610",
+        "original": "find me a brushed nickel wall sconce, and price lower than 180.00 dollars",
+        "terms": [
+          "brushed nickel",
+          "wall sconce"
+        ],
+        "below": 18000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3475",
+        "original": "i want a tv stand made from solid wood, and price lower than 130.00 dollars",
+        "terms": [
+          "tv stand",
+          "solid wood"
+        ],
+        "below": 13000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3739",
+        "original": "i want jeans with button closure, and price lower than 60.00 dollars",
+        "terms": [
+          "jeans",
+          "button closure"
+        ],
+        "below": 6000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7913",
+        "original": "i'm looking for eye makeup eyeshadow pads professional stencils, and price lower than 40.00 dollars",
+        "terms": [
+          "eye",
+          "makeup",
+          "eyeshadow",
+          "pads",
+          "professional",
+          "stencils"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "eyeshadow",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4130",
+        "original": "i would like a toothpaste for sensitive teeth, and price lower than 30.00 dollars",
+        "terms": [
+          "toothpaste",
+          "sensitive teeth"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1318",
+        "original": "i am looking for a high density mattress, and price lower than 120.00 dollars",
+        "terms": [
+          "high density",
+          "mattress"
+        ],
+        "below": 12000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4212",
+        "original": "i am looking for a mid century couch, and price lower than 580.00 dollars",
+        "terms": [
+          "couch",
+          "mid century"
+        ],
+        "below": 58000,
+        "category": "garden",
+        "title": "couch",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "12081",
+        "original": "find boots with arch support, and price lower than 40.00 dollars",
+        "terms": [
+          "boots",
+          "arch support"
+        ],
+        "below": 4000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4822",
+        "original": "i am looking for fragrance free lotion for dry skin, and price lower than 40.00 dollars",
+        "terms": [
+          "fragrance free",
+          "lotion",
+          "dry skin"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "lotion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7774",
+        "original": "i am looking for trader joe's apple sauce crushers, and price lower than 40.00 dollars",
+        "terms": [
+          "trader joe",
+          "apple",
+          "sauce",
+          "crushers"
+        ],
+        "below": 4000,
+        "category": "grocery",
+        "title": "sauce",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "780",
+        "original": "i need a manual toothbrush for sensitive teeth, and price lower than 140.00 dollars",
+        "terms": [
+          "manual",
+          "toothbrush",
+          "sensitive teeth"
+        ],
+        "below": 14000,
+        "category": "beauty",
+        "title": "toothbrush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8007",
+        "original": "i am looking for an eco friendly wood bedside shelf for a bed, and price lower than 70.00 dollars",
+        "terms": [
+          "eco friendly",
+          "wood",
+          "bedside",
+          "shelf",
+          "bed"
+        ],
+        "below": 7000,
+        "category": "garden",
+        "title": "bed",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3915",
+        "original": "i would like a green tea anti perspirant, and price lower than 40.00 dollars",
+        "terms": [
+          "green tea",
+          "anti perspirant"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "tea",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2693",
+        "original": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars",
+        "terms": [
+          "aaa batteries",
+          "remote",
+          "control",
+          "tv"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "tv",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2569",
+        "original": "i am looking for a heavy duty phone holster, and price lower than 50.00 dollars",
+        "terms": [
+          "heavy duty",
+          "phone",
+          "holster"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "phone",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4487",
+        "original": "i would like a clinically proven hair growth treatment, and price lower than 820.00 dollars",
+        "terms": [
+          "clinically proven",
+          "hair growth",
+          "treatment"
+        ],
+        "below": 82000,
+        "category": "beauty",
+        "title": "treatment",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7890",
+        "original": "i am looking for an easy to clean and easy to carry cosmetic bag, and price lower than 50.00 dollars",
+        "terms": [
+          "easy to clean",
+          "easy to carry",
+          "cosmetic",
+          "bag"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "bag",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5818",
+        "original": "i need an ac adapter that has wireless charging, and price lower than 40.00 dollars",
+        "terms": [
+          "ac",
+          "adapter",
+          "wireless charging"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10392",
+        "original": "i'm looking for fast wireless charger for iphone 12, and price lower than 50.00 dollars",
+        "terms": [
+          "fast",
+          "wireless",
+          "charger",
+          "iphone",
+          "12"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "charger",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6618",
+        "original": "i am looking for a gift basket for teacher which is hand crafted, and price lower than 100.00 dollars",
+        "terms": [
+          "gift basket",
+          "teacher",
+          "hand crafted"
+        ],
+        "below": 10000,
+        "category": "grocery",
+        "title": "basket",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11271",
+        "original": "i need some coconut milk that is rich and creamy, and price lower than 130.00 dollars",
+        "terms": [
+          "coconut milk",
+          "rich",
+          "creamy"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "coconut milk",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4444",
+        "original": "i'm looking for desktop computer with intel core processor, and price lower than 300.00 dollars",
+        "terms": [
+          "desktop",
+          "computer",
+          "intel core",
+          "processor"
+        ],
+        "below": 30000,
+        "category": "electronics",
+        "title": "desktop",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3032",
+        "original": "i am looking for sugar cookies in a gift basket, and price lower than 70.00 dollars",
+        "terms": [
+          "sugar",
+          "cookies",
+          "gift basket"
+        ],
+        "below": 7000,
+        "category": "grocery",
+        "title": "cookies",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9442",
+        "original": "i want fluoride free ayurvedic herbal toothpaste, and price lower than 20.00 dollars",
+        "terms": [
+          "fluoride free",
+          "ayurvedic",
+          "herbal",
+          "toothpaste"
+        ],
+        "below": 2000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "12026",
+        "original": "i need a tv stand for my living room, and price lower than 240.00 dollars",
+        "terms": [
+          "tv stand",
+          "living room"
+        ],
+        "below": 24000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2136",
+        "original": "i'm looking for a high definition screen protector for my smart watch, and price lower than 40.00 dollars",
+        "terms": [
+          "high definition",
+          "screen",
+          "protector",
+          "smart",
+          "watch"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "screen",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6871",
+        "original": "i'm looking for a organizer for aaa batteries, and price lower than 40.00 dollars",
+        "terms": [
+          "organizer",
+          "aaa batteries"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "organizer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1773",
+        "original": "i would like some wild caught crab, and price lower than 140.00 dollars",
+        "terms": [
+          "wild caught",
+          "crab"
+        ],
+        "below": 14000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1733",
+        "original": "i need a beauty salon chair, and price lower than 130.00 dollars",
+        "terms": [
+          "beauty salon",
+          "chair"
+        ],
+        "below": 13000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11666",
+        "original": "i'm looking for a silicone case cover for remote, and price lower than 20.00 dollars",
+        "terms": [
+          "silicone",
+          "case cover",
+          "remote"
+        ],
+        "below": 2000,
+        "category": "electronics",
+        "title": "case",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4497",
+        "original": "i'm locking for motorcycle stereo speakers soundbar, and price lower than 80.00 dollars",
+        "terms": [
+          "motorcycle",
+          "stereo",
+          "speakers",
+          "soundbar"
+        ],
+        "below": 8000,
+        "category": "electronics",
+        "title": "speakers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10756",
+        "original": "i'm looking for a body hair remover cream, and price lower than 30.00 dollars",
+        "terms": [
+          "body",
+          "hair",
+          "remover",
+          "cream"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "remover",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7880",
+        "original": "i would like to have a usb cable with output protection, and price lower than 20.00 dollars",
+        "terms": [
+          "usb",
+          "cable",
+          "output protection"
+        ],
+        "below": 2000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5239",
+        "original": "i need a tongue cleaner that is easy to clean, and price lower than 30.00 dollars",
+        "terms": [
+          "tongue",
+          "cleaner",
+          "easy to clean"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "cleaner",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4763",
+        "original": "i am looking for refurbished bluetooth speaker, and price lower than 150.00 dollars",
+        "terms": [
+          "refurbished",
+          "bluetooth",
+          "speaker"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "title": "speaker",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1041",
+        "original": "i want anti aging collagen boosting serum, and price lower than 60.00 dollars",
+        "terms": [
+          "anti aging",
+          "collagen",
+          "boosting",
+          "serum"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "serum",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6410",
+        "original": "i need some eye cream for anti aging, and price lower than 60.00 dollars",
+        "terms": [
+          "eye cream",
+          "anti aging"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "eye cream",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7802",
+        "original": "i would like a green tea mask, and price lower than 40.00 dollars",
+        "terms": [
+          "green tea",
+          "mask"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3040",
+        "original": "i'm looking for a long lasting jar candles, and price lower than 40.00 dollars",
+        "terms": [
+          "candles",
+          "long lasting",
+          "jar"
+        ],
+        "below": 4000,
+        "category": "garden",
+        "title": "candles",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7680",
+        "original": "nikon digital camera with red optical zoom, and price lower than 140.00 dollars",
+        "terms": [
+          "nikon",
+          "digital",
+          "camera",
+          "red",
+          "optical zoom"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11029",
+        "original": "i need you to find me a high definition bullet camera that has 1080p hd, and price lower than 130.00 dollars",
+        "terms": [
+          "high definition",
+          "bullet",
+          "camera",
+          "1080p hd"
+        ],
+        "below": 13000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1134",
+        "original": "i am looking for makeup remover for sensitive skin, and price lower than 50.00 dollars",
+        "terms": [
+          "makeup",
+          "remover",
+          "sensitive skin"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "remover",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3317",
+        "original": "i am looking for low calorie popcorn that is unpopped, and price lower than 50.00 dollars",
+        "terms": [
+          "low calorie",
+          "popcorn",
+          "unpopped"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "title": "popcorn",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2418",
+        "original": "i would like a quad core tablet, and price lower than 150.00 dollars",
+        "terms": [
+          "quad core",
+          "tablet"
+        ],
+        "below": 15000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7496",
+        "original": "i want a drawing desk that's easy to clean and has a steel frame, and price lower than 230.00 dollars",
+        "terms": [
+          "drawing",
+          "desk",
+          "easy to clean",
+          "steel frame"
+        ],
+        "below": 23000,
+        "category": "garden",
+        "title": "desk",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7381",
+        "original": "i am looking for creative cupcake toppers for a kids birthday cake, and price lower than 50.00 dollars",
+        "terms": [
+          "creative",
+          "cupcake",
+          "toppers",
+          "kids",
+          "birthday cake"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8682",
+        "original": "i'm locking for a clinical strength anti-perspirant deodorant, and price lower than 130.00 dollars",
+        "terms": [
+          "clinical",
+          "strength",
+          "anti perspirant",
+          "deodorant"
+        ],
+        "below": 13000,
+        "category": "beauty",
+        "title": "deodorant",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6147",
+        "original": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars",
+        "terms": [
+          "ac",
+          "adapter",
+          "high definition"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7651",
+        "original": "i need a non-dairy coffee creamer, and price lower than 30.00 dollars",
+        "terms": [
+          "non dairy",
+          "coffee creamer"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1793",
+        "original": "i would like a laundry bag, and price lower than 50.00 dollars",
+        "terms": [
+          "laundry bag"
+        ],
+        "below": 5000,
+        "category": "fashion",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1557",
+        "original": "i'm looking for a oat milk creamer by califia farms , and price lower than 130.00 dollars",
+        "terms": [
+          "oat",
+          "milk",
+          "creamer",
+          "califia",
+          "farms"
+        ],
+        "below": 13000,
+        "category": "grocery",
+        "title": "milk",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5687",
+        "original": "looking for tooth powder for teeth whitening, and price lower than 40.00 dollars",
+        "terms": [
+          "tooth",
+          "powder",
+          "teeth whitening"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "powder",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8388",
+        "original": "i want some headphone amplifiers with a power adapter, and price lower than 60.00 dollars",
+        "terms": [
+          "headphone",
+          "amplifiers",
+          "power",
+          "adapter"
+        ],
+        "below": 6000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4038",
+        "original": "i'm looking for a portable beauty salon manicure table, and price lower than 210.00 dollars",
+        "terms": [
+          "portable",
+          "beauty salon",
+          "manicure",
+          "table"
+        ],
+        "below": 21000,
+        "category": "beauty",
+        "title": "table",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4563",
+        "original": "i need a wireless amplifier with bluetooth, and price lower than 90.00 dollars",
+        "terms": [
+          "amplifier",
+          "bluetooth",
+          "wireless"
+        ],
+        "below": 9000,
+        "category": "electronics",
+        "title": "amplifier",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "647",
+        "original": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars",
+        "terms": [
+          "wireless bluetooth",
+          "earpiece",
+          "business",
+          "office",
+          "driving"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "title": "earpiece",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "12085",
+        "original": "i'm looking for milk based organic formula for baby, and price lower than 140.00 dollars",
+        "terms": [
+          "milk",
+          "based",
+          "organic",
+          "formula",
+          "baby"
+        ],
+        "below": 14000,
+        "category": "grocery",
+        "title": "milk",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10788",
+        "original": "i am looking for a body brush that has a long handle, and price lower than 130.00 dollars",
+        "terms": [
+          "body",
+          "brush",
+          "long handle"
+        ],
+        "below": 13000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3709",
+        "original": "i need some special hair conditioner for damaged hair, and price lower than 30.00 dollars",
+        "terms": [
+          "special",
+          "hair",
+          "conditioner",
+          "damaged hair"
+        ],
+        "below": 3000,
+        "category": "beauty",
+        "title": "conditioner",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8256",
+        "original": "i need a stainless steel pot rack, and price lower than 40.00 dollars",
+        "terms": [
+          "stainless steel",
+          "pot rack"
+        ],
+        "below": 4000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4548",
+        "original": "i want a sound bar with stereo sound, and price lower than 200.00 dollars",
+        "terms": [
+          "sound bar",
+          "stereo sound"
+        ],
+        "below": 20000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1133",
+        "original": "i need a space saving coat rack in solid wood, and price lower than 240.00 dollars",
+        "terms": [
+          "coat rack",
+          "solid wood",
+          "space saving"
+        ],
+        "below": 24000,
+        "category": "garden",
+        "title": "coat rack",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7632",
+        "original": "i'd like to find a personalized compact mirror that's easy to carry, and price lower than 40.00 dollars",
+        "terms": [
+          "personalized",
+          "compact",
+          "mirror",
+          "easy to carry"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8097",
+        "original": "i am looking for a cupcake toppers for birthday party birthday cake, and price lower than 30.00 dollars",
+        "terms": [
+          "cupcake",
+          "toppers",
+          "birthday party",
+          "birthday cake"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9592",
+        "original": "i would like a hair growth treatment, and price lower than 60.00 dollars",
+        "terms": [
+          "hair growth",
+          "treatment"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "hair growth",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6552",
+        "original": "get me a ready to eat cheese popcorn bag, and price lower than 140.00 dollars",
+        "terms": [
+          "ready to eat",
+          "cheese",
+          "popcorn",
+          "bag"
+        ],
+        "below": 14000,
+        "category": "grocery",
+        "title": "popcorn",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10422",
+        "original": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars",
+        "terms": [
+          "noise cancelling",
+          "headset"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "headset",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10518",
+        "original": "i want samsung galaxy s22 glass screen protectors, and price lower than 50.00 dollars",
+        "terms": [
+          "samsung",
+          "galaxy",
+          "s22",
+          "glass screen",
+          "protectors"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "screen",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5824",
+        "original": "i want a 10ft micro usb fast charging cable, and price lower than 30.00 dollars",
+        "terms": [
+          "10ft",
+          "micro",
+          "usb",
+          "fast charging",
+          "cable"
+        ],
+        "below": 3000,
+        "category": "electronics",
+        "title": "cable",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2394",
+        "original": "i'm looking for a 6ft usb to hdmi adapter cable, and price lower than 50.00 dollars",
+        "terms": [
+          "6ft",
+          "usb",
+          "hdmi",
+          "adapter",
+          "cable"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4352",
+        "original": "i am looking for sensodyne toothpaste in sensitive teeth, and price lower than 40.00 dollars",
+        "terms": [
+          "sensodyne",
+          "toothpaste",
+          "sensitive teeth"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11643",
+        "original": "i would like to buy cell phone signal booster which has high speed, and price lower than 200.00 dollars",
+        "terms": [
+          "cell",
+          "phone",
+          "signal booster",
+          "high speed"
+        ],
+        "below": 20000,
+        "category": "electronics",
+        "title": "phone",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4221",
+        "original": "i need a nail polish carrying case, and price lower than 60.00 dollars",
+        "terms": [
+          "nail polish",
+          "carrying case"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11002",
+        "original": "i would like a office chair with lumbar support, and price lower than 140.00 dollars",
+        "terms": [
+          "office chair",
+          "lumbar support"
+        ],
+        "below": 14000,
+        "category": "garden",
+        "title": "chair",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "12071",
+        "original": "i would like a bath brush for dead and dry skin, and price lower than 40.00 dollars",
+        "terms": [
+          "bath",
+          "brush",
+          "dead",
+          "dry skin"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7238",
+        "original": "buy a pack of whitening toothpaste, and price lower than 50.00 dollars",
+        "terms": [
+          "toothpaste",
+          "whitening"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3568",
+        "original": "i need a tempered glass screen protector for my iphone, and price lower than 50.00 dollars",
+        "terms": [
+          "tempered glass",
+          "screen",
+          "protector",
+          "iphone"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "screen",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1002",
+        "original": "i would like a eye shadow brush set, and price lower than 70.00 dollars",
+        "terms": [
+          "brush",
+          "eye shadow",
+          "set"
+        ],
+        "below": 7000,
+        "category": "beauty",
+        "title": "brush",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8340",
+        "original": "i am looking for a stainless steel compact pocket makeup mirror, and price lower than 40.00 dollars",
+        "terms": [
+          "stainless steel",
+          "compact",
+          "pocket",
+          "makeup",
+          "mirror"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "mirror",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6619",
+        "original": "find me a dual band signal booster, and price lower than 170.00 dollars",
+        "terms": [
+          "dual band",
+          "signal booster"
+        ],
+        "below": 17000,
+        "category": "electronics",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6004",
+        "original": "i would like a free standing shoe rack that is easy to assemble, and price lower than 90.00 dollars",
+        "terms": [
+          "free",
+          "standing",
+          "shoe",
+          "rack",
+          "easy to assemble"
+        ],
+        "below": 9000,
+        "category": "garden",
+        "title": "rack",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9882",
+        "original": "i am looking for a deep conditioner for natural hair, and price lower than 50.00 dollars",
+        "terms": [
+          "deep",
+          "conditioner",
+          "natural hair"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "conditioner",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "963",
+        "original": "i would like a quad core desktop processor tower, and price lower than 210.00 dollars",
+        "terms": [
+          "quad core",
+          "desktop",
+          "processor",
+          "tower"
+        ],
+        "below": 21000,
+        "category": "electronics",
+        "title": "desktop",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6293",
+        "original": "i would like a plant based shampoo, and price lower than 60.00 dollars",
+        "terms": [
+          "shampoo",
+          "plant based"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "3144",
+        "original": "i am looking for baby shower themed cupcake toppers, and price lower than 30.00 dollars",
+        "terms": [
+          "baby shower",
+          "themed",
+          "cupcake",
+          "toppers"
+        ],
+        "below": 3000,
+        "category": "grocery",
+        "title": "toppers",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6227",
+        "original": "i would like a water resistant bluetooth headset, and price lower than 50.00 dollars",
+        "terms": [
+          "water resistant",
+          "bluetooth",
+          "headset"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "headset",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9276",
+        "original": "i am looking for a tattoo machine that is easy to use, and price lower than 90.00 dollars",
+        "terms": [
+          "tattoo",
+          "machine",
+          "easy to use"
+        ],
+        "below": 9000,
+        "category": "beauty",
+        "title": "tattoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10895",
+        "original": "i'd like a stainless steel piercing kit, and price lower than 80.00 dollars",
+        "terms": [
+          "stainless steel",
+          "piercing",
+          "kit"
+        ],
+        "below": 8000,
+        "category": "beauty",
+        "title": "kit",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5377",
+        "original": "i need a digital camera that has a high optical zoom, and price lower than 670.00 dollars",
+        "terms": [
+          "digital",
+          "camera",
+          "high",
+          "optical zoom"
+        ],
+        "below": 67000,
+        "category": "electronics",
+        "title": "camera",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4910",
+        "original": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars",
+        "terms": [
+          "certified organic",
+          "herbal",
+          "tea",
+          "caffeine free"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "title": "tea",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2469",
+        "original": "i am looking for an android 11 tablet with 4g lte, and price lower than 170.00 dollars",
+        "terms": [
+          "android",
+          "11",
+          "tablet",
+          "4g lte"
+        ],
+        "below": 17000,
+        "category": "electronics",
+        "title": "tablet",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "6089",
+        "original": "i am looking for anti aging serum for dry skin, and price lower than 90.00 dollars",
+        "terms": [
+          "anti aging",
+          "serum",
+          "dry skin"
+        ],
+        "below": 9000,
+        "category": "beauty",
+        "title": "serum",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8517",
+        "original": "i need a wax warmer for hair removal, and price lower than 60.00 dollars",
+        "terms": [
+          "wax warmer",
+          "hair removal"
+        ],
+        "below": 6000,
+        "category": "beauty",
+        "title": "wax warmer",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "9551",
+        "original": "i want a portable wireless bluetooth waterproof speaker, and price lower than 140.00 dollars",
+        "terms": [
+          "portable",
+          "wireless bluetooth",
+          "waterproof",
+          "speaker"
+        ],
+        "below": 14000,
+        "category": "electronics",
+        "title": "speaker",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2697",
+        "original": "add some non-gmo popcorn to my order, and price lower than 60.00 dollars",
+        "terms": [
+          "non gmo",
+          "popcorn"
+        ],
+        "below": 6000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8475",
+        "original": "i would like a shampoo and conditioner set made of coconut oil, and price lower than 50.00 dollars",
+        "terms": [
+          "shampoo",
+          "conditioner",
+          "set",
+          "coconut oil"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "shampoo",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "5870",
+        "original": "i want to buy some plant-based tuna, and price lower than 70.00 dollars",
+        "terms": [
+          "tuna",
+          "plant based"
+        ],
+        "below": 7000,
+        "category": "grocery",
+        "title": "tuna",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "4800",
+        "original": "looking for dual band output protection ac adapter, and price lower than 50.00 dollars",
+        "terms": [
+          "dual band",
+          "output protection",
+          "ac",
+          "adapter"
+        ],
+        "below": 5000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1541",
+        "original": "buy a two pack of whitening toothpaste, and price lower than 50.00 dollars",
+        "terms": [
+          "two",
+          "pack",
+          "whitening",
+          "toothpaste"
+        ],
+        "below": 5000,
+        "category": "beauty",
+        "title": "toothpaste",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2962",
+        "original": "i want a cd player portable boombox with stereo sound, and price lower than 120.00 dollars",
+        "terms": [
+          "cd",
+          "player",
+          "portable",
+          "boombox",
+          "stereo sound"
+        ],
+        "below": 12000,
+        "category": "electronics",
+        "title": "player",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2493",
+        "original": "i need low carb protein bars, and price lower than 140.00 dollars",
+        "terms": [
+          "low carb",
+          "protein bars"
+        ],
+        "below": 14000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1307",
+        "original": "i want a gluten free gourmet popcorn, and price lower than 60.00 dollars",
+        "terms": [
+          "popcorn",
+          "gourmet",
+          "gluten free"
+        ],
+        "below": 6000,
+        "category": "grocery",
+        "title": "popcorn",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8928",
+        "original": "i need a vanity light with clear glass, and price lower than 90.00 dollars",
+        "terms": [
+          "vanity light",
+          "clear glass"
+        ],
+        "below": 9000,
+        "category": "garden",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2743",
+        "original": "i would like a cosmetic case for my nail polish, and price lower than 40.00 dollars",
+        "terms": [
+          "cosmetic",
+          "case",
+          "nail polish"
+        ],
+        "below": 4000,
+        "category": "beauty",
+        "title": "case",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1492",
+        "original": "i am looking for a brushed nickel finish floor lamp, and price lower than 100.00 dollars",
+        "terms": [
+          "brushed nickel",
+          "finish",
+          "floor lamp"
+        ],
+        "below": 10000,
+        "category": "garden",
+        "title": "lamp",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8827",
+        "original": "i am looking for a high definition tempered glass screen protector, and price lower than 40.00 dollars",
+        "terms": [
+          "high definition",
+          "tempered glass",
+          "screen",
+          "protector"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "screen",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "1868",
+        "original": "i would like a desk set with a steel frame, and price lower than 110.00 dollars",
+        "terms": [
+          "desk",
+          "set",
+          "steel frame"
+        ],
+        "below": 11000,
+        "category": "garden",
+        "title": "desk",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "11857",
+        "original": "i would like a usb network adapter that is easy to use, and price lower than 80.00 dollars",
+        "terms": [
+          "usb",
+          "network",
+          "adapter",
+          "easy to use"
+        ],
+        "below": 8000,
+        "category": "electronics",
+        "title": "adapter",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "2763",
+        "original": "i want to find a storage basket that i can put in my living room, and price lower than 50.00 dollars",
+        "terms": [
+          "storage",
+          "basket",
+          "living room"
+        ],
+        "below": 5000,
+        "category": "garden",
+        "title": "basket",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "10757",
+        "original": "i would like a high resolution tablet, and price lower than 380.00 dollars",
+        "terms": [
+          "tablet",
+          "high resolution"
+        ],
+        "below": 38000,
+        "category": "electronics",
+        "title": "tablet",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "7950",
+        "original": "i'm looking for screen protection for apple iphone 12, and price lower than 40.00 dollars",
+        "terms": [
+          "screen",
+          "protection",
+          "apple",
+          "iphone",
+          "12"
+        ],
+        "below": 4000,
+        "category": "electronics",
+        "title": "screen",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    },
+    {
+      "task": {
+        "id": "8938",
+        "original": "i would like a high protein jerky, and price lower than 50.00 dollars",
+        "terms": [
+          "high protein",
+          "jerky"
+        ],
+        "below": 5000,
+        "category": "grocery",
+        "navigation": "verify-v2"
+      },
+      "edit": null
+    }
+  ],
+  "sha256": "781b748e2a183b63713251c93ba30b11d440b22ed4f292d914f0451a7894351d"
+}
