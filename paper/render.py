@@ -1,6 +1,7 @@
 """Typeset the Chinese paper with Markdown, WeasyPrint and Noto CJK."""
 
 import os
+import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -12,6 +13,8 @@ import markdown  # noqa: E402
 from weasyprint import HTML  # noqa: E402
 
 source = (HERE / "lgte.md").read_text()
+# Only web citations should be clickable in the standalone PDF.
+source = re.sub(r"\[([^\]]+)\]\(\.\./results/lgte/([^)]+)\)", r"\1（\2）", source)
 pages = []
 for i, section in enumerate(source.split("<!-- page -->")):
     html = markdown.markdown(section, extensions=["tables", "sane_lists"])
