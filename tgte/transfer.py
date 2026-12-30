@@ -25,7 +25,7 @@ LIMIT = 30
 
 def commands(rows, replay=False):
     return [
-        [i, [j["task"], None, j["seed"]], [s["action"] for s in j["steps"]] if replay else []]
+        [i, [j["task"], j.get("edit"), j["seed"]], [s["action"] for s in j["steps"]] if replay else []]
         for i, j in enumerate(rows)
     ]
 

@@ -171,7 +171,7 @@ def rollout(model, browser, jobs):
             rows[i]["frames"].extend(f)
     for r in rows:
         last = r["frames"][-1]
-        if isinstance(r["edit"], list):
+        if isinstance(r["edit"], list) or r.get("lete"):
             from tgte.linked import listed_order
 
             purchase = listed_order(product(last["asin"]), last["options"]) if last["done"] else None
