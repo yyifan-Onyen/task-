@@ -152,6 +152,10 @@ def serve():
         from tgte.house import Household
 
         kind = Household
+    elif sys.argv[1:] == ["lete-alf"]:
+        from tgte.lete_house import EditedHouse
+
+        kind = EditedHouse
     elif sys.argv[1:] == ["linktask"]:
         from tgte.linked import LinkedShop
 

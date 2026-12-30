@@ -12,7 +12,7 @@ class Browser:
         self.process = subprocess.Popen(
             [
                 "scripts/env_python.sh",
-                "webshop" if self.env == "linktask" else self.env,
+                {"linktask": "webshop", "lete-alf": "alfworld"}.get(self.env, self.env),
                 "-m",
                 "tgte.native",
                 self.env,
