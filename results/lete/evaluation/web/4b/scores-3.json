@@ -1,0 +1,226 @@
+{
+  "scores": [
+    {
+      "i": "5870",
+      "j": 15,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 29956,
+      "output_tokens": 252
+    },
+    {
+      "i": "1134",
+      "j": 0,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 31555,
+      "output_tokens": 241
+    },
+    {
+      "i": "10895",
+      "j": 23,
+      "w": 8,
+      "seconds": 1.26346907679302,
+      "input_tokens": 20360,
+      "output_tokens": 216
+    },
+    {
+      "i": "2469",
+      "j": 11,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 78498,
+      "output_tokens": 394
+    },
+    {
+      "i": "8423",
+      "j": 52,
+      "w": 4,
+      "seconds": 1.26346907679302,
+      "input_tokens": 60351,
+      "output_tokens": 379
+    },
+    {
+      "i": "11002",
+      "j": 40,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 46280,
+      "output_tokens": 308
+    },
+    {
+      "i": "4910",
+      "j": 24,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 87784,
+      "output_tokens": 384
+    },
+    {
+      "i": "11617",
+      "j": 82,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 62254,
+      "output_tokens": 378
+    },
+    {
+      "i": "2693",
+      "j": 10,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 89768,
+      "output_tokens": 455
+    },
+    {
+      "i": "8007",
+      "j": 1,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 49122,
+      "output_tokens": 330
+    },
+    {
+      "i": "3479",
+      "j": 2,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 41723,
+      "output_tokens": 300
+    },
+    {
+      "i": "8150",
+      "j": 93,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 51544,
+      "output_tokens": 324
+    },
+    {
+      "i": "7449",
+      "j": 10,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 46245,
+      "output_tokens": 293
+    },
+    {
+      "i": "5314",
+      "j": 17,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 78535,
+      "output_tokens": 381
+    },
+    {
+      "i": "1072",
+      "j": 73,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 75630,
+      "output_tokens": 354
+    },
+    {
+      "i": "1002",
+      "j": 21,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 160466,
+      "output_tokens": 925
+    },
+    {
+      "i": "6147",
+      "j": 43,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 99168,
+      "output_tokens": 384
+    },
+    {
+      "i": "8986",
+      "j": 50,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 61472,
+      "output_tokens": 336
+    },
+    {
+      "i": "10392",
+      "j": 4,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 56589,
+      "output_tokens": 369
+    },
+    {
+      "i": "3032",
+      "j": 19,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 77069,
+      "output_tokens": 381
+    },
+    {
+      "i": "2962",
+      "j": 2,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 23349,
+      "output_tokens": 235
+    },
+    {
+      "i": "7680",
+      "j": 18,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 62980,
+      "output_tokens": 340
+    },
+    {
+      "i": "6227",
+      "j": 35,
+      "w": 0,
+      "seconds": 1.26346907679302,
+      "input_tokens": 44476,
+      "output_tokens": 288
+    },
+    {
+      "i": "2133",
+      "j": 2,
+      "w": 8,
+      "seconds": 1.26346907679302,
+      "input_tokens": 47192,
+      "output_tokens": 296
+    },
+    {
+      "i": "12085",
+      "j": 0,
+      "w": 0,
+      "seconds": 1.9680060659884475,
+      "input_tokens": 38654,
+      "output_tokens": 278
+    },
+    {
+      "i": "1077",
+      "j": 14,
+      "w": 0,
+      "seconds": 1.9680060659884475,
+      "input_tokens": 26528,
+      "output_tokens": 234
+    },
+    {
+      "i": "3497",
+      "j": 27,
+      "w": 0,
+      "seconds": 1.9680060659884475,
+      "input_tokens": 78761,
+      "output_tokens": 351
+    }
+  ],
+  "cost": {
+    "episodes": 216,
+    "seconds": 36.22727604099782,
+    "input_tokens": 1626309,
+    "output_tokens": 9406
+  }
+}

@@ -1,0 +1,3628 @@
+[
+  {
+    "i": "1002",
+    "j": 12,
+    "instruction": "i would like a eye shadow brush set, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"brush\", \"eye shadow\", \"set\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"brush\". The description must include the phrase \"travel size\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "three",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "1002",
+    "j": 26,
+    "instruction": "i would like a eye shadow brush set, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"brush\", \"eye shadow\", \"set\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"brush\". The features must include the phrase \"makeup remover\". Select the color option \"yellow\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "1002",
+    "j": 29,
+    "instruction": "i would like a eye shadow brush set, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"brush\", \"eye shadow\", \"set\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"brush\". The features must include the phrase \"makeup remover\". Select the color option \"pink\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "10369",
+    "j": 8,
+    "instruction": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tempered glass\", \"screen\", \"protector\", \"iphone\", \"13\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". Select the color option \"red\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75",
+        "n50"
+      ]
+    }
+  },
+  {
+    "i": "10369",
+    "j": 13,
+    "instruction": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tempered glass\", \"screen\", \"protector\", \"iphone\", \"13\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The title must include the phrase \"ultra hd\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "10369",
+    "j": 20,
+    "instruction": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tempered glass\", \"screen\", \"protector\", \"iphone\", \"13\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The title must include the phrase \"easy install\". Select the color option \"blue\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "blind0",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "blind0",
+        "three",
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "10369",
+    "j": 21,
+    "instruction": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tempered glass\", \"screen\", \"protector\", \"iphone\", \"13\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The title must include the phrase \"easy install\". The title must include the phrase \"ultra hd\".",
+    "lete": [
+      "4b-lete2",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "tau25",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "10369",
+    "j": 31,
+    "instruction": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tempered glass\", \"screen\", \"protector\", \"iphone\", \"13\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". Select the color option \"red\". The title must include the phrase \"ultra hd\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "10369",
+    "j": 37,
+    "instruction": "order a tempered glass screen protector for my iphone 13, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tempered glass\", \"screen\", \"protector\", \"iphone\", \"13\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The listed price must be at most $5.94.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1",
+        "tau75",
+        "n50"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "10392",
+    "j": 21,
+    "instruction": "i'm looking for fast wireless charger for iphone 12, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"fast\", \"wireless\", \"charger\", \"iphone\", \"12\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"charger\". The features must include the phrase \"mobile phone\". The title must include the phrase \"samsung galaxy\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "n50"
+      ]
+    }
+  },
+  {
+    "i": "10392",
+    "j": 38,
+    "instruction": "i'm looking for fast wireless charger for iphone 12, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"fast\", \"wireless\", \"charger\", \"iphone\", \"12\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"charger\". The description must include the phrase \"samsung galaxy\". The features must include the phrase \"ac adapter\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "10422",
+    "j": 1,
+    "instruction": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"noise cancelling\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The listed price must be at most $10.69.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "tau25",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "10422",
+    "j": 25,
+    "instruction": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"noise cancelling\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The listed price must be at most $10.69. The features must include the phrase \"usb port\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "10422",
+    "j": 26,
+    "instruction": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"noise cancelling\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The listed price must be at most $10.69. The title must include the phrase \"cell phone\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "blind2",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "10422",
+    "j": 38,
+    "instruction": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"noise cancelling\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The listed price must be at most $29.99. The title must include the phrase \"hands free\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "blind0",
+        "three",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "10422",
+    "j": 53,
+    "instruction": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"noise cancelling\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The description must include the phrase \"wireless bluetooth\". The features must include the phrase \"hands free\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "10422",
+    "j": 74,
+    "instruction": "i am looking for a noise cancelling headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"noise cancelling\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The listed price must be at most $25.99.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "n50"
+      ],
+      "8b": [
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "10482",
+    "j": 48,
+    "instruction": "i am looking for some long lasting easy to carry eyeshadow, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"long lasting\", \"easy to carry\", \"eyeshadow\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"eyeshadow\". The description must include the phrase \"highly pigmented\". The title must include the phrase \"professional makeup\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "n25"
+      ],
+      "8b": [
+        "n25"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 11,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The features must include the phrase \"high definition\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt"
+      ],
+      "8b": [
+        "n50"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 28,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The description must include the phrase \"hard drive\". The description must include the phrase \"intel core\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 29,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The description must include the phrase \"hard drive\". The title must include the phrase \"high performance\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 84,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The features must include the phrase \"high performance\". The listed price must be at most $159.99.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 98,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The features must include the phrase \"high definition\". The title must include the phrase \"high performance\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 101,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The features must include the phrase \"certified refurbished\". The description must include the phrase \"intel core\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "1072",
+    "j": 113,
+    "instruction": "i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: \"desktop\", \"quad core\", \"tower\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"desktop\". The listed price must be at most $201.98.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "blind0",
+        "lete1",
+        "tau75",
+        "n50"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "1077",
+    "j": 67,
+    "instruction": "i want to find a computer speakers that have a usb port, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"computer\", \"speakers\", \"usb port\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"computer\". The title must include the phrase \"volume control\". The title must include the phrase \"stereo sound\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "1077",
+    "j": 107,
+    "instruction": "i want to find a computer speakers that have a usb port, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"computer\", \"speakers\", \"usb port\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"computer\". The listed price must be at most $48.39. The title must include the phrase \"power supply\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "10895",
+    "j": 25,
+    "instruction": "i'd like a stainless steel piercing kit, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"stainless steel\", \"piercing\", \"kit\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"kit\". The listed price must be at most $10.99.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11002",
+    "j": 79,
+    "instruction": "i would like a office chair with lumbar support, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"office chair\", \"lumbar support\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The title must include the phrase \"computer desk\". The title must include the phrase \"height adjustable\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "11002",
+    "j": 137,
+    "instruction": "i would like a office chair with lumbar support, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"office chair\", \"lumbar support\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The description must include the phrase \"home office\". The title must include the phrase \"height adjustable\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "11002",
+    "j": 148,
+    "instruction": "i would like a office chair with lumbar support, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"office chair\", \"lumbar support\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". Select the color option \"brown\". The features must include the phrase \"remote control\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "11002",
+    "j": 186,
+    "instruction": "i would like a office chair with lumbar support, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"office chair\", \"lumbar support\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The title must include the phrase \"height adjustable\". The features must include the phrase \"home office\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "11002",
+    "j": 208,
+    "instruction": "i would like a office chair with lumbar support, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"office chair\", \"lumbar support\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The listed price must be at most $79.99.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "tau75"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11029",
+    "j": 1,
+    "instruction": "i need you to find me a high definition bullet camera that has 1080p hd, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"high definition\", \"bullet\", \"camera\", \"1080p hd\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"power supply\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "prompt",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11029",
+    "j": 8,
+    "instruction": "i need you to find me a high definition bullet camera that has 1080p hd, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"high definition\", \"bullet\", \"camera\", \"1080p hd\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The title must include the phrase \"motion detection\".",
+    "lete": [
+      "4b-lete2",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "11029",
+    "j": 36,
+    "instruction": "i need you to find me a high definition bullet camera that has 1080p hd, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"high definition\", \"bullet\", \"camera\", \"1080p hd\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The description must include the phrase \"night vision\". The features must include the phrase \"heavy duty\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random",
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "11029",
+    "j": 39,
+    "instruction": "i need you to find me a high definition bullet camera that has 1080p hd, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"high definition\", \"bullet\", \"camera\", \"1080p hd\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"high resolution\". The features must include the phrase \"heavy duty\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "1134",
+    "j": 25,
+    "instruction": "i am looking for makeup remover for sensitive skin, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"makeup\", \"remover\", \"sensitive skin\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"remover\". The listed price must be at most $3.84.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "random",
+        "lete1",
+        "blind1",
+        "blind2",
+        "three"
+      ],
+      "8b": [
+        "random",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11617",
+    "j": 42,
+    "instruction": "find a chair for home office with memory foam seat, and price lower than 250.00 dollars. Required phrases in the title, features or description: \"chair\", \"home\", \"office\", \"memory foam\", \"seat\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The listed price must be at most $24.99. The features must include the phrase \"computer desk\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind0"
+      ],
+      "8b": [
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "11617",
+    "j": 52,
+    "instruction": "find a chair for home office with memory foam seat, and price lower than 250.00 dollars. Required phrases in the title, features or description: \"chair\", \"home\", \"office\", \"memory foam\", \"seat\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The listed price must be at most $23.95. The title must include the phrase \"office chair\".",
+    "lete": [
+      "8b-lete1",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1",
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete1",
+        "blind1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "11617",
+    "j": 138,
+    "instruction": "find a chair for home office with memory foam seat, and price lower than 250.00 dollars. Required phrases in the title, features or description: \"chair\", \"home\", \"office\", \"memory foam\", \"seat\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The features must include the phrase \"high density\". The listed price must be at most $65.39.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule"
+      ],
+      "8b": [
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "11617",
+    "j": 171,
+    "instruction": "find a chair for home office with memory foam seat, and price lower than 250.00 dollars. Required phrases in the title, features or description: \"chair\", \"home\", \"office\", \"memory foam\", \"seat\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"chair\". The listed price must be at most $201.61.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "tau75"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11623",
+    "j": 51,
+    "instruction": "i am looking for a bookcase that is made of engineered wood, and price lower than 310.00 dollars. Required phrases in the title, features or description: \"bookcase\", \"engineered wood\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"bookcase\". The listed price must be at most $84.99.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11666",
+    "j": 37,
+    "instruction": "i'm looking for a silicone case cover for remote, and price lower than 20.00 dollars. Required phrases in the title, features or description: \"silicone\", \"case cover\", \"remote\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"case\". The features must include the phrase \"tv box\". The listed price must be at most $9.99.",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "11666",
+    "j": 57,
+    "instruction": "i'm looking for a silicone case cover for remote, and price lower than 20.00 dollars. Required phrases in the title, features or description: \"silicone\", \"case cover\", \"remote\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"case\". The listed price must be at most $8.99. The features must include the phrase \"dust proof\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "11666",
+    "j": 61,
+    "instruction": "i'm looking for a silicone case cover for remote, and price lower than 20.00 dollars. Required phrases in the title, features or description: \"silicone\", \"case cover\", \"remote\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"case\". The features must include the phrase \"dust proof\". The listed price must be at most $9.99.",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "11857",
+    "j": 19,
+    "instruction": "i would like a usb network adapter that is easy to use, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"usb\", \"network\", \"adapter\", \"easy to use\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The features must include the phrase \"ipad pro\". The description must include the phrase \"plug play\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "11857",
+    "j": 33,
+    "instruction": "i would like a usb network adapter that is easy to use, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"usb\", \"network\", \"adapter\", \"easy to use\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The title must include the phrase \"usb flash\". The title must include the phrase \"flash drive\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "rule",
+        "tau25",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "11857",
+    "j": 35,
+    "instruction": "i would like a usb network adapter that is easy to use, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"usb\", \"network\", \"adapter\", \"easy to use\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The features must include the phrase \"plug play\". The description must include the phrase \"plug play\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "12071",
+    "j": 16,
+    "instruction": "i would like a bath brush for dead and dry skin, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"bath\", \"brush\", \"dead\", \"dry skin\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"brush\". The features must include the phrase \"brush set\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "n50"
+      ],
+      "8b": [
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "12071",
+    "j": 86,
+    "instruction": "i would like a bath brush for dead and dry skin, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"bath\", \"brush\", \"dead\", \"dry skin\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"brush\". The listed price must be at most $7.99.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "three",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "12085",
+    "j": 4,
+    "instruction": "i'm looking for milk based organic formula for baby, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"milk\", \"based\", \"organic\", \"formula\", \"baby\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"milk\". The listed price must be at most $16.99. The title must include the phrase \"plant based\".",
+    "lete": [
+      "8b-lete1",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1",
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "12085",
+    "j": 5,
+    "instruction": "i'm looking for milk based organic formula for baby, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"milk\", \"based\", \"organic\", \"formula\", \"baby\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"milk\". The title must include the phrase \"plant based\". The listed price must be at most $28.36.",
+    "lete": [
+      "4b-lete0",
+      "4b-lete1",
+      "4b-lete2",
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "random",
+        "rule",
+        "lete0",
+        "blind0",
+        "lete1",
+        "lete2",
+        "blind2",
+        "three",
+        "tau25",
+        "n25",
+        "n50",
+        "once",
+        "cross-lete0"
+      ],
+      "8b": [
+        "prompt",
+        "random",
+        "rule",
+        "lete0",
+        "blind0",
+        "three",
+        "tau25",
+        "tau75",
+        "n50",
+        "once",
+        "cross-lete0",
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "1492",
+    "j": 19,
+    "instruction": "i am looking for a brushed nickel finish floor lamp, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"brushed nickel\", \"finish\", \"floor lamp\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"lamp\". The features must include the phrase \"desk lamp\". The listed price must be at most $47.99.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "1492",
+    "j": 25,
+    "instruction": "i am looking for a brushed nickel finish floor lamp, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"brushed nickel\", \"finish\", \"floor lamp\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"lamp\". The description must include the phrase \"living room\". Select the color option \"silver\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "1492",
+    "j": 30,
+    "instruction": "i am looking for a brushed nickel finish floor lamp, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"brushed nickel\", \"finish\", \"floor lamp\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"lamp\". The features must include the phrase \"heavy duty\". The features must include the phrase \"glass shade\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "1975",
+    "j": 16,
+    "instruction": "i am looking for a nightstand that is easy to install, and price lower than 390.00 dollars. Required phrases in the title, features or description: \"nightstand\", \"easy to install\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"nightstand\". The features must include the phrase \"home decor\". The title must include the phrase \"mid century\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "1975",
+    "j": 25,
+    "instruction": "i am looking for a nightstand that is easy to install, and price lower than 390.00 dollars. Required phrases in the title, features or description: \"nightstand\", \"easy to install\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"nightstand\". The title must include the phrase \"end table\". Select the color option \"pink\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "1975",
+    "j": 41,
+    "instruction": "i am looking for a nightstand that is easy to install, and price lower than 390.00 dollars. Required phrases in the title, features or description: \"nightstand\", \"easy to install\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"nightstand\". The listed price must be at most $19.49.",
+    "lete": [
+      "4b-lete1",
+      "4b-lete2",
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "blind0",
+        "lete1",
+        "lete2",
+        "tau75",
+        "n25",
+        "n50",
+        "cross-lete0"
+      ],
+      "8b": [
+        "rule",
+        "lete0",
+        "tau75",
+        "once",
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "2133",
+    "j": 14,
+    "instruction": "i am looking for eyeshadow that is cruelty free, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"eyeshadow\", \"cruelty free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"eyeshadow\". The features must include the phrase \"paraben free\". The features must include the phrase \"gluten free\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "2133",
+    "j": 15,
+    "instruction": "i am looking for eyeshadow that is cruelty free, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"eyeshadow\", \"cruelty free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"eyeshadow\". The features must include the phrase \"paraben free\". The description must include the phrase \"highly pigmented\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "2133",
+    "j": 18,
+    "instruction": "i am looking for eyeshadow that is cruelty free, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"eyeshadow\", \"cruelty free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"eyeshadow\". The title must include the phrase \"paraben free\". The description must include the phrase \"highly pigmented\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "blind0",
+        "three",
+        "tau25",
+        "n25",
+        "n50",
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "three",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "2133",
+    "j": 23,
+    "instruction": "i am looking for eyeshadow that is cruelty free, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"eyeshadow\", \"cruelty free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"eyeshadow\". The features must include the phrase \"gluten free\". The description must include the phrase \"highly pigmented\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "2133",
+    "j": 28,
+    "instruction": "i am looking for eyeshadow that is cruelty free, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"eyeshadow\", \"cruelty free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"eyeshadow\". The listed price must be at most $7.59.",
+    "lete": [
+      "4b-lete1",
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75"
+      ],
+      "8b": [
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "2136",
+    "j": 4,
+    "instruction": "i'm looking for a high definition screen protector for my smart watch, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"high definition\", \"screen\", \"protector\", \"smart\", \"watch\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". Select the color option \"gray\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "2136",
+    "j": 6,
+    "instruction": "i'm looking for a high definition screen protector for my smart watch, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"high definition\", \"screen\", \"protector\", \"smart\", \"watch\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The title must include the phrase \"samsung galaxy\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "2136",
+    "j": 10,
+    "instruction": "i'm looking for a high definition screen protector for my smart watch, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"high definition\", \"screen\", \"protector\", \"smart\", \"watch\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The features must include the phrase \"long lasting\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind2"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "2136",
+    "j": 13,
+    "instruction": "i'm looking for a high definition screen protector for my smart watch, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"high definition\", \"screen\", \"protector\", \"smart\", \"watch\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"screen\". The features must include the phrase \"high performance\". Select the color option \"gray\".",
+    "lete": [
+      "4b-lete0",
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "lete2",
+        "three",
+        "once"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "cross-lete0",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "2394",
+    "j": 5,
+    "instruction": "i'm looking for a 6ft usb to hdmi adapter cable, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"6ft\", \"usb\", \"hdmi\", \"adapter\", \"cable\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The features must include the phrase \"power cord\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "2394",
+    "j": 69,
+    "instruction": "i'm looking for a 6ft usb to hdmi adapter cable, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"6ft\", \"usb\", \"hdmi\", \"adapter\", \"cable\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The listed price must be at most $10.96.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "tau25"
+      ],
+      "8b": [
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "2458",
+    "j": 2,
+    "instruction": "i would like a argan oil hair treatment, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"argan oil\", \"hair treatment\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"oil\". The description must include the phrase \"hair mask\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "2458",
+    "j": 8,
+    "instruction": "i would like a argan oil hair treatment, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"argan oil\", \"hair treatment\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"oil\". The description must include the phrase \"high quality\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "2469",
+    "j": 24,
+    "instruction": "i am looking for an android 11 tablet with 4g lte, and price lower than 170.00 dollars. Required phrases in the title, features or description: \"android\", \"11\", \"tablet\", \"4g lte\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tablet\". The description must include the phrase \"touch screen\". The title must include the phrase \"quad core\".",
+    "lete": [
+      "8b-lete0",
+      "8b-lete1",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0",
+        "cross-lete1",
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete0",
+        "lete1",
+        "lete2",
+        "blind2",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "2469",
+    "j": 40,
+    "instruction": "i am looking for an android 11 tablet with 4g lte, and price lower than 170.00 dollars. Required phrases in the title, features or description: \"android\", \"11\", \"tablet\", \"4g lte\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tablet\". The title must include the phrase \"quad core\". The description must include the phrase \"dual band\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "2469",
+    "j": 43,
+    "instruction": "i am looking for an android 11 tablet with 4g lte, and price lower than 170.00 dollars. Required phrases in the title, features or description: \"android\", \"11\", \"tablet\", \"4g lte\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tablet\". Select the color option \"black\". The features must include the phrase \"high performance\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "2469",
+    "j": 58,
+    "instruction": "i am looking for an android 11 tablet with 4g lte, and price lower than 170.00 dollars. Required phrases in the title, features or description: \"android\", \"11\", \"tablet\", \"4g lte\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tablet\". The listed price must be at most $128.88. The description must include the phrase \"dual band\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 2,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The description must include the phrase \"tv remote\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 9,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The features must include the phrase \"replacement remote\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 13,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The title must include the phrase \"replacement remote\". The features must include the phrase \"tv remote\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "n50"
+      ],
+      "8b": [
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 16,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The description must include the phrase \"tv remote\". The features must include the phrase \"tv remote\".",
+    "lete": [
+      "4b-lete2",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "tau75",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 18,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The description must include the phrase \"replacement remote\". The features must include the phrase \"tv remote\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "tau75"
+      ],
+      "8b": [
+        "rule",
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 20,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The title must include the phrase \"smart tv\". The features must include the phrase \"tv remote\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "2693",
+    "j": 23,
+    "instruction": "i am looking for aaa batteries remote control for tv, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"aaa batteries\", \"remote\", \"control\", \"tv\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tv\". The features must include the phrase \"tv remote\". The title must include the phrase \"tv box\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "three",
+        "tau25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "2962",
+    "j": 0,
+    "instruction": "i want a cd player portable boombox with stereo sound, and price lower than 120.00 dollars. Required phrases in the title, features or description: \"cd\", \"player\", \"portable\", \"boombox\", \"stereo sound\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"player\". The title must include the phrase \"portable bluetooth\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "2962",
+    "j": 11,
+    "instruction": "i want a cd player portable boombox with stereo sound, and price lower than 120.00 dollars. Required phrases in the title, features or description: \"cd\", \"player\", \"portable\", \"boombox\", \"stereo sound\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"player\". Select the color option \"white\". The listed price must be at most $49.99.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "2962",
+    "j": 15,
+    "instruction": "i want a cd player portable boombox with stereo sound, and price lower than 120.00 dollars. Required phrases in the title, features or description: \"cd\", \"player\", \"portable\", \"boombox\", \"stereo sound\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"player\". Select the color option \"black\". The features must include the phrase \"lcd screen\".",
+    "lete": [
+      "4b-lete0",
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "blind0",
+        "n25",
+        "n50",
+        "once",
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "blind0",
+        "three",
+        "n25",
+        "once",
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "2962",
+    "j": 16,
+    "instruction": "i want a cd player portable boombox with stereo sound, and price lower than 120.00 dollars. Required phrases in the title, features or description: \"cd\", \"player\", \"portable\", \"boombox\", \"stereo sound\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"player\". The listed price must be at most $39.95.",
+    "lete": [
+      "4b-lete2",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "tau75",
+        "n50",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "2962",
+    "j": 18,
+    "instruction": "i want a cd player portable boombox with stereo sound, and price lower than 120.00 dollars. Required phrases in the title, features or description: \"cd\", \"player\", \"portable\", \"boombox\", \"stereo sound\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"player\". The listed price must be at most $43.80.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete1",
+        "blind1",
+        "tau75"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "3159",
+    "j": 31,
+    "instruction": "i am looking for a hair salon capacity spray bottle, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"hair salon\", \"capacity\", \"spray\", \"bottle\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"spray\". The title must include the phrase \"fine mist\". The features must include the phrase \"non slip\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "3159",
+    "j": 35,
+    "instruction": "i am looking for a hair salon capacity spray bottle, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"hair salon\", \"capacity\", \"spray\", \"bottle\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"spray\". The title must include the phrase \"fine mist\". The listed price must be at most $12.01.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "3159",
+    "j": 91,
+    "instruction": "i am looking for a hair salon capacity spray bottle, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"hair salon\", \"capacity\", \"spray\", \"bottle\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"spray\". The listed price must be at most $8.79.",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "tau75"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "3479",
+    "j": 31,
+    "instruction": "i am looking for easy to apply nail mirror powder, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"easy to apply\", \"nail\", \"mirror\", \"powder\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"mirror\". The description must include the phrase \"high quality\". The features must include the phrase \"long lasting\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "tau75",
+        "n50"
+      ]
+    }
+  },
+  {
+    "i": "3479",
+    "j": 34,
+    "instruction": "i am looking for easy to apply nail mirror powder, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"easy to apply\", \"nail\", \"mirror\", \"powder\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"mirror\". The features must include the phrase \"long lasting\". The title must include the phrase \"nail polish\".",
+    "lete": [
+      "4b-lete2",
+      "8b-lete0",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "blind0",
+        "lete2",
+        "cross-lete0",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete0",
+        "lete1",
+        "three",
+        "n25",
+        "once",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "3479",
+    "j": 35,
+    "instruction": "i am looking for easy to apply nail mirror powder, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"easy to apply\", \"nail\", \"mirror\", \"powder\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"mirror\". The features must include the phrase \"long lasting\". The features must include the phrase \"makeup mirror\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "blind2",
+        "three",
+        "tau25",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "3479",
+    "j": 38,
+    "instruction": "i am looking for easy to apply nail mirror powder, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"easy to apply\", \"nail\", \"mirror\", \"powder\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"mirror\". The listed price must be at most $3.69.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1",
+        "tau75",
+        "n50"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "3497",
+    "j": 42,
+    "instruction": "i am looking for aluminum alloy video camera tripod, and price lower than 150.00 dollars. Required phrases in the title, features or description: \"aluminum alloy\", \"video\", \"camera\", \"tripod\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"dslr camera\". The listed price must be at most $48.99.",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "tau25"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "3497",
+    "j": 60,
+    "instruction": "i am looking for aluminum alloy video camera tripod, and price lower than 150.00 dollars. Required phrases in the title, features or description: \"aluminum alloy\", \"video\", \"camera\", \"tripod\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"light weight\". The title must include the phrase \"phone holder\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "3497",
+    "j": 62,
+    "instruction": "i am looking for aluminum alloy video camera tripod, and price lower than 150.00 dollars. Required phrases in the title, features or description: \"aluminum alloy\", \"video\", \"camera\", \"tripod\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The title must include the phrase \"quick release\". The listed price must be at most $48.99.",
+    "lete": [
+      "8b-lete0",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete0",
+        "lete1",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "4038",
+    "j": 5,
+    "instruction": "i'm looking for a portable beauty salon manicure table, and price lower than 210.00 dollars. Required phrases in the title, features or description: \"portable\", \"beauty salon\", \"manicure\", \"table\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"table\". The features must include the phrase \"nail art\". The features must include the phrase \"heavy duty\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random",
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "4038",
+    "j": 9,
+    "instruction": "i'm looking for a portable beauty salon manicure table, and price lower than 210.00 dollars. Required phrases in the title, features or description: \"portable\", \"beauty salon\", \"manicure\", \"table\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"table\". The title must include the phrase \"nail art\". Select the color option \"black\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "tau25"
+      ],
+      "8b": [
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "4038",
+    "j": 10,
+    "instruction": "i'm looking for a portable beauty salon manicure table, and price lower than 210.00 dollars. Required phrases in the title, features or description: \"portable\", \"beauty salon\", \"manicure\", \"table\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"table\". The features must include the phrase \"heavy duty\". Select the color option \"white\".",
+    "lete": [
+      "8b-lete0",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "three",
+        "n25",
+        "cross-lete0",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete0",
+        "lete1",
+        "three",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "4038",
+    "j": 11,
+    "instruction": "i'm looking for a portable beauty salon manicure table, and price lower than 210.00 dollars. Required phrases in the title, features or description: \"portable\", \"beauty salon\", \"manicure\", \"table\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"table\". The features must include the phrase \"heavy duty\". Select the color option \"black\".",
+    "lete": [
+      "4b-lete1",
+      "4b-lete2",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete1",
+        "lete2",
+        "blind2",
+        "tau75",
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75",
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "4038",
+    "j": 12,
+    "instruction": "i'm looking for a portable beauty salon manicure table, and price lower than 210.00 dollars. Required phrases in the title, features or description: \"portable\", \"beauty salon\", \"manicure\", \"table\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"table\". The listed price must be at most $88.99.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "blind0",
+        "n50",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "4212",
+    "j": 31,
+    "instruction": "i am looking for a mid century couch, and price lower than 580.00 dollars. Required phrases in the title, features or description: \"couch\", \"mid century\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"couch\". The description must include the phrase \"solid wood\". The features must include the phrase \"remote control\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "4212",
+    "j": 75,
+    "instruction": "i am looking for a mid century couch, and price lower than 580.00 dollars. Required phrases in the title, features or description: \"couch\", \"mid century\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"couch\". The description must include the phrase \"wood frame\". The description must include the phrase \"assembly required\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "blind2",
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "4212",
+    "j": 84,
+    "instruction": "i am looking for a mid century couch, and price lower than 580.00 dollars. Required phrases in the title, features or description: \"couch\", \"mid century\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"couch\". The listed price must be at most $460.99. The features must include the phrase \"button tufted\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "4352",
+    "j": 30,
+    "instruction": "i am looking for sensodyne toothpaste in sensitive teeth, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"sensodyne\", \"toothpaste\", \"sensitive teeth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toothpaste\". The listed price must be at most $6.25. The title must include the phrase \"whitening toothpaste\".",
+    "lete": [
+      "4b-lete0",
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "blind0",
+        "n50",
+        "once",
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "three",
+        "tau25",
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "4352",
+    "j": 76,
+    "instruction": "i am looking for sensodyne toothpaste in sensitive teeth, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"sensodyne\", \"toothpaste\", \"sensitive teeth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toothpaste\". The listed price must be at most $10.28.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "4497",
+    "j": 0,
+    "instruction": "i'm locking for motorcycle stereo speakers soundbar, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"motorcycle\", \"stereo\", \"speakers\", \"soundbar\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speakers\". The features must include the phrase \"power amplifier\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "4497",
+    "j": 1,
+    "instruction": "i'm locking for motorcycle stereo speakers soundbar, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"motorcycle\", \"stereo\", \"speakers\", \"soundbar\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speakers\". The features must include the phrase \"high performance\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind1"
+      ],
+      "8b": [
+        "n25"
+      ]
+    }
+  },
+  {
+    "i": "4497",
+    "j": 3,
+    "instruction": "i'm locking for motorcycle stereo speakers soundbar, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"motorcycle\", \"stereo\", \"speakers\", \"soundbar\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speakers\". The features must include the phrase \"power amplifier\". The features must include the phrase \"high performance\".",
+    "lete": [
+      "4b-lete0",
+      "4b-lete1",
+      "4b-lete2",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "lete1",
+        "lete2",
+        "three",
+        "tau75",
+        "n25",
+        "n50",
+        "once",
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75",
+        "cross-lete0",
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "4497",
+    "j": 4,
+    "instruction": "i'm locking for motorcycle stereo speakers soundbar, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"motorcycle\", \"stereo\", \"speakers\", \"soundbar\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speakers\". The features must include the phrase \"power amplifier\". The features must include the phrase \"stainless steel\".",
+    "lete": [
+      "8b-lete0",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "blind2",
+        "cross-lete0",
+        "cross-lete1"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "lete1",
+        "three",
+        "tau25",
+        "n50",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "4497",
+    "j": 5,
+    "instruction": "i'm locking for motorcycle stereo speakers soundbar, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"motorcycle\", \"stereo\", \"speakers\", \"soundbar\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speakers\". The features must include the phrase \"high performance\". The features must include the phrase \"stainless steel\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind0",
+        "tau25"
+      ],
+      "8b": [
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "4783",
+    "j": 9,
+    "instruction": "i am looking for a beard oil that will help stimulate hair growth, and price lower than 20.00 dollars. Required phrases in the title, features or description: \"beard\", \"oil\", \"will\", \"stimulate\", \"hair growth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"oil\". The listed price must be at most $9.97.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "4783",
+    "j": 37,
+    "instruction": "i am looking for a beard oil that will help stimulate hair growth, and price lower than 20.00 dollars. Required phrases in the title, features or description: \"beard\", \"oil\", \"will\", \"stimulate\", \"hair growth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"oil\". The title must include the phrase \"hair care\". The title must include the phrase \"dry skin\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "blind2",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "4783",
+    "j": 43,
+    "instruction": "i am looking for a beard oil that will help stimulate hair growth, and price lower than 20.00 dollars. Required phrases in the title, features or description: \"beard\", \"oil\", \"will\", \"stimulate\", \"hair growth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"oil\". Select the color option \"brown\". The listed price must be at most $12.95.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "tau25",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "4822",
+    "j": 74,
+    "instruction": "i am looking for fragrance free lotion for dry skin, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"fragrance free\", \"lotion\", \"dry skin\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"lotion\". The features must include the phrase \"skin care\". The title must include the phrase \"sensitive skin\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind2"
+      ],
+      "8b": [
+        "n50"
+      ]
+    }
+  },
+  {
+    "i": "4822",
+    "j": 85,
+    "instruction": "i am looking for fragrance free lotion for dry skin, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"fragrance free\", \"lotion\", \"dry skin\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"lotion\". The listed price must be at most $5.67.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 1,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". The title must include the phrase \"tea bags\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "blind0",
+        "tau25",
+        "n25",
+        "n50"
+      ],
+      "8b": [
+        "three",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 2,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". Select the flavor name option \"oolong\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 16,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". The title must include the phrase \"tea bags\". Select the flavor name option \"oolong\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 19,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". The title must include the phrase \"tea bags\". The features must include the phrase \"individually wrapped\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 27,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". Select the flavor name option \"white\". The features must include the phrase \"individually wrapped\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 31,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". The listed price must be at most $4.79.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind2",
+        "three"
+      ],
+      "8b": [
+        "prompt",
+        "rule"
+      ]
+    }
+  },
+  {
+    "i": "4910",
+    "j": 32,
+    "instruction": "i am looking for certified organic herbal tea which is caffeine free, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"certified organic\", \"herbal\", \"tea\", \"caffeine free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tea\". The listed price must be at most $11.95.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "5169",
+    "j": 0,
+    "instruction": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"sulfate free\", \"conditioner\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"conditioner\". The title must include the phrase \"oil free\".",
+    "lete": [
+      "8b-lete0",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "blind0",
+        "n50",
+        "cross-lete0",
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete0",
+        "lete2",
+        "blind2",
+        "three",
+        "n50",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "5169",
+    "j": 1,
+    "instruction": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"sulfate free\", \"conditioner\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"conditioner\". The description must include the phrase \"animal testing\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "three",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "5169",
+    "j": 5,
+    "instruction": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"sulfate free\", \"conditioner\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"conditioner\". The features must include the phrase \"natural hair\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "5169",
+    "j": 16,
+    "instruction": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"sulfate free\", \"conditioner\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"conditioner\". The title must include the phrase \"oil free\". The features must include the phrase \"natural hair\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "tau25",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "5169",
+    "j": 17,
+    "instruction": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"sulfate free\", \"conditioner\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"conditioner\". The title must include the phrase \"oil free\". The description must include the phrase \"paraben free\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "5169",
+    "j": 31,
+    "instruction": "i am looking for a sulfate free conditioner, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"sulfate free\", \"conditioner\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"conditioner\". The title must include the phrase \"shea butter\". The description must include the phrase \"hair care\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 25,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The title must include the phrase \"light weight\". The description must include the phrase \"rechargeable battery\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 26,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The title must include the phrase \"light weight\". The description must include the phrase \"sd card\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 28,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The listed price must be at most $39.89. The features must include the phrase \"power adapter\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "blind0",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 29,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The listed price must be at most $39.89. Select the color option \"white\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 39,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"power adapter\". Select the color option \"white\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "n50"
+      ],
+      "8b": [
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 41,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". Select the color option \"white\". The listed price must be at most $37.13.",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "tau75",
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "5314",
+    "j": 51,
+    "instruction": "i want a wireless outdoor security camera with motion detection, and price lower than 90.00 dollars. Required phrases in the title, features or description: \"wireless\", \"outdoor\", \"security\", \"camera\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The listed price must be at most $45.99.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "5687",
+    "j": 26,
+    "instruction": "looking for tooth powder for teeth whitening, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tooth\", \"powder\", \"teeth whitening\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"powder\". The description must include the phrase \"fresh breath\". The features must include the phrase \"fresh breath\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "5687",
+    "j": 27,
+    "instruction": "looking for tooth powder for teeth whitening, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tooth\", \"powder\", \"teeth whitening\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"powder\". The description must include the phrase \"fresh breath\". The description must include the phrase \"high quality\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "blind2",
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "three",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "5687",
+    "j": 33,
+    "instruction": "looking for tooth powder for teeth whitening, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"tooth\", \"powder\", \"teeth whitening\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"powder\". The listed price must be at most $4.30.",
+    "lete": [
+      "4b-lete1",
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "rule",
+        "blind0",
+        "lete1",
+        "lete2",
+        "tau75",
+        "n25",
+        "n50"
+      ],
+      "8b": [
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "5870",
+    "j": 4,
+    "instruction": "i want to buy some plant-based tuna, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"tuna\", \"plant based\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"tuna\". The listed price must be at most $11.99.",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 20,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The description must include the phrase \"power cable\". The title must include the phrase \"usb cable\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 22,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The description must include the phrase \"power cable\". The features must include the phrase \"blu ray\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 23,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The description must include the phrase \"power cable\". The description must include the phrase \"plug play\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "three",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 30,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The title must include the phrase \"ac power\". The listed price must be at most $9.99.",
+    "lete": [
+      "4b-lete2",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete2",
+        "tau75",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 32,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The title must include the phrase \"ac power\". The listed price must be at most $11.99.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "three",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 41,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The title must include the phrase \"usb cable\". The description must include the phrase \"plug play\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "tau25",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "6147",
+    "j": 47,
+    "instruction": "i want to find an ac adapter that is high definition, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"ac\", \"adapter\", \"high definition\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The features must include the phrase \"gaming headset\". The features must include the phrase \"dvd player\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind1"
+      ],
+      "8b": [
+        "prompt",
+        "rule"
+      ]
+    }
+  },
+  {
+    "i": "6227",
+    "j": 3,
+    "instruction": "i would like a water resistant bluetooth headset, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"water resistant\", \"bluetooth\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The title must include the phrase \"wireless earbuds\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "6227",
+    "j": 7,
+    "instruction": "i would like a water resistant bluetooth headset, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"water resistant\", \"bluetooth\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The description must include the phrase \"wireless charging\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "n50"
+      ],
+      "8b": [
+        "tau25",
+        "n25"
+      ]
+    }
+  },
+  {
+    "i": "6227",
+    "j": 40,
+    "instruction": "i would like a water resistant bluetooth headset, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"water resistant\", \"bluetooth\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The title must include the phrase \"wireless earbuds\". The listed price must be at most $13.97.",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "6227",
+    "j": 62,
+    "instruction": "i would like a water resistant bluetooth headset, and price lower than 50.00 dollars. Required phrases in the title, features or description: \"water resistant\", \"bluetooth\", \"headset\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"headset\". The listed price must be at most $25.99. The title must include the phrase \"noise cancelling\".",
+    "lete": [
+      "8b-lete1",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1",
+        "cross-lete2"
+      ],
+      "8b": [
+        "lete1",
+        "blind1",
+        "lete2",
+        "blind2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "647",
+    "j": 7,
+    "instruction": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"wireless bluetooth\", \"earpiece\", \"business\", \"office\", \"driving\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"earpiece\". The features must include the phrase \"usb port\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "647",
+    "j": 39,
+    "instruction": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"wireless bluetooth\", \"earpiece\", \"business\", \"office\", \"driving\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"earpiece\". The title must include the phrase \"noise cancelling\". Select the color option \"black\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "647",
+    "j": 40,
+    "instruction": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"wireless bluetooth\", \"earpiece\", \"business\", \"office\", \"driving\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"earpiece\". The title must include the phrase \"noise cancelling\". The title must include the phrase \"mobile phone\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "647",
+    "j": 64,
+    "instruction": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"wireless bluetooth\", \"earpiece\", \"business\", \"office\", \"driving\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"earpiece\". The title must include the phrase \"bluetooth headset\". The listed price must be at most $8.99.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "n25"
+      ],
+      "8b": [
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "647",
+    "j": 89,
+    "instruction": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"wireless bluetooth\", \"earpiece\", \"business\", \"office\", \"driving\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"earpiece\". The features must include the phrase \"wireless earbuds\". The description must include the phrase \"noise cancelling\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "blind2",
+        "cross-lete0"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "blind2",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "647",
+    "j": 96,
+    "instruction": "i'm locking for wireless bluetooth earpiece for business, office and driving, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"wireless bluetooth\", \"earpiece\", \"business\", \"office\", \"driving\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"earpiece\". The features must include the phrase \"light weight\". The listed price must be at most $8.99.",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2"
+      ]
+    }
+  },
+  {
+    "i": "6549",
+    "j": 6,
+    "instruction": "i want a doorbell camera that's 1080p and has motion detection, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"doorbell\", \"camera\", \"1080p\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The description must include the phrase \"power supply\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "6549",
+    "j": 15,
+    "instruction": "i want a doorbell camera that's 1080p and has motion detection, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"doorbell\", \"camera\", \"1080p\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The listed price must be at most $48.99. The features must include the phrase \"security camera\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "6549",
+    "j": 20,
+    "instruction": "i want a doorbell camera that's 1080p and has motion detection, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"doorbell\", \"camera\", \"1080p\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"security camera\". The features must include the phrase \"sd card\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "tau25"
+      ],
+      "8b": [
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "6549",
+    "j": 32,
+    "instruction": "i want a doorbell camera that's 1080p and has motion detection, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"doorbell\", \"camera\", \"1080p\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The listed price must be at most $42.99. The features must include the phrase \"high definition\".",
+    "lete": [
+      "8b-lete0",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "blind1",
+        "blind2",
+        "cross-lete0",
+        "cross-lete1"
+      ],
+      "8b": [
+        "prompt",
+        "lete0",
+        "lete1",
+        "three",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "6549",
+    "j": 37,
+    "instruction": "i want a doorbell camera that's 1080p and has motion detection, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"doorbell\", \"camera\", \"1080p\", \"motion detection\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The description must include the phrase \"cell phone\". The features must include the phrase \"high definition\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "blind0",
+        "n25",
+        "n50",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "6871",
+    "j": 0,
+    "instruction": "i'm looking for a organizer for aaa batteries, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"organizer\", \"aaa batteries\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"organizer\". The features must include the phrase \"batteries included\".",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1"
+      ],
+      "8b": [
+        "blind1",
+        "tau75",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "6871",
+    "j": 3,
+    "instruction": "i'm looking for a organizer for aaa batteries, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"organizer\", \"aaa batteries\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"organizer\". The features must include the phrase \"non toxic\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "6871",
+    "j": 5,
+    "instruction": "i'm looking for a organizer for aaa batteries, and price lower than 40.00 dollars. Required phrases in the title, features or description: \"organizer\", \"aaa batteries\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"organizer\". The features must include the phrase \"batteries included\". The features must include the phrase \"heavy duty\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "blind0",
+        "lete2",
+        "n25"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "7449",
+    "j": 15,
+    "instruction": "i need a shampoo set that is paraben free, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"shampoo\", \"set\", \"paraben free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"shampoo\". The features must include the phrase \"olive oil\". The features must include the phrase \"damaged hair\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "7449",
+    "j": 27,
+    "instruction": "i need a shampoo set that is paraben free, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"shampoo\", \"set\", \"paraben free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"shampoo\". The features must include the phrase \"damaged hair\". The title must include the phrase \"damaged hair\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "7449",
+    "j": 45,
+    "instruction": "i need a shampoo set that is paraben free, and price lower than 80.00 dollars. Required phrases in the title, features or description: \"shampoo\", \"set\", \"paraben free\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"shampoo\". The listed price must be at most $16.46.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1",
+        "blind2"
+      ],
+      "8b": [
+        "rule",
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "7680",
+    "j": 12,
+    "instruction": "nikon digital camera with red optical zoom, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"nikon\", \"digital\", \"camera\", \"red\", \"optical zoom\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The description must include the phrase \"lcd screen\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "7680",
+    "j": 25,
+    "instruction": "nikon digital camera with red optical zoom, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"nikon\", \"digital\", \"camera\", \"red\", \"optical zoom\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The title must include the phrase \"memory card\". The description must include the phrase \"high resolution\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "7680",
+    "j": 38,
+    "instruction": "nikon digital camera with red optical zoom, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"nikon\", \"digital\", \"camera\", \"red\", \"optical zoom\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The description must include the phrase \"stereo sound\". Select the color option \"red\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "blind2",
+        "three",
+        "n25",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "7680",
+    "j": 42,
+    "instruction": "nikon digital camera with red optical zoom, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"nikon\", \"digital\", \"camera\", \"red\", \"optical zoom\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". Select the color option \"red\". The description must include the phrase \"high resolution\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "tau25"
+      ],
+      "8b": [
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "7680",
+    "j": 47,
+    "instruction": "nikon digital camera with red optical zoom, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"nikon\", \"digital\", \"camera\", \"red\", \"optical zoom\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"camera\". The features must include the phrase \"stereo sound\". Select the color option \"black\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "blind0",
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "780",
+    "j": 65,
+    "instruction": "i need a manual toothbrush for sensitive teeth, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"manual\", \"toothbrush\", \"sensitive teeth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toothbrush\". The features must include the phrase \"brush head\". The title must include the phrase \"brush head\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "780",
+    "j": 105,
+    "instruction": "i need a manual toothbrush for sensitive teeth, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"manual\", \"toothbrush\", \"sensitive teeth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toothbrush\". The features must include the phrase \"high quality\". The description must include the phrase \"electric toothbrush\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "blind0",
+        "n25",
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "three",
+        "tau25",
+        "n25"
+      ]
+    }
+  },
+  {
+    "i": "780",
+    "j": 130,
+    "instruction": "i need a manual toothbrush for sensitive teeth, and price lower than 140.00 dollars. Required phrases in the title, features or description: \"manual\", \"toothbrush\", \"sensitive teeth\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toothbrush\". Select the color option \"black\". The listed price must be at most $7.84.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "8007",
+    "j": 4,
+    "instruction": "i am looking for an eco friendly wood bedside shelf for a bed, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"eco friendly\", \"wood\", \"bedside\", \"shelf\", \"bed\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"bed\". The features must include the phrase \"table lamp\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind2"
+      ],
+      "8b": [
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "8007",
+    "j": 24,
+    "instruction": "i am looking for an eco friendly wood bedside shelf for a bed, and price lower than 70.00 dollars. Required phrases in the title, features or description: \"eco friendly\", \"wood\", \"bedside\", \"shelf\", \"bed\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"bed\". The title must include the phrase \"living room\". The features must include the phrase \"solid wood\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "8097",
+    "j": 10,
+    "instruction": "i am looking for a cupcake toppers for birthday party birthday cake, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"cupcake\", \"toppers\", \"birthday party\", \"birthday cake\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toppers\". Select the color option \"white\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "8097",
+    "j": 31,
+    "instruction": "i am looking for a cupcake toppers for birthday party birthday cake, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"cupcake\", \"toppers\", \"birthday party\", \"birthday cake\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toppers\". The title must include the phrase \"baby shower\". The title must include the phrase \"party supplies\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule"
+      ],
+      "8b": [
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "8097",
+    "j": 35,
+    "instruction": "i am looking for a cupcake toppers for birthday party birthday cake, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"cupcake\", \"toppers\", \"birthday party\", \"birthday cake\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toppers\". The title must include the phrase \"cupcake picks\". The features must include the phrase \"cupcake picks\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "8097",
+    "j": 52,
+    "instruction": "i am looking for a cupcake toppers for birthday party birthday cake, and price lower than 30.00 dollars. Required phrases in the title, features or description: \"cupcake\", \"toppers\", \"birthday party\", \"birthday cake\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"toppers\". The title must include the phrase \"party supplies\". The features must include the phrase \"cupcake picks\".",
+    "lete": [
+      "4b-lete0",
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0",
+        "once",
+        "cross-lete0"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "three",
+        "n25",
+        "once",
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "8150",
+    "j": 25,
+    "instruction": "i'm looking for a wireless, hands free bluetooth speaker, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"wireless\", \"hands free\", \"bluetooth\", \"speaker\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speaker\". Select the color option \"pink\". The description must include the phrase \"fm radio\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "8150",
+    "j": 42,
+    "instruction": "i'm looking for a wireless, hands free bluetooth speaker, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"wireless\", \"hands free\", \"bluetooth\", \"speaker\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speaker\". The description must include the phrase \"fm radio\". The features must include the phrase \"bluetooth audio\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind2"
+      ],
+      "8b": [
+        "blind2"
+      ]
+    }
+  },
+  {
+    "i": "8150",
+    "j": 96,
+    "instruction": "i'm looking for a wireless, hands free bluetooth speaker, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"wireless\", \"hands free\", \"bluetooth\", \"speaker\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speaker\". The features must include the phrase \"rechargeable battery\". Select the color option \"black\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "8150",
+    "j": 97,
+    "instruction": "i'm looking for a wireless, hands free bluetooth speaker, and price lower than 100.00 dollars. Required phrases in the title, features or description: \"wireless\", \"hands free\", \"bluetooth\", \"speaker\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"speaker\". Select the color option \"white\". The listed price must be at most $14.95.",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "lete0",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "8388",
+    "j": 58,
+    "instruction": "i want some headphone amplifiers with a power adapter, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"headphone\", \"amplifiers\", \"power\", \"adapter\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"adapter\". The features must include the phrase \"home theater\". The description must include the phrase \"smart tv\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "8423",
+    "j": 37,
+    "instruction": "i am looking for lactose-free non-dairy coffee creamer, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"lactose free\", \"non dairy\", \"coffee creamer\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"creamer\". The listed price must be at most $22.12. Select the flavor name option \"pumpkin spice\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2"
+      ]
+    }
+  },
+  {
+    "i": "8423",
+    "j": 88,
+    "instruction": "i am looking for lactose-free non-dairy coffee creamer, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"lactose free\", \"non dairy\", \"coffee creamer\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"creamer\". The features must include the phrase \"plant based\". The description must include the phrase \"gluten free\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "prompt"
+      ],
+      "8b": [
+        "tau25"
+      ]
+    }
+  },
+  {
+    "i": "8423",
+    "j": 112,
+    "instruction": "i am looking for lactose-free non-dairy coffee creamer, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"lactose free\", \"non dairy\", \"coffee creamer\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"creamer\". The description must include the phrase \"gluten free\". Select the flavor name option \"hazelnut\".",
+    "lete": [
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete1"
+      ]
+    }
+  },
+  {
+    "i": "8423",
+    "j": 120,
+    "instruction": "i am looking for lactose-free non-dairy coffee creamer, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"lactose free\", \"non dairy\", \"coffee creamer\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"creamer\". The listed price must be at most $33.00. Select the flavor name option \"hazelnut\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "blind0",
+        "n25",
+        "n50"
+      ],
+      "8b": [
+        "three"
+      ]
+    }
+  },
+  {
+    "i": "8682",
+    "j": 4,
+    "instruction": "i'm locking for a clinical strength anti-perspirant deodorant, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"clinical\", \"strength\", \"anti perspirant\", \"deodorant\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"deodorant\". The description must include the phrase \"long lasting\".",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "blind0",
+        "n50",
+        "once"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "8682",
+    "j": 6,
+    "instruction": "i'm locking for a clinical strength anti-perspirant deodorant, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"clinical\", \"strength\", \"anti perspirant\", \"deodorant\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"deodorant\". The features must include the phrase \"dermatologist tested\". The features must include the phrase \"long lasting\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "random",
+        "tau25",
+        "n25",
+        "cross-lete0"
+      ],
+      "8b": [
+        "prompt",
+        "random",
+        "lete0",
+        "blind0",
+        "blind2",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "8682",
+    "j": 13,
+    "instruction": "i'm locking for a clinical strength anti-perspirant deodorant, and price lower than 130.00 dollars. Required phrases in the title, features or description: \"clinical\", \"strength\", \"anti perspirant\", \"deodorant\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"deodorant\". The listed price must be at most $12.13.",
+    "lete": [
+      "4b-lete1",
+      "4b-lete2",
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "lete2",
+        "tau75",
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "cross-lete1",
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "8986",
+    "j": 9,
+    "instruction": "i need a wall lamp that is easy to install, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"wall lamp\", \"easy to install\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"wall lamp\". The features must include the phrase \"wall sconce\".",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "random",
+        "cross-lete0"
+      ],
+      "8b": [
+        "random",
+        "lete0",
+        "tau25",
+        "n25",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "8986",
+    "j": 75,
+    "instruction": "i need a wall lamp that is easy to install, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"wall lamp\", \"easy to install\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"wall lamp\". The listed price must be at most $32.99.",
+    "lete": [
+      "4b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "lete1",
+        "blind1",
+        "n50"
+      ],
+      "8b": [
+        "cross-lete1"
+      ]
+    }
+  },
+  {
+    "i": "9133",
+    "j": 6,
+    "instruction": "i would like a great snack gift basket, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"great\", \"snack\", \"gift basket\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"basket\". The title must include the phrase \"healthy snack\".",
+    "lete": [
+      "4b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "blind0",
+        "lete2"
+      ],
+      "8b": [
+        "cross-lete2"
+      ]
+    }
+  },
+  {
+    "i": "9133",
+    "j": 9,
+    "instruction": "i would like a great snack gift basket, and price lower than 110.00 dollars. Required phrases in the title, features or description: \"great\", \"snack\", \"gift basket\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"basket\". The features must include the phrase \"sea salt\".",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "9592",
+    "j": 11,
+    "instruction": "i would like a hair growth treatment, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"hair growth\", \"treatment\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"hair growth\". The features must include the phrase \"natural hair\".",
+    "lete": [
+      "8b-lete2"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete2"
+      ],
+      "8b": [
+        "blind1",
+        "lete2",
+        "tau75"
+      ]
+    }
+  },
+  {
+    "i": "9592",
+    "j": 30,
+    "instruction": "i would like a hair growth treatment, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"hair growth\", \"treatment\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"hair growth\". The title must include the phrase \"natural hair\". The title must include the phrase \"essential oils\".",
+    "lete": [
+      "8b-lete0",
+      "8b-lete1"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0",
+        "cross-lete1"
+      ],
+      "8b": [
+        "lete0",
+        "lete1",
+        "three",
+        "once"
+      ]
+    }
+  },
+  {
+    "i": "9592",
+    "j": 46,
+    "instruction": "i would like a hair growth treatment, and price lower than 60.00 dollars. Required phrases in the title, features or description: \"hair growth\", \"treatment\". Ignore case and punctuation. For price ranges use the higher price. The product title must contain \"hair growth\". The listed price must be at most $7.89.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  }
+]
