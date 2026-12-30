@@ -1,3 +1,11 @@
+# LETE · WebShop 与 ALFWorld
+
+[论文 PDF](paper/LETE.pdf) · [论文源文](paper/lete.md) · [完整结论](docs/experiment/2026-12-30-lete-summary.md) · [逐项记录](docs/experiment/README.md) · [结果与复算](results/lete/README.md)
+
+用四张 A100 完成 38 次训练和 204,336 次环境作答。在购物留出题上，默认种子允许第二次尝试后，4B 和 8B 的目标偏差都下降。训练编辑器、向编辑器提供试做分数以及把新题混入做题训练，均未表现出跨规模的稳定收益。程序可解与语义正确的区别见论文第 10 节。
+
+---
+
 # LinkTask · WebShop
 
 [研究目标](GOAL.md) · [离线交互报告](results/linktask/index.html) · [主实验报告](results/linktask/main/README.md) · [先导与结论](results/linktask/README.md) · [方法与复现](results/linktask/protocol.md) · [商品核查](results/linktask/inspection.md)

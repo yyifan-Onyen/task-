@@ -36,3 +36,14 @@ bash scripts/lete-complete-table.sh
 ```
 
 四张卡各运行独立进程。训练由本仓库的单卡驱动调用 verl 0.8.0 的 GRPO 组优势、策略损失和优化器。做题训练的在线采样用本仓库原有 Qwen3 推理内核，评测用 vLLM。每次采样后做一轮更新，策略裁剪前的旧概率取更新前的同一模型。适配器存放在 runs/lete/models 下。每轮生成由种子控制，不保证跨 GPU 调度或软件版本逐位相同。
+
+## 论文与审计
+
+[论文](../../paper/LETE.pdf)与[结论](../../docs/experiment/2026-12-30-lete-summary.md)的主表可由 web-results.json、alf-results.json 和 value-results.json 直接查阅。budget.json 记录实际运行和按方法计算的成本。audit.json 汇总完整性检查。重载后编号的差异见[逐卡核验](../../docs/experiment/2026-12-30-lete-recheck.md)。抽样审查由 AI 完成，见 web-review.json、alf-review.json，独立人工复核尚缺。
+
+在有 Noto CJK 字体、Markdown 和 WeasyPrint 的报告环境中，用以下命令重建图表及 PDF。
+
+```bash
+.venv-report/bin/python paper/lete_figures.py
+.venv-report/bin/python paper/lete_render.py
+```

@@ -21,7 +21,7 @@ for i, section in enumerate(source.split("<!-- page -->")):
     pages.append(f'<section class="p{i + 1}">{html}</section>')
 css = (HERE / "paper.css").read_text().replace(
     "LGTE     /     WEBSHOP", "LETE   /   WEBSHOP   +   ALFWORLD"
-).replace("任务演化与成功率预测", "任务演化与难度控制").replace(".p1 h2", ".cover h2") + (
+).replace("任务演化与成功率预测", "任务演化与难度控制") + (
     HERE / "lete.css"
 ).read_text()
 doc = HTML(
