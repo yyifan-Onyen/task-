@@ -1,4 +1,5 @@
 """Typeset the Chinese paper with Markdown, WeasyPrint and Noto CJK."""
+
 import os
 from pathlib import Path
 
@@ -16,8 +17,11 @@ for i, section in enumerate(source.split("<!-- page -->")):
     html = markdown.markdown(section, extensions=["tables", "sane_lists"])
     pages.append(f'<section class="p{i + 1}">{html}</section>')
 css = (HERE / "paper.css").read_text()
-doc = HTML(string=f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+doc = HTML(
+    string=f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <title>用下单前的内部状态预测购物任务难度 · LGTE</title><style>{css}</style></head>
-<body>{''.join(pages)}</body></html>""", base_url=str(HERE)).render()
+<body>{"".join(pages)}</body></html>""",
+    base_url=str(HERE),
+).render()
 doc.write_pdf(HERE / "LGTE.pdf")
 print(f"{len(doc.pages)} pages")
