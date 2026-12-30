@@ -101,6 +101,9 @@ def fit_sources(x, base, edited):
         models[alias] = {}
         for label, scores in [("delta", b[:, None] - y), ("absolute", y)]:
             models[alias][label] = HistGradientBoostingRegressor(**TREE).fit(inputs, scores.ravel())
+        models[alias]["structural"] = HistGradientBoostingRegressor(**TREE).fit(
+            inputs[:, 1:], (b[:, None] - y).ravel()
+        )
     return models
 
 

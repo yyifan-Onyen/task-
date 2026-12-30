@@ -91,3 +91,60 @@ def test_explanatory_rasch_and_target_only():
     assert d[0, 0] < d[-1, -1]
     assert np.all(rasch_predict(d, np.ones_like(d), d) > rasch_predict(d, np.zeros_like(d), d))
     assert np.array_equal(target_only(inp[:0], np.array([]), inp), inp[..., 0])
+
+
+def test_costs_include_repeated_parents_and_separate_expenses():
+    from tgte.tte_select import METHODS, PROBES, cost
+
+    for nt, width in [(40, 20), (20, 10)]:
+        for k in BUDGETS:
+            by_method = {m: cost(m, k, nt, nt, 3 * nt, width, 4) for m in METHODS}
+            total = by_method["tte"]["target"]
+            assert total == 8 * (nt + min(k, nt) + k)
+            assert all(by_method[m]["target"] == total for m in PROBES)
+            assert by_method["random"]["target"] == 0
+            assert by_method["direct"]["source_test"] == nt * width * 8
+            assert by_method["source_mean"]["source_test"] == nt * width * 8 * 4
+            assert by_method["tte"]["source_train"] == nt * 3 * (width + 1) * 8 * 4
+            assert by_method["shared"]["target"] == nt * 8
+            assert by_method["target"]["source_train"] == 0
+            assert all(c["evaluation"] == nt * 8 for c in by_method.values())
+
+
+def test_inductive_selection_ignores_all_test_edit_scores():
+    from tgte.tte_method import fit_sources
+    from tgte.tte_select import PROBES, SourceFit, select_fold
+
+    panel = Panel.open("web")
+    train, _, test = panel.partition(0)
+    pairs = panel.calibration(0)
+    idx = np.unique(np.r_[test, pairs[:, 0]])
+    rng = np.random.default_rng(42)
+    x = rng.normal(size=(200, 20, 3))
+    b = rng.random((6, 200))
+    y = rng.random((6, 200, 20))
+    models = fit_sources(x[train], b[:, train], y[:, train])
+    s = sources("q4", "family")
+    src = [ALIASES.index(a) for a in s]
+    fit = SourceFit.train(s, models, x[train], b[src][:, train], y[src][:, train])
+    args = (
+        panel,
+        0,
+        "q4",
+        fit,
+        x,
+        b[0, idx],
+        b[src][:, test],
+        y[src][:, test],
+        y[0, pairs[:, 0], pairs[:, 1]],
+    )
+    out = select_fold(*args, lambda i, j: y[0, test[i], j])
+    swapped = select_fold(*args, lambda i, j: 1 - y[0, test[i], j])
+    assert out["calibration"] == pairs.tolist()
+    for k in map(str, BUDGETS):
+        a, b = out["budgets"][k], swapped["budgets"][k]
+        assert a["predicted"] == b["predicted"]
+        for m in a["decisions"]:
+            if m not in PROBES:
+                assert a["decisions"][m] == b["decisions"][m]
+    assert out["budgets"]["0"]["decisions"]["tte"] == out["budgets"]["32"]["decisions"]["shared"]

@@ -1,0 +1,127 @@
+{
+  "models": {
+    "q4": {
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "weights_bytes": 8044982000,
+      "sha256": {
+        "model-00001-of-00003.safetensors": "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223",
+        "model-00002-of-00003.safetensors": "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5",
+        "model-00003-of-00003.safetensors": "e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1",
+        "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+        "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "model.safetensors.index.json": "6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2"
+      }
+    },
+    "q8": {
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "weights_bytes": 16381516776,
+      "sha256": {
+        "model-00001-of-00005.safetensors": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+        "model-00002-of-00005.safetensors": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+        "model-00003-of-00005.safetensors": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+        "model-00004-of-00005.safetensors": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+        "model-00005-of-00005.safetensors": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+        "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+        "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+      }
+    },
+    "l3": {
+      "name": "unsloth/Llama-3.2-3B-Instruct",
+      "revision": "006f5dcd1393c3add266de40994ba96225e9689d",
+      "weights_bytes": 6425529048,
+      "sha256": {
+        "model-00001-of-00002.safetensors": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+        "model-00002-of-00002.safetensors": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+        "config.json": "eadff796b79b82cefa0537004668d70a1dd099fd4986b91ef88398ed91b26311",
+        "generation_config.json": "8bab06a398ca622f8b941eb0b5f425d71d007080436cfa4f37d6c03c23b756a9",
+        "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "tokenizer_config.json": "9ddd255c19fe319c8d4e891163540382e9fbda99f394674f2a929efc47d57458",
+        "chat_template.jinja": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4",
+        "model.safetensors.index.json": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c"
+      }
+    },
+    "l8": {
+      "name": "unsloth/Llama-3.1-8B-Instruct",
+      "revision": "4699cc75b550f9c6f3173fb80f4703b62d946aa5",
+      "weights_bytes": 16060556376,
+      "sha256": {
+        "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+        "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+        "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+        "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+        "config.json": "ad98082c6bc4ea7078915219241814762be259de16d6ca5f170ba02820b3928b",
+        "generation_config.json": "6d4f979915331212d7672c68b22a4ddad9e21ed8126cf2bd1ea6b2b88f595c1c",
+        "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "tokenizer_config.json": "671ecdff1a4241f7d3e0ad21d347ada7d90f673810906727c124972e3ce03465",
+        "chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+        "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+      }
+    },
+    "g4": {
+      "name": "unsloth/gemma-3-4b-it",
+      "revision": "bf46152c47f5dd20b896357cb51abc4c03b8ee8c",
+      "weights_bytes": 8600277880,
+      "sha256": {
+        "model-00001-of-00002.safetensors": "eb5fd5e97ddd07b56778733e9653c07312529cb00980a318fc3e1c4e3b5a8f1f",
+        "model-00002-of-00002.safetensors": "fdde0e5aa5ced0fa203b3d50f4ab78168b7e3a3e08c6349f5cc9326666e1bb13",
+        "config.json": "6bed1ab02267c629a6937cf021c0c7bee97b5e2131d5c262e338aeac794db4df",
+        "generation_config.json": "031fdd1faee68cf7e0cafd12203a08f51f86abd82877a401fc8dafad7b2f7b5c",
+        "tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+        "tokenizer_config.json": "8925eabb556c1897ca1bed405f0612e735a56afcd4d77e76eb90fd771e706f9c",
+        "chat_template.jinja": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+        "model.safetensors.index.json": "77f4b67de084c31c7bcd373b039908108eee6c6181607e6d53da730e5f0bc659"
+      }
+    },
+    "g12": {
+      "name": "unsloth/gemma-3-12b-it",
+      "revision": "9478e665381f42974aa06177b019352fb6291876",
+      "weights_bytes": 24374793024,
+      "sha256": {
+        "model-00001-of-00005.safetensors": "4847447e92599833e8dbaa3067cd201c3bb5c052efa91f11ba891e43234f7832",
+        "model-00002-of-00005.safetensors": "891bd54eed03cba9ee1e705533a02a8217fcc29f356e4a1f53e5fd0d178883ad",
+        "model-00003-of-00005.safetensors": "7cee411d9d57324e50ce064a192cc5a858276d508611b12fc599e0c9767112e0",
+        "model-00004-of-00005.safetensors": "8bc75a29a730c9e743cad013feda3b0991a913fafe787c58a1c6e20afad97723",
+        "model-00005-of-00005.safetensors": "ed14bd4908c98fed9f61e8cd410167e0846de9abd78e0452ab092072e5d9252d",
+        "config.json": "8b94af769e10ed3e1ddf9d101db08844bb8f9ac5d60f16c72bb2070ccba941a1",
+        "generation_config.json": "031fdd1faee68cf7e0cafd12203a08f51f86abd82877a401fc8dafad7b2f7b5c",
+        "tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+        "tokenizer_config.json": "8925eabb556c1897ca1bed405f0612e735a56afcd4d77e76eb90fd771e706f9c",
+        "chat_template.jinja": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+        "model.safetensors.index.json": "788cc42a1a92835df62d9a3791f47105f63504c7c404637a73288e9b11bc7b82"
+      }
+    }
+  },
+  "software": {
+    "torch": "2.11.0",
+    "vllm": "0.22.1",
+    "transformers": "5.5.4",
+    "tokenizers": "0.22.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "1.26.4",
+    "huggingface_hub": "1.33.0",
+    "safetensors": "0.8.0"
+  },
+  "settings": {
+    "temperature": 0.9,
+    "top_k": -1,
+    "top_p": 1.0,
+    "stop": [
+      "\n"
+    ],
+    "seed_bits": 60,
+    "context": 16384,
+    "chat_date": "30 Dec 2026",
+    "thinking": false,
+    "version": 1
+  },
+  "web_system": "Buy a product matching the shopping instruction in this simulated store. Reply with exactly one action and no other text. Start by typing search[keywords] with a concise query. The Search field accepts text, so click[Search] has no effect. Use click[button text] on subsequent pages. Copy the code of a product link to open it. Buttons and options are marked on each page. Choose requested options by clicking their values. click[Buy Now] submits the current purchase and ends the session. Finish within the action limit. If unsure whether a product meets a requirement, check Features or Description. When the title provides enough evidence, you can buy directly. Use only buttons shown in the current observation.",
+  "alf_system": "You control a text game. Complete the household task in the room. Reply with exactly one valid command, without a prefix or explanation. Use the exact numbered names from the observations. Command syntax: go to PLACE, open PLACE, close PLACE, take OBJECT from PLACE, put OBJECT in/on PLACE, clean OBJECT with PLACE, heat OBJECT with PLACE, cool OBJECT with PLACE, use OBJECT, examine OBJECT, inventory, look. Write \"in/on\" literally. You can carry one item at a time. Walk to a place before interacting there. A closed container must be opened to look inside. If a command has no effect, try something different. Keep track of what you already checked. Find the item first, take it, then do all requested operations while carrying it before putting it down. For example, to put a clean cup in a cabinet after taking cup 1, use go to sinkbasin 1, clean cup 1 with sinkbasin 1, go to cabinet 1, open cabinet 1 if closed, put cup 1 in/on cabinet 1. Heat in a microwave and cool in a fridge. Send only the next command."
+}
