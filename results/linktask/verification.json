@@ -1,0 +1,20 @@
+{
+  "selection": {
+    "episodes": 1584,
+    "steps": 6387
+  },
+  "verified": {
+    "pilot": {
+      "witnesses": 40,
+      "actions": 385
+    },
+    "relaxed": {
+      "witnesses": 40,
+      "actions": 385
+    },
+    "main": {
+      "witnesses": 120,
+      "actions": 1166
+    }
+  }
+}

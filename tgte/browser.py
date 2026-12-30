@@ -10,7 +10,13 @@ class Browser:
 
     def __enter__(self):
         self.process = subprocess.Popen(
-            ["scripts/env_python.sh", self.env, "-m", "tgte.native", self.env],
+            [
+                "scripts/env_python.sh",
+                "webshop" if self.env == "linktask" else self.env,
+                "-m",
+                "tgte.native",
+                self.env,
+            ],
             cwd=ROOT,
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,

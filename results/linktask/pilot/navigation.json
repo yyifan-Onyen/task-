@@ -1,0 +1,38 @@
+{
+  "8b": {
+    "join": {
+      "sessions": 160,
+      "steps": 1111,
+      "purchases": 304,
+      "success": 133,
+      "incomplete": 8,
+      "repeated_no_effect": 7,
+      "repeated_click_search": 7,
+      "never_bought": 8,
+      "wrong_item": 19
+    },
+    "link": {
+      "sessions": 160,
+      "steps": 1538,
+      "purchases": 256,
+      "over_total": 75,
+      "success": 45,
+      "incomplete": 32,
+      "repeated_no_effect": 32,
+      "repeated_click_search": 32,
+      "never_bought": 32,
+      "wrong_item": 8
+    },
+    "separate": {
+      "sessions": 320,
+      "steps": 984,
+      "purchases": 319,
+      "success": 313,
+      "incomplete": 1,
+      "repeated_no_effect": 1,
+      "repeated_click_search": 1,
+      "never_bought": 1,
+      "wrong_item": 6
+    }
+  }
+}

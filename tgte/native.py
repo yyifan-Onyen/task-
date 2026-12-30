@@ -152,6 +152,10 @@ def serve():
         from tgte.house import Household
 
         kind = Household
+    elif sys.argv[1:] == ["linktask"]:
+        from tgte.linked import LinkedShop
+
+        kind = LinkedShop
     shared = kind.setup()
     instances = {}
     for line in sys.stdin:

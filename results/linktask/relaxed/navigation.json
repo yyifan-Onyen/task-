@@ -1,0 +1,16 @@
+{
+  "8b": {
+    "link": {
+      "sessions": 160,
+      "steps": 1646,
+      "purchases": 244,
+      "success": 62,
+      "incomplete": 38,
+      "repeated_no_effect": 38,
+      "repeated_click_search": 38,
+      "never_bought": 38,
+      "over_total": 57,
+      "wrong_item": 3
+    }
+  }
+}

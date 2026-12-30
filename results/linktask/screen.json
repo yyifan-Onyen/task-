@@ -1,0 +1,28 @@
+{
+  "expanded": {
+    "cost": {
+      "seconds": 80.27914290607441,
+      "episodes": 480,
+      "input_tokens": 2218393,
+      "output_tokens": 17126
+    },
+    "tasks": 60,
+    "eligible": 38,
+    "wins5": 39,
+    "varied": 58,
+    "source_sha256": "f82e871c8470ef60b165432f748eace0344fd75127a9d389a1e953077d267327"
+  },
+  "extra": {
+    "cost": {
+      "seconds": 221.78395132900914,
+      "episodes": 1104,
+      "input_tokens": 4661558,
+      "output_tokens": 35898
+    },
+    "tasks": 138,
+    "eligible": 82,
+    "wins5": 84,
+    "varied": 125,
+    "source_sha256": "ee61a71ad92e70c2f4282e6df2768cbd801912c2692bbb0806db7d56a86ca19d"
+  }
+}

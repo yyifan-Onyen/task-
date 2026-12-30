@@ -1,0 +1,10 @@
+{
+  "candidates": 388,
+  "eligible": 256,
+  "cost": {
+    "seconds": 591.7523129450274,
+    "episodes": 3104,
+    "input_tokens": 13553990,
+    "output_tokens": 101512
+  }
+}

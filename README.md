@@ -1,3 +1,13 @@
+# LinkTask · WebShop
+
+[研究目标](GOAL.md) · [离线交互报告](results/linktask/index.html) · [主实验报告](results/linktask/main/README.md) · [先导与结论](results/linktask/README.md) · [方法与复现](results/linktask/protocol.md) · [商品核查](results/linktask/inspection.md)
+
+**总价收紧后成功率下降，共享预算却比逐件限价容易。** 60 组、4 个固定策略，Loose、Split 和 Link 的组内平均成功率分别为 32.66%、6.72% 和 11.72%。相同总额下，Link 比 Split 高 5.00 个百分点，按组配对的 95% 区间为 [1.51, 8.59]。本轮没有支持“共享预算带来额外统筹难度”的假设。17 组 Link 在四个模型上全部零分。最低价路径中有 25 组商品标题存在语义疑点，剔除后的估计见[敏感性分析](results/linktask/main/sensitivity.json)。
+
+主实验用四张 A100 40 GB 完成 11,520 次作答。全部 155,483 个动作经模拟器回放一致。运行入口为 `bash scripts/linktask.sh`。原始轨迹保存在本机 `runs/linktask/`。
+
+---
+
 # TGTE 实验记录
 
 ## WebShop 扩展实验 · 60 道独立原题

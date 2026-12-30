@@ -1,0 +1,2452 @@
+{
+  "costs": {
+    "4b": {
+      "seconds": 1244.679173236771,
+      "input_tokens": 79032037,
+      "output_tokens": 295680,
+      "episodes": 1912,
+      "steps": 43450
+    },
+    "8b-lora": {
+      "seconds": 959.8322317610728,
+      "input_tokens": 31360617,
+      "output_tokens": 142100,
+      "episodes": 1912,
+      "steps": 21647
+    },
+    "32b": {
+      "seconds": 4491.948093496729,
+      "input_tokens": 68418906,
+      "output_tokens": 205444,
+      "episodes": 1912,
+      "steps": 24970
+    },
+    "granite": {
+      "seconds": 2550.1852601320134,
+      "input_tokens": 87999744,
+      "output_tokens": 1521927,
+      "episodes": 1912,
+      "steps": 38380
+    }
+  },
+  "estimates": {
+    "link-relaxed": {
+      "groups": 60,
+      "left": 0.1171875,
+      "right": 0.15625,
+      "delta": {
+        "estimate": -0.0390625,
+        "ci95": [
+          -0.06510416666666667,
+          -0.016666666666666666
+        ]
+      },
+      "by_model": {
+        "4b": {
+          "estimate": -0.016666666666666666,
+          "ci95": [
+            -0.029166666666666667,
+            -0.00625
+          ]
+        },
+        "8b-lora": {
+          "estimate": -0.05625,
+          "ci95": [
+            -0.10416666666666667,
+            -0.014583333333333334
+          ]
+        },
+        "32b": {
+          "estimate": -0.0625,
+          "ci95": [
+            -0.12083333333333333,
+            -0.010416666666666666
+          ]
+        },
+        "granite": {
+          "estimate": -0.020833333333333332,
+          "ci95": [
+            -0.05416666666666667,
+            0.008333333333333333
+          ]
+        }
+      }
+    },
+    "link-half": {
+      "groups": 60,
+      "left": 0.1171875,
+      "right": 0.08802083333333334,
+      "delta": {
+        "estimate": 0.029166666666666667,
+        "ci95": [
+          -0.0026041666666666665,
+          0.0609375
+        ]
+      },
+      "by_model": {
+        "4b": {
+          "estimate": -0.0020833333333333333,
+          "ci95": [
+            -0.008333333333333333,
+            0.004166666666666667
+          ]
+        },
+        "8b-lora": {
+          "estimate": 0.05416666666666667,
+          "ci95": [
+            -0.03958333333333333,
+            0.14791666666666667
+          ]
+        },
+        "32b": {
+          "estimate": 0.0375,
+          "ci95": [
+            -0.00625,
+            0.08333333333333333
+          ]
+        },
+        "granite": {
+          "estimate": 0.027083333333333334,
+          "ci95": [
+            0.0,
+            0.05625
+          ]
+        }
+      }
+    },
+    "link-tight": {
+      "groups": 60,
+      "left": 0.1171875,
+      "right": 0.040625,
+      "delta": {
+        "estimate": 0.0765625,
+        "ci95": [
+          0.04635416666666667,
+          0.10885416666666667
+        ]
+      },
+      "by_model": {
+        "4b": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.00625,
+            0.00625
+          ]
+        },
+        "8b-lora": {
+          "estimate": 0.15416666666666667,
+          "ci95": [
+            0.05625,
+            0.25833333333333336
+          ]
+        },
+        "32b": {
+          "estimate": 0.11458333333333333,
+          "ci95": [
+            0.06458333333333334,
+            0.16875
+          ]
+        },
+        "granite": {
+          "estimate": 0.0375,
+          "ci95": [
+            0.010416666666666666,
+            0.06666666666666667
+          ]
+        }
+      }
+    },
+    "link-catalog": {
+      "groups": 42,
+      "left": 0.14360119047619047,
+      "right": 0.11235119047619048,
+      "delta": {
+        "estimate": 0.03125,
+        "ci95": [
+          -0.001488095238095238,
+          0.06696428571428571
+        ]
+      },
+      "by_model": {
+        "4b": {
+          "estimate": -0.008928571428571428,
+          "ci95": [
+            -0.020833333333333332,
+            0.0
+          ]
+        },
+        "8b-lora": {
+          "estimate": 0.08630952380952381,
+          "ci95": [
+            -0.020833333333333332,
+            0.19940476190476192
+          ]
+        },
+        "32b": {
+          "estimate": 0.03869047619047619,
+          "ci95": [
+            -0.005952380952380952,
+            0.08630952380952381
+          ]
+        },
+        "granite": {
+          "estimate": 0.008928571428571428,
+          "ci95": [
+            -0.023809523809523808,
+            0.047619047619047616
+          ]
+        }
+      }
+    },
+    "link-cheaper": {
+      "groups": 17,
+      "left": 0.1875,
+      "right": 0.13786764705882354,
+      "delta": {
+        "estimate": 0.04963235294117647,
+        "ci95": [
+          -0.04963235294117647,
+          0.15073529411764705
+        ]
+      },
+      "by_model": {
+        "4b": {
+          "estimate": -0.007352941176470588,
+          "ci95": [
+            -0.022058823529411766,
+            0.0
+          ]
+        },
+        "8b-lora": {
+          "estimate": 0.125,
+          "ci95": [
+            -0.18382352941176472,
+            0.41930147058823264
+          ]
+        },
+        "32b": {
+          "estimate": 0.051470588235294115,
+          "ci95": [
+            -0.125,
+            0.20588235294117646
+          ]
+        },
+        "granite": {
+          "estimate": 0.029411764705882353,
+          "ci95": [
+            -0.022058823529411766,
+            0.08823529411764706
+          ]
+        }
+      }
+    },
+    "join-cheaper": {
+      "groups": 17,
+      "left": 0.3897058823529412,
+      "right": 0.13786764705882354,
+      "delta": {
+        "estimate": 0.25183823529411764,
+        "ci95": [
+          0.13786764705882354,
+          0.36213235294117646
+        ]
+      },
+      "by_model": {
+        "4b": {
+          "estimate": 0.014705882352941176,
+          "ci95": [
+            -0.014705882352941176,
+            0.051470588235294115
+          ]
+        },
+        "8b-lora": {
+          "estimate": 0.3088235294117647,
+          "ci95": [
+            0.03676470588235294,
+            0.5661764705882353
+          ]
+        },
+        "32b": {
+          "estimate": 0.36764705882352944,
+          "ci95": [
+            0.20588235294117646,
+            0.5294117647058824
+          ]
+        },
+        "granite": {
+          "estimate": 0.3161764705882353,
+          "ci95": [
+            0.19852941176470587,
+            0.4411764705882353
+          ]
+        }
+      }
+    }
+  },
+  "by_group": {
+    "4b": {
+      "2354+10914": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "8256+7251": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "9592+2784": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11098+7503": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "11957+10856": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2926+8986": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125,
+        "cheaper": 0.0
+      },
+      "9548+4548": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11217+2437": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "5786+6776": {
+        "relaxed": 0.125,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.125,
+        "catalog": 0.125
+      },
+      "6550+10377": {
+        "relaxed": 0.0,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5478+4196": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11466+7238": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11025+10784": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1773+8664": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4466+5890": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "4563+6740": {
+        "relaxed": 0.25,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4102+8928": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11907+4221": {
+        "relaxed": 0.125,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.125,
+        "cheaper": 0.0
+      },
+      "8938+8517": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7802+5870": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "10757+3040": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5677+9323": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "3530+2642": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "10214+10095": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "3571+5586": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1318+3419": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "12081+4212": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "2481+2925": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1133+9070": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2641+11362": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7355+2697": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "1682+1002": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1793+2493": {
+        "relaxed": 0.125,
+        "loose": 0.375,
+        "link": 0.125,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125,
+        "cheaper": 0.125
+      },
+      "5752+7651": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "8121+6410": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11271+2204": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9517+731": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11881+6662": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9129+2658": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7414+1097": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "8307+1155": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11997+6114": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.125
+      },
+      "1733+12026": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11180+6619": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "9660+3475": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "3097+1072": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2418+1289": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "7259+11575": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1868+1307": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1598+3190": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "10589+7187": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "6293+2429": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7673+4157": {
+        "relaxed": 0.0,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1610+3739": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "3969+4866": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "3410+681": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2775+8345": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11899+4250": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11832+10234": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7390+5986": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      }
+    },
+    "8b-lora": {
+      "2354+10914": {
+        "relaxed": 1.0,
+        "loose": 0.875,
+        "link": 0.875,
+        "join": 1.0,
+        "half": 1.0,
+        "tight": 0.0,
+        "catalog": 1.0
+      },
+      "8256+7251": {
+        "relaxed": 0.875,
+        "loose": 0.375,
+        "link": 0.125,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.875
+      },
+      "9592+2784": {
+        "relaxed": 0.5,
+        "loose": 0.25,
+        "link": 0.5,
+        "join": 1.0,
+        "half": 0.5,
+        "tight": 0.5,
+        "catalog": 0.375
+      },
+      "11098+7503": {
+        "relaxed": 0.25,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "11957+10856": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.125,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2926+8986": {
+        "relaxed": 1.0,
+        "loose": 0.5,
+        "link": 1.0,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.875,
+        "cheaper": 0.0
+      },
+      "9548+4548": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.75,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11217+2437": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "5786+6776": {
+        "relaxed": 0.5,
+        "loose": 0.625,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.75,
+        "tight": 0.75,
+        "catalog": 0.5
+      },
+      "6550+10377": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5478+4196": {
+        "relaxed": 0.5,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11466+7238": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11025+10784": {
+        "relaxed": 0.0,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.875,
+        "tight": 0.75,
+        "catalog": 0.0
+      },
+      "1773+8664": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4466+5890": {
+        "relaxed": 1.0,
+        "loose": 1.0,
+        "link": 0.875,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "4563+6740": {
+        "relaxed": 0.125,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4102+8928": {
+        "relaxed": 0.0,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11907+4221": {
+        "relaxed": 1.0,
+        "loose": 1.0,
+        "link": 0.875,
+        "join": 0.875,
+        "half": 0.875,
+        "tight": 0.0,
+        "catalog": 1.0,
+        "cheaper": 0.25
+      },
+      "8938+8517": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7802+5870": {
+        "relaxed": 0.75,
+        "loose": 0.875,
+        "link": 0.875,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "10757+3040": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5677+9323": {
+        "relaxed": 0.125,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.125
+      },
+      "3530+2642": {
+        "relaxed": 1.0,
+        "loose": 1.0,
+        "link": 0.875,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.625,
+        "catalog": 0.75
+      },
+      "10214+10095": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "3571+5586": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 0.75,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1318+3419": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 1.0,
+        "tight": 0.0,
+        "catalog": 1.0,
+        "cheaper": 1.0
+      },
+      "12081+4212": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "2481+2925": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1133+9070": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2641+11362": {
+        "relaxed": 0.0,
+        "loose": 0.5,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7355+2697": {
+        "relaxed": 1.0,
+        "loose": 0.125,
+        "link": 0.875,
+        "join": 0.25,
+        "half": 0.625,
+        "tight": 0.125,
+        "catalog": 0.125,
+        "cheaper": 0.625
+      },
+      "1682+1002": {
+        "relaxed": 0.0,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1793+2493": {
+        "relaxed": 1.0,
+        "loose": 1.0,
+        "link": 0.875,
+        "join": 0.625,
+        "half": 0.5,
+        "tight": 1.0,
+        "catalog": 1.0,
+        "cheaper": 0.0
+      },
+      "5752+7651": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 1.0
+      },
+      "8121+6410": {
+        "relaxed": 0.0,
+        "loose": 0.75,
+        "link": 0.125,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11271+2204": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9517+731": {
+        "relaxed": 0.875,
+        "loose": 1.0,
+        "link": 1.0,
+        "join": 1.0,
+        "half": 1.0,
+        "tight": 0.0,
+        "catalog": 1.0
+      },
+      "11881+6662": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9129+2658": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.75,
+        "tight": 0.25
+      },
+      "7414+1097": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "8307+1155": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11997+6114": {
+        "relaxed": 0.75,
+        "loose": 0.875,
+        "link": 0.625,
+        "join": 0.0,
+        "half": 0.875,
+        "tight": 0.625,
+        "catalog": 0.5,
+        "cheaper": 0.125
+      },
+      "1733+12026": {
+        "relaxed": 1.0,
+        "loose": 1.0,
+        "link": 1.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11180+6619": {
+        "relaxed": 0.875,
+        "loose": 0.875,
+        "link": 0.875,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 1.0
+      },
+      "9660+3475": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "3097+1072": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.25,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2418+1289": {
+        "relaxed": 0.0,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.375
+      },
+      "7259+11575": {
+        "relaxed": 0.5,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1868+1307": {
+        "relaxed": 0.125,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1598+3190": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "10589+7187": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "6293+2429": {
+        "relaxed": 0.25,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7673+4157": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1610+3739": {
+        "relaxed": 0.875,
+        "loose": 0.875,
+        "link": 0.625,
+        "join": 1.0,
+        "half": 0.5,
+        "tight": 0.5,
+        "catalog": 0.375
+      },
+      "3969+4866": {
+        "relaxed": 0.75,
+        "loose": 1.0,
+        "link": 1.0,
+        "join": 0.625,
+        "half": 0.875,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.5
+      },
+      "3410+681": {
+        "relaxed": 0.0,
+        "loose": 0.5,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2775+8345": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11899+4250": {
+        "relaxed": 0.375,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.25
+      },
+      "11832+10234": {
+        "relaxed": 0.75,
+        "loose": 1.0,
+        "link": 1.0,
+        "join": 0.875,
+        "half": 0.875,
+        "tight": 0.0
+      },
+      "7390+5986": {
+        "relaxed": 0.0,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      }
+    },
+    "32b": {
+      "2354+10914": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.125,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "8256+7251": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "9592+2784": {
+        "relaxed": 0.875,
+        "loose": 1.0,
+        "link": 1.0,
+        "join": 1.0,
+        "half": 1.0,
+        "tight": 1.0,
+        "catalog": 0.875
+      },
+      "11098+7503": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.125,
+        "join": 0.0,
+        "half": 0.125,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "11957+10856": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2926+8986": {
+        "relaxed": 0.375,
+        "loose": 0.375,
+        "link": 0.375,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.75,
+        "catalog": 0.5,
+        "cheaper": 0.25
+      },
+      "9548+4548": {
+        "relaxed": 0.0,
+        "loose": 0.75,
+        "link": 0.125,
+        "join": 0.5,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11217+2437": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.25,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "5786+6776": {
+        "relaxed": 0.25,
+        "loose": 0.625,
+        "link": 0.625,
+        "join": 0.625,
+        "half": 0.875,
+        "tight": 0.125,
+        "catalog": 0.625
+      },
+      "6550+10377": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.125,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5478+4196": {
+        "relaxed": 0.875,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11466+7238": {
+        "relaxed": 0.375,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 0.75,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "11025+10784": {
+        "relaxed": 0.375,
+        "loose": 1.0,
+        "link": 0.25,
+        "join": 0.75,
+        "half": 0.375,
+        "tight": 0.375,
+        "catalog": 0.25
+      },
+      "1773+8664": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4466+5890": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "4563+6740": {
+        "relaxed": 0.75,
+        "loose": 0.75,
+        "link": 0.625,
+        "join": 1.0,
+        "half": 0.625,
+        "tight": 0.0,
+        "catalog": 0.375
+      },
+      "4102+8928": {
+        "relaxed": 0.125,
+        "loose": 0.625,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11907+4221": {
+        "relaxed": 1.0,
+        "loose": 1.0,
+        "link": 0.875,
+        "join": 1.0,
+        "half": 0.75,
+        "tight": 0.0,
+        "catalog": 0.875,
+        "cheaper": 0.375
+      },
+      "8938+8517": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7802+5870": {
+        "relaxed": 0.75,
+        "loose": 1.0,
+        "link": 0.5,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "10757+3040": {
+        "relaxed": 0.0,
+        "loose": 0.625,
+        "link": 0.0,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5677+9323": {
+        "relaxed": 0.625,
+        "loose": 0.875,
+        "link": 0.125,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.375,
+        "cheaper": 0.25
+      },
+      "3530+2642": {
+        "relaxed": 0.375,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "10214+10095": {
+        "relaxed": 0.0,
+        "loose": 0.625,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "3571+5586": {
+        "relaxed": 0.0,
+        "loose": 0.625,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.125,
+        "tight": 0.0
+      },
+      "1318+3419": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.125,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "12081+4212": {
+        "relaxed": 0.25,
+        "loose": 0.375,
+        "link": 0.125,
+        "join": 0.375,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.25,
+        "cheaper": 0.0
+      },
+      "2481+2925": {
+        "relaxed": 0.875,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1133+9070": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.125,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2641+11362": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7355+2697": {
+        "relaxed": 0.625,
+        "loose": 1.0,
+        "link": 0.5,
+        "join": 0.875,
+        "half": 0.75,
+        "tight": 0.0,
+        "catalog": 0.25,
+        "cheaper": 0.625
+      },
+      "1682+1002": {
+        "relaxed": 0.0,
+        "loose": 0.875,
+        "link": 0.0,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1793+2493": {
+        "relaxed": 0.75,
+        "loose": 0.875,
+        "link": 0.5,
+        "join": 0.75,
+        "half": 0.0,
+        "tight": 0.25,
+        "catalog": 0.375,
+        "cheaper": 0.0
+      },
+      "5752+7651": {
+        "relaxed": 0.0,
+        "loose": 0.875,
+        "link": 0.375,
+        "join": 0.625,
+        "half": 0.125,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "8121+6410": {
+        "relaxed": 0.125,
+        "loose": 0.875,
+        "link": 0.125,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "11271+2204": {
+        "relaxed": 0.5,
+        "loose": 0.5,
+        "link": 0.375,
+        "join": 0.25,
+        "half": 0.375,
+        "tight": 0.25,
+        "catalog": 0.125
+      },
+      "9517+731": {
+        "relaxed": 0.625,
+        "loose": 1.0,
+        "link": 0.5,
+        "join": 1.0,
+        "half": 0.625,
+        "tight": 0.0,
+        "catalog": 0.5
+      },
+      "11881+6662": {
+        "relaxed": 0.125,
+        "loose": 0.875,
+        "link": 0.125,
+        "join": 0.875,
+        "half": 0.375,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9129+2658": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7414+1097": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "8307+1155": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11997+6114": {
+        "relaxed": 0.25,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125,
+        "cheaper": 0.0
+      },
+      "1733+12026": {
+        "relaxed": 0.125,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11180+6619": {
+        "relaxed": 0.25,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 1.0
+      },
+      "9660+3475": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.125
+      },
+      "3097+1072": {
+        "relaxed": 0.625,
+        "loose": 0.875,
+        "link": 0.625,
+        "join": 1.0,
+        "half": 0.125,
+        "tight": 0.25,
+        "catalog": 0.125
+      },
+      "2418+1289": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.125,
+        "join": 0.75,
+        "half": 0.125,
+        "tight": 0.0,
+        "cheaper": 0.25
+      },
+      "7259+11575": {
+        "relaxed": 0.375,
+        "loose": 0.75,
+        "link": 0.25,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1868+1307": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.5,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1598+3190": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "10589+7187": {
+        "relaxed": 0.375,
+        "loose": 0.125,
+        "link": 0.125,
+        "join": 0.25,
+        "half": 0.5,
+        "tight": 0.125,
+        "catalog": 0.25
+      },
+      "6293+2429": {
+        "relaxed": 0.125,
+        "loose": 1.0,
+        "link": 0.125,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7673+4157": {
+        "relaxed": 0.25,
+        "loose": 0.75,
+        "link": 0.375,
+        "join": 0.875,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.375
+      },
+      "1610+3739": {
+        "relaxed": 0.125,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.375,
+        "tight": 0.0,
+        "catalog": 0.25
+      },
+      "3969+4866": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "3410+681": {
+        "relaxed": 0.25,
+        "loose": 0.5,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2775+8345": {
+        "relaxed": 0.25,
+        "loose": 0.5,
+        "link": 0.375,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.375
+      },
+      "11899+4250": {
+        "relaxed": 0.0,
+        "loose": 0.75,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11832+10234": {
+        "relaxed": 0.0,
+        "loose": 1.0,
+        "link": 0.0,
+        "join": 1.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7390+5986": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      }
+    },
+    "granite": {
+      "2354+10914": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "8256+7251": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "9592+2784": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.25,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.25
+      },
+      "11098+7503": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "11957+10856": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2926+8986": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "9548+4548": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11217+2437": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "5786+6776": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.375,
+        "tight": 0.125,
+        "catalog": 0.125
+      },
+      "6550+10377": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5478+4196": {
+        "relaxed": 0.625,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.5,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11466+7238": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.5,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11025+10784": {
+        "relaxed": 0.125,
+        "loose": 0.125,
+        "link": 0.25,
+        "join": 0.375,
+        "half": 0.375,
+        "tight": 0.125,
+        "catalog": 0.25
+      },
+      "1773+8664": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4466+5890": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "4563+6740": {
+        "relaxed": 0.5,
+        "loose": 0.375,
+        "link": 0.25,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "4102+8928": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "11907+4221": {
+        "relaxed": 0.25,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.125
+      },
+      "8938+8517": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "7802+5870": {
+        "relaxed": 0.625,
+        "loose": 0.75,
+        "link": 0.25,
+        "join": 0.875,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "10757+3040": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "5677+9323": {
+        "relaxed": 0.0,
+        "loose": 0.375,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "3530+2642": {
+        "relaxed": 0.375,
+        "loose": 0.5,
+        "link": 0.5,
+        "join": 0.5,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "10214+10095": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "3571+5586": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1318+3419": {
+        "relaxed": 0.25,
+        "loose": 0.0,
+        "link": 0.125,
+        "join": 0.0,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "12081+4212": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.5,
+        "half": 0.0,
+        "tight": 0.25,
+        "catalog": 0.25,
+        "cheaper": 0.0
+      },
+      "2481+2925": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1133+9070": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2641+11362": {
+        "relaxed": 0.25,
+        "loose": 0.375,
+        "link": 0.5,
+        "join": 0.5,
+        "half": 0.125,
+        "tight": 0.125
+      },
+      "7355+2697": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.125
+      },
+      "1682+1002": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1793+2493": {
+        "relaxed": 0.25,
+        "loose": 0.75,
+        "link": 0.25,
+        "join": 0.625,
+        "half": 0.0,
+        "tight": 0.25,
+        "catalog": 0.25,
+        "cheaper": 0.0
+      },
+      "5752+7651": {
+        "relaxed": 0.0,
+        "loose": 0.5,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "8121+6410": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "11271+2204": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9517+731": {
+        "relaxed": 0.125,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11881+6662": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "9129+2658": {
+        "relaxed": 0.25,
+        "loose": 0.25,
+        "link": 0.25,
+        "join": 0.0,
+        "half": 0.25,
+        "tight": 0.125
+      },
+      "7414+1097": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.125,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.25
+      },
+      "8307+1155": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11997+6114": {
+        "relaxed": 0.25,
+        "loose": 0.125,
+        "link": 0.25,
+        "join": 0.5,
+        "half": 0.25,
+        "tight": 0.25,
+        "catalog": 0.25,
+        "cheaper": 0.0
+      },
+      "1733+12026": {
+        "relaxed": 0.125,
+        "loose": 0.25,
+        "link": 0.125,
+        "join": 0.625,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "11180+6619": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "9660+3475": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.0
+      },
+      "3097+1072": {
+        "relaxed": 0.125,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2418+1289": {
+        "relaxed": 0.0,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.375,
+        "half": 0.0,
+        "tight": 0.0,
+        "cheaper": 0.125
+      },
+      "7259+11575": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "1868+1307": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1598+3190": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "10589+7187": {
+        "relaxed": 0.25,
+        "loose": 0.25,
+        "link": 0.125,
+        "join": 0.375,
+        "half": 0.125,
+        "tight": 0.0,
+        "catalog": 0.125
+      },
+      "6293+2429": {
+        "relaxed": 0.125,
+        "loose": 0.125,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.25
+      },
+      "7673+4157": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "1610+3739": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.125,
+        "tight": 0.125,
+        "catalog": 0.0
+      },
+      "3969+4866": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0,
+        "cheaper": 0.0
+      },
+      "3410+681": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.0,
+        "join": 0.0,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "2775+8345": {
+        "relaxed": 0.0,
+        "loose": 0.0,
+        "link": 0.125,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11899+4250": {
+        "relaxed": 0.125,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.125,
+        "half": 0.0,
+        "tight": 0.0,
+        "catalog": 0.0
+      },
+      "11832+10234": {
+        "relaxed": 0.125,
+        "loose": 0.25,
+        "link": 0.25,
+        "join": 0.25,
+        "half": 0.0,
+        "tight": 0.0
+      },
+      "7390+5986": {
+        "relaxed": 0.0,
+        "loose": 0.25,
+        "link": 0.0,
+        "join": 0.5,
+        "half": 0.0,
+        "tight": 0.0
+      }
+    }
+  }
+}

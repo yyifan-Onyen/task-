@@ -1,0 +1,123 @@
+{
+  "name": "pilot",
+  "groups": 20,
+  "level": "1/4",
+  "models": {
+    "8b": {
+      "model": {
+        "policy": "8b",
+        "name": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "cost": {
+        "seconds": 112.11728480289457,
+        "input_tokens": 4683775,
+        "output_tokens": 27435,
+        "episodes": 640,
+        "steps": 3633
+      },
+      "outcomes": {
+        "separate_items": {
+          "success": 313,
+          "wrong_item": 6,
+          "incomplete": 1
+        },
+        "join": {
+          "success": 133,
+          "incomplete": 8,
+          "wrong_item": 19
+        },
+        "link": {
+          "over_total": 75,
+          "success": 45,
+          "incomplete": 32,
+          "wrong_item": 8
+        }
+      },
+      "rates": {
+        "join": 0.83125,
+        "link": 0.28125,
+        "separate": 0.95625
+      },
+      "difficulty": {
+        "join": {
+          "zero": 2,
+          "partial": 2,
+          "perfect": 16
+        },
+        "link": {
+          "zero": 12,
+          "partial": 5,
+          "perfect": 3
+        }
+      },
+      "differences": {
+        "separate-join": {
+          "estimate": 0.125,
+          "ci95": [
+            -0.0375,
+            0.30625
+          ]
+        },
+        "join-link": {
+          "estimate": 0.55,
+          "ci95": [
+            0.35625,
+            0.73125
+          ]
+        },
+        "join-link-zero-adjusted": {
+          "estimate": 0.11875,
+          "ci95": [
+            0.025,
+            0.2375
+          ]
+        }
+      }
+    }
+  },
+  "controls_from": null,
+  "all_zero": [
+    "8256+7251",
+    "11098+7503",
+    "11957+10856",
+    "9548+4548",
+    "11217+2437",
+    "6550+10377",
+    "5478+4196",
+    "11466+7238",
+    "11025+10784",
+    "1773+8664",
+    "4102+8928",
+    "8938+8517"
+  ],
+  "mean_rates": {
+    "join": 0.83125,
+    "link": 0.28125,
+    "separate": 0.95625
+  },
+  "mean_differences": {
+    "separate-join": {
+      "estimate": 0.125,
+      "ci95": [
+        -0.0375,
+        0.30625
+      ]
+    },
+    "join-link": {
+      "estimate": 0.55,
+      "ci95": [
+        0.35625,
+        0.73125
+      ]
+    },
+    "join-link-zero-adjusted": {
+      "estimate": 0.11875,
+      "ci95": [
+        0.025,
+        0.2375
+      ]
+    }
+  },
+  "decision": "loosen"
+}

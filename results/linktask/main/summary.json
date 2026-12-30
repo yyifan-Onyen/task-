@@ -1,0 +1,579 @@
+{
+  "name": "main",
+  "groups": 60,
+  "level": "1/4",
+  "models": {
+    "4b": {
+      "model": {
+        "policy": "4b",
+        "name": "Qwen/Qwen3-4B",
+        "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+      },
+      "cost": {
+        "seconds": 1590.5274641048745,
+        "input_tokens": 92352273,
+        "output_tokens": 380584,
+        "episodes": 2880,
+        "steps": 53921
+      },
+      "outcomes": {
+        "separate_items": {
+          "incomplete": 750,
+          "success": 163,
+          "wrong_item": 47
+        },
+        "join": {
+          "incomplete": 450,
+          "success": 17,
+          "wrong_item": 13
+        },
+        "loose": {
+          "incomplete": 426,
+          "wrong_item": 20,
+          "success": 34
+        },
+        "split": {
+          "incomplete": 453,
+          "over_item_cap": 22,
+          "wrong_item": 2,
+          "success": 3
+        },
+        "link": {
+          "incomplete": 444,
+          "over_total": 18,
+          "wrong_item": 17,
+          "success": 1
+        }
+      },
+      "rates": {
+        "join": 0.035416666666666666,
+        "loose": 0.07083333333333333,
+        "split": 0.00625,
+        "link": 0.0020833333333333333,
+        "separate": 0.018489583333333334
+      },
+      "difficulty": {
+        "join": {
+          "zero": 53,
+          "partial": 7,
+          "perfect": 0
+        },
+        "loose": {
+          "zero": 47,
+          "partial": 13,
+          "perfect": 0
+        },
+        "split": {
+          "zero": 59,
+          "partial": 1,
+          "perfect": 0
+        },
+        "link": {
+          "zero": 59,
+          "partial": 1,
+          "perfect": 0
+        }
+      },
+      "differences": {
+        "separate-join": {
+          "estimate": -0.016927083333333332,
+          "ci95": [
+            -0.05416666666666667,
+            0.02031901041666657
+          ]
+        },
+        "join-link": {
+          "estimate": 0.03333333333333333,
+          "ci95": [
+            0.010416666666666666,
+            0.0625
+          ]
+        },
+        "join-link-zero-adjusted": {
+          "estimate": 0.025,
+          "ci95": [
+            0.004166666666666667,
+            0.052135416666665914
+          ]
+        },
+        "loose-link": {
+          "estimate": 0.06875,
+          "ci95": [
+            0.03125,
+            0.1125
+          ]
+        },
+        "loose-link-zero-adjusted": {
+          "estimate": 0.05416666666666667,
+          "ci95": [
+            0.01875,
+            0.09791666666666667
+          ]
+        },
+        "split-link": {
+          "estimate": 0.004166666666666667,
+          "ci95": [
+            -0.00625,
+            0.01875
+          ]
+        },
+        "split-link-zero-adjusted": {
+          "estimate": 0.004166666666666667,
+          "ci95": [
+            -0.00625,
+            0.01875
+          ]
+        }
+      }
+    },
+    "8b-lora": {
+      "model": {
+        "policy": "8b-lora",
+        "name": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "adapter_seed": 20261228,
+        "adapter_sha256": "75a136095b1e06cb0022a5e7f9e9c0f7c0b96d2115e835adf83e32c546e497f6"
+      },
+      "cost": {
+        "seconds": 1147.046198344091,
+        "input_tokens": 36290828,
+        "output_tokens": 173759,
+        "episodes": 2880,
+        "steps": 25344
+      },
+      "outcomes": {
+        "separate_items": {
+          "success": 887,
+          "wrong_item": 68,
+          "incomplete": 5
+        },
+        "join": {
+          "success": 366,
+          "incomplete": 29,
+          "wrong_item": 85
+        },
+        "loose": {
+          "success": 252,
+          "wrong_item": 76,
+          "incomplete": 152
+        },
+        "split": {
+          "incomplete": 175,
+          "success": 42,
+          "over_item_cap": 206,
+          "wrong_item": 57
+        },
+        "link": {
+          "success": 115,
+          "incomplete": 142,
+          "wrong_item": 39,
+          "over_total": 184
+        }
+      },
+      "rates": {
+        "join": 0.7625,
+        "loose": 0.525,
+        "split": 0.0875,
+        "link": 0.23958333333333334,
+        "separate": 0.8489583333333334
+      },
+      "difficulty": {
+        "join": {
+          "zero": 9,
+          "partial": 15,
+          "perfect": 36
+        },
+        "loose": {
+          "zero": 13,
+          "partial": 33,
+          "perfect": 14
+        },
+        "split": {
+          "zero": 52,
+          "partial": 7,
+          "perfect": 1
+        },
+        "link": {
+          "zero": 40,
+          "partial": 15,
+          "perfect": 5
+        }
+      },
+      "differences": {
+        "separate-join": {
+          "estimate": 0.08645833333333333,
+          "ci95": [
+            -0.0171875,
+            0.19635416666666666
+          ]
+        },
+        "join-link": {
+          "estimate": 0.5229166666666667,
+          "ci95": [
+            0.39375,
+            0.65
+          ]
+        },
+        "join-link-zero-adjusted": {
+          "estimate": 0.3104166666666667,
+          "ci95": [
+            0.1875,
+            0.4354166666666667
+          ]
+        },
+        "loose-link": {
+          "estimate": 0.28541666666666665,
+          "ci95": [
+            0.17916666666666667,
+            0.39166666666666666
+          ]
+        },
+        "loose-link-zero-adjusted": {
+          "estimate": 0.15,
+          "ci95": [
+            0.06458333333333334,
+            0.23958333333333334
+          ]
+        },
+        "split-link": {
+          "estimate": -0.15208333333333332,
+          "ci95": [
+            -0.24166666666666667,
+            -0.06875
+          ]
+        },
+        "split-link-zero-adjusted": {
+          "estimate": -0.15208333333333332,
+          "ci95": [
+            -0.24166666666666667,
+            -0.06875
+          ]
+        }
+      }
+    },
+    "32b": {
+      "model": {
+        "policy": "32b",
+        "name": "Qwen/Qwen3-32B-AWQ",
+        "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8"
+      },
+      "cost": {
+        "seconds": 5419.975982860895,
+        "input_tokens": 79225514,
+        "output_tokens": 270306,
+        "episodes": 2880,
+        "steps": 31785
+      },
+      "outcomes": {
+        "separate_items": {
+          "incomplete": 86,
+          "success": 701,
+          "wrong_item": 173
+        },
+        "join": {
+          "wrong_item": 154,
+          "incomplete": 53,
+          "success": 273
+        },
+        "loose": {
+          "wrong_item": 160,
+          "incomplete": 45,
+          "success": 275
+        },
+        "split": {
+          "incomplete": 136,
+          "over_item_cap": 153,
+          "success": 68,
+          "wrong_item": 123
+        },
+        "link": {
+          "incomplete": 53,
+          "over_total": 221,
+          "success": 80,
+          "wrong_item": 126
+        }
+      },
+      "rates": {
+        "join": 0.56875,
+        "loose": 0.5729166666666666,
+        "split": 0.14166666666666666,
+        "link": 0.16666666666666666,
+        "separate": 0.5494791666666666
+      },
+      "difficulty": {
+        "join": {
+          "zero": 9,
+          "partial": 35,
+          "perfect": 16
+        },
+        "loose": {
+          "zero": 9,
+          "partial": 36,
+          "perfect": 15
+        },
+        "split": {
+          "zero": 39,
+          "partial": 19,
+          "perfect": 2
+        },
+        "link": {
+          "zero": 30,
+          "partial": 29,
+          "perfect": 1
+        }
+      },
+      "differences": {
+        "separate-join": {
+          "estimate": -0.019270833333333334,
+          "ci95": [
+            -0.09635416666666667,
+            0.053385416666666664
+          ]
+        },
+        "join-link": {
+          "estimate": 0.40208333333333335,
+          "ci95": [
+            0.3124479166666667,
+            0.49583333333333335
+          ]
+        },
+        "join-link-zero-adjusted": {
+          "estimate": 0.25833333333333336,
+          "ci95": [
+            0.17291666666666666,
+            0.35
+          ]
+        },
+        "loose-link": {
+          "estimate": 0.40625,
+          "ci95": [
+            0.3145833333333333,
+            0.4979166666666667
+          ]
+        },
+        "loose-link-zero-adjusted": {
+          "estimate": 0.26666666666666666,
+          "ci95": [
+            0.18125,
+            0.35833333333333334
+          ]
+        },
+        "split-link": {
+          "estimate": -0.025,
+          "ci95": [
+            -0.09791666666666667,
+            0.04791666666666667
+          ]
+        },
+        "split-link-zero-adjusted": {
+          "estimate": -0.035416666666666666,
+          "ci95": [
+            -0.10625,
+            0.035416666666666666
+          ]
+        }
+      }
+    },
+    "granite": {
+      "model": {
+        "policy": "granite",
+        "name": "ibm-granite/granite-3.3-8b-instruct",
+        "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b"
+      },
+      "cost": {
+        "seconds": 2961.4789288088796,
+        "input_tokens": 92588223,
+        "output_tokens": 1604190,
+        "episodes": 2880,
+        "steps": 44433
+      },
+      "outcomes": {
+        "separate_items": {
+          "success": 416,
+          "incomplete": 430,
+          "wrong_item": 114
+        },
+        "join": {
+          "incomplete": 322,
+          "success": 104,
+          "wrong_item": 54
+        },
+        "loose": {
+          "incomplete": 367,
+          "success": 66,
+          "wrong_item": 47
+        },
+        "split": {
+          "incomplete": 371,
+          "over_item_cap": 37,
+          "wrong_item": 56,
+          "success": 16
+        },
+        "link": {
+          "incomplete": 387,
+          "over_total": 29,
+          "success": 29,
+          "wrong_item": 35
+        }
+      },
+      "rates": {
+        "join": 0.21666666666666667,
+        "loose": 0.1375,
+        "split": 0.03333333333333333,
+        "link": 0.06041666666666667,
+        "separate": 0.15833333333333333
+      },
+      "difficulty": {
+        "join": {
+          "zero": 22,
+          "partial": 38,
+          "perfect": 0
+        },
+        "loose": {
+          "zero": 27,
+          "partial": 33,
+          "perfect": 0
+        },
+        "split": {
+          "zero": 54,
+          "partial": 6,
+          "perfect": 0
+        },
+        "link": {
+          "zero": 45,
+          "partial": 15,
+          "perfect": 0
+        }
+      },
+      "differences": {
+        "separate-join": {
+          "estimate": -0.058333333333333334,
+          "ci95": [
+            -0.10833333333333334,
+            -0.0109375
+          ]
+        },
+        "join-link": {
+          "estimate": 0.15625,
+          "ci95": [
+            0.10416666666666667,
+            0.2125
+          ]
+        },
+        "join-link-zero-adjusted": {
+          "estimate": 0.10833333333333334,
+          "ci95": [
+            0.0625,
+            0.16046874999999924
+          ]
+        },
+        "loose-link": {
+          "estimate": 0.07708333333333334,
+          "ci95": [
+            0.041666666666666664,
+            0.11458333333333333
+          ]
+        },
+        "loose-link-zero-adjusted": {
+          "estimate": 0.05416666666666667,
+          "ci95": [
+            0.020833333333333332,
+            0.09166666666666666
+          ]
+        },
+        "split-link": {
+          "estimate": -0.027083333333333334,
+          "ci95": [
+            -0.06041666666666667,
+            0.008333333333333333
+          ]
+        },
+        "split-link-zero-adjusted": {
+          "estimate": -0.035416666666666666,
+          "ci95": [
+            -0.06666666666666667,
+            -0.00625
+          ]
+        }
+      }
+    }
+  },
+  "controls_from": null,
+  "all_zero": [
+    "5478+4196",
+    "11466+7238",
+    "1773+8664",
+    "4102+8928",
+    "8938+8517",
+    "10757+3040",
+    "10214+10095",
+    "3571+5586",
+    "2481+2925",
+    "1682+1002",
+    "8307+1155",
+    "9660+3475",
+    "1868+1307",
+    "1598+3190",
+    "3410+681",
+    "11899+4250",
+    "7390+5986"
+  ],
+  "mean_rates": {
+    "join": 0.3958333333333333,
+    "loose": 0.3265625,
+    "split": 0.0671875,
+    "link": 0.1171875,
+    "separate": 0.39381510416666665
+  },
+  "mean_differences": {
+    "separate-join": {
+      "estimate": -0.002018229166666667,
+      "ci95": [
+        -0.0390625,
+        0.035416666666666666
+      ]
+    },
+    "join-link": {
+      "estimate": 0.2786458333333333,
+      "ci95": [
+        0.23333333333333334,
+        0.32395833333333335
+      ]
+    },
+    "join-link-zero-adjusted": {
+      "estimate": 0.17552083333333332,
+      "ci95": [
+        0.1286328125,
+        0.22395833333333334
+      ]
+    },
+    "loose-link": {
+      "estimate": 0.209375,
+      "ci95": [
+        0.165625,
+        0.25364583333333335
+      ]
+    },
+    "loose-link-zero-adjusted": {
+      "estimate": 0.13125,
+      "ci95": [
+        0.09010416666666667,
+        0.17552083333333332
+      ]
+    },
+    "split-link": {
+      "estimate": -0.05,
+      "ci95": [
+        -0.0859375,
+        -0.015104166666666667
+      ]
+    },
+    "split-link-zero-adjusted": {
+      "estimate": -0.0546875,
+      "ci95": [
+        -0.0890625,
+        -0.021354166666666667
+      ]
+    }
+  }
+}

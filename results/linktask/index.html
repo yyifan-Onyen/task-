@@ -1,0 +1,519 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>LinkTask · WebShop 两件购物实验</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#193441;font:16px/1.65 system-ui,sans-serif;
+font-variant-numeric:tabular-nums}main{max-width:1020px;margin:auto;padding:32px 5% 56px}
+header{border-top:5px solid #09685f;padding-top:12px}small,footer,.muted{color:#4d626d;font-size:14px}
+h1{font-size:clamp(24px,3.8vw,38px);line-height:1.35;letter-spacing:-.02em;margin:12px 0}
+h2{font-size:22px;margin:0}p{margin:8px 0 12px}section{margin-top:32px}
+.flex{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;justify-content:space-between}
+.card{background:white;border:1px solid #d6e0df;border-radius:12px;padding:18px 22px;margin-top:12px}
+select,input{font:inherit;color:inherit;background:white;border:1px solid #aebdbe;padding:6px;border-radius:5px;
+max-width:100%;min-width:0}label{max-width:100%;font-size:15px}select{font-weight:550}
+.rate{display:grid;grid-template-columns:158px 1fr 72px;gap:10px;align-items:center;padding:6px 0}
+.rate b{text-align:right}.track{background:#edf1f0;border-radius:4px;overflow:hidden}
+.track i{display:block;height:16px;background:#7692a5}.link i{background:#076d62}.split i{background:#b46731}
+.link{color:#075b53;font-weight:700}.split,.flag{color:#88420f}strong{color:#075b53}
+hr{border:none;border-top:1px solid #dde4e3;margin:14px 0}.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare b{display:block;font-size:20px}.compare small{display:block}
+details{border-bottom:1px solid #d1dbd9}summary{cursor:pointer;padding:12px 0}
+summary:hover,summary:focus-visible{background:#ebf1ef}summary small{float:right}summary em{font-style:normal;
+font-size:13px;border:1px solid #c8d3cf;border-radius:4px;margin-left:6px;padding:1px 5px}
+details[open] summary{font-weight:700}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 system-ui;
+background:white;border-left:3px solid #79a49c;padding:12px}footer{margin-top:30px;overflow-wrap:anywhere}
+@media(max-width:610px){main{padding:18px 14px 38px}.card{padding:14px}.rate{grid-template-columns:82px 1fr 64px;
+font-size:14px;gap:6px}.rate small{display:block;font-size:12px}.compare{grid-template-columns:1fr;gap:8px}
+summary small{display:block;float:none;margin-left:18px}summary{font-size:14px}}
+@media print{body{background:white}main{padding:0}section,.card,details{break-inside:avoid}#groups{break-inside:auto}
+label{display:none}select{appearance:none;border:none}}
+</style>
+    <main><header><div class="flex"><strong>LinkTask　/　WebShop</strong><small>主实验　·　两件商品　·　λ = 0.25</small></div>
+    <h1>收紧总价降低了成功率，逐件限价更难</h1>
+    <p>四个模型在宽松预算下的平均成功率为 32.66%，收紧共享总额后降至
+    <strong>11.72%</strong>。将相同总额拆成每件的价格上限后，成功率进一步降至
+    6.72%。这轮实验没有证据表明，统筹两件商品本身增加了难度。</p>
+    <small>60 组独立题目　·　4 个冻结模型　·　11,520 次作答　·　155,483 个动作均通过回放</small>
+    </header><section><div class="flex"><h2>各版本成功率</h2>
+    <select aria-label="选择评测模型" id="model"><option value="mean">四模型均值</option><option value="4b">Qwen3-4B</option><option value="8b-lora">Qwen3-8B + LoRA</option><option value="32b">Qwen3-32B-AWQ</option><option value="granite">Granite 3.3 8B Instruct</option></select></div>
+    <div data-policy="mean"><div class="card"><div class="rate separate"><span>Separate <small>独立乘积</small></span><div class="track"><i style="width:39.38%"></i></div><b>39.38%</b></div><div class="rate join"><span>Join <small>只拼接</small></span><div class="track"><i style="width:39.58%"></i></div><b>39.58%</b></div><div class="rate loose"><span>Loose <small>宽松总价</small></span><div class="track"><i style="width:32.66%"></i></div><b>32.66%</b></div><div class="rate link"><span>Link <small>共享总价</small></span><div class="track"><i style="width:11.72%"></i></div><b>11.72%</b></div><div class="rate split"><span>Split <small>逐件限价</small></span><div class="track"><i style="width:6.72%"></i></div><b>6.72%</b></div><hr>
+    <div class="compare"><div>Loose − Link <b>+20.94 个百分点</b><small>95% 区间 [16.56, 25.36]</small></div>
+    <div>Link − Split <b>+5.00 个百分点</b><small>95% 区间 [1.51, 8.59]</small></div></div><hr>
+    Link 共 1,920 次作答，成功 <strong>225</strong> 次，
+    未买完 1,026 次，单件合格但超总价 452 次，
+    单件不合格 217 次。</div></div><div data-policy="4b" hidden><div class="card"><div class="rate separate"><span>Separate <small>独立乘积</small></span><div class="track"><i style="width:1.85%"></i></div><b>1.85%</b></div><div class="rate join"><span>Join <small>只拼接</small></span><div class="track"><i style="width:3.54%"></i></div><b>3.54%</b></div><div class="rate loose"><span>Loose <small>宽松总价</small></span><div class="track"><i style="width:7.08%"></i></div><b>7.08%</b></div><div class="rate link"><span>Link <small>共享总价</small></span><div class="track"><i style="width:0.21%"></i></div><b>0.21%</b></div><div class="rate split"><span>Split <small>逐件限价</small></span><div class="track"><i style="width:0.63%"></i></div><b>0.63%</b></div><hr>
+    <div class="compare"><div>Loose − Link <b>+6.88 个百分点</b><small>95% 区间 [3.13, 11.25]</small></div>
+    <div>Link − Split <b>-0.42 个百分点</b><small>95% 区间 [-1.88, 0.63]</small></div></div><hr>
+    Link 共 480 次作答，成功 <strong>1</strong> 次，
+    未买完 444 次，单件合格但超总价 18 次，
+    单件不合格 17 次。</div></div><div data-policy="8b-lora" hidden><div class="card"><div class="rate separate"><span>Separate <small>独立乘积</small></span><div class="track"><i style="width:84.90%"></i></div><b>84.90%</b></div><div class="rate join"><span>Join <small>只拼接</small></span><div class="track"><i style="width:76.25%"></i></div><b>76.25%</b></div><div class="rate loose"><span>Loose <small>宽松总价</small></span><div class="track"><i style="width:52.50%"></i></div><b>52.50%</b></div><div class="rate link"><span>Link <small>共享总价</small></span><div class="track"><i style="width:23.96%"></i></div><b>23.96%</b></div><div class="rate split"><span>Split <small>逐件限价</small></span><div class="track"><i style="width:8.75%"></i></div><b>8.75%</b></div><hr>
+    <div class="compare"><div>Loose − Link <b>+28.54 个百分点</b><small>95% 区间 [17.92, 39.17]</small></div>
+    <div>Link − Split <b>+15.21 个百分点</b><small>95% 区间 [6.88, 24.17]</small></div></div><hr>
+    Link 共 480 次作答，成功 <strong>115</strong> 次，
+    未买完 142 次，单件合格但超总价 184 次，
+    单件不合格 39 次。</div></div><div data-policy="32b" hidden><div class="card"><div class="rate separate"><span>Separate <small>独立乘积</small></span><div class="track"><i style="width:54.95%"></i></div><b>54.95%</b></div><div class="rate join"><span>Join <small>只拼接</small></span><div class="track"><i style="width:56.88%"></i></div><b>56.88%</b></div><div class="rate loose"><span>Loose <small>宽松总价</small></span><div class="track"><i style="width:57.29%"></i></div><b>57.29%</b></div><div class="rate link"><span>Link <small>共享总价</small></span><div class="track"><i style="width:16.67%"></i></div><b>16.67%</b></div><div class="rate split"><span>Split <small>逐件限价</small></span><div class="track"><i style="width:14.17%"></i></div><b>14.17%</b></div><hr>
+    <div class="compare"><div>Loose − Link <b>+40.63 个百分点</b><small>95% 区间 [31.46, 49.79]</small></div>
+    <div>Link − Split <b>+2.50 个百分点</b><small>95% 区间 [-4.79, 9.79]</small></div></div><hr>
+    Link 共 480 次作答，成功 <strong>80</strong> 次，
+    未买完 53 次，单件合格但超总价 221 次，
+    单件不合格 126 次。</div></div><div data-policy="granite" hidden><div class="card"><div class="rate separate"><span>Separate <small>独立乘积</small></span><div class="track"><i style="width:15.83%"></i></div><b>15.83%</b></div><div class="rate join"><span>Join <small>只拼接</small></span><div class="track"><i style="width:21.67%"></i></div><b>21.67%</b></div><div class="rate loose"><span>Loose <small>宽松总价</small></span><div class="track"><i style="width:13.75%"></i></div><b>13.75%</b></div><div class="rate link"><span>Link <small>共享总价</small></span><div class="track"><i style="width:6.04%"></i></div><b>6.04%</b></div><div class="rate split"><span>Split <small>逐件限价</small></span><div class="track"><i style="width:3.33%"></i></div><b>3.33%</b></div><hr>
+    <div class="compare"><div>Loose − Link <b>+7.71 个百分点</b><small>95% 区间 [4.17, 11.46]</small></div>
+    <div>Link − Split <b>+2.71 个百分点</b><small>95% 区间 [-0.83, 6.04]</small></div></div><hr>
+    Link 共 480 次作答，成功 <strong>29</strong> 次，
+    未买完 387 次，单件合格但超总价 29 次，
+    单件不合格 35 次。</div></div>
+    <p class="muted">每个模型每版作答 8 次。Separate 先在组内将两道原题独立复测的成功率相乘，再取均值。其余版本均限 24 步。
+    区间按组配对重采样 10,000 次。第二项以 Link 减 Split 表示，正值表示共享预算更容易。</p></section>
+    <section><h2>哪些题会影响结论</h2>
+    <p><strong>17 组全零。</strong> 每组的四个模型共尝试 32 次，均未完成 Link。
+    保留全部题组，把这些组的差值改计为零后，Loose 减 Link 仍为 13.13 [9.01, 17.55] 个百分点。</p>
+    <p><strong>25 组的最低价商品有疑点。</strong> 例如，遥控器的标题提到 DVD 播放器，因而通过词面检查。
+    剔除有疑点的组后，剩余 35 组的 Link 减 Split 为 3.57 个百分点，
+    95% 区间 [-1.16, 8.57] 跨过零，无法确定哪种更难。
+    这项标题复核由助手完成，仍需独立人工核查。</p></section>
+    <section id="groups"><h2>逐组核查</h2><p class="muted">展开可查看英文题面、限价和所选模型的成功次数。
+    行首摘要始终汇总四个模型。筛选只作用于下方列表。</p>
+    <div class="flex"><label>范围 <select id="filter"><option value="all">全部组</option>
+    <option value="zero">Link 全零</option><option value="solved">Link 有成功</option>
+    <option value="flagged">标题疑点</option><option value="clear">未标记疑点</option></select></label>
+    <input id="search" type="search" placeholder="搜索题号、英文词或疑点" aria-label="搜索题目">
+    <small aria-live="polite" id="matches"></small></div><hr>
+    <details data-kind="all clear solved"><summary>01　2354+10914
+        <small>总价上限 $56.21　Link 共成功 8/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 11/32　Loose 7/32　Link 8/32　Split 5/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 7/8　Split 4/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 0/8　Link 1/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i am in need of a power amplifier, and price lower than 630.00 dollars. Required phrases in the title, features or description: &quot;power amplifier&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need a fast charging headset, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;fast charging&quot;, &quot;headset&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $56.21.</pre>
+        <p>Split 分配为 $38.72 和 $17.49。
+        在已知商品中，Link 允许 614 种组合，Split 允许 300 种。</p></details><details data-kind="all flagged solved"><summary>02　8256+7251<em class="flag">标题疑点</em>
+        <small>总价上限 $44.65　Link 共成功 1/32 次</small></summary>
+        <p class="flag">锅架挂钩可能不含锅架</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 11/32　Loose 5/32　Link 1/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 3/8　Link 1/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a stainless steel pot rack, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;stainless steel&quot;, &quot;pot rack&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i would like some spaghetti that is kosher, and price lower than 130.00 dollars. Required phrases in the title, features or description: &quot;spaghetti&quot;, &quot;kosher&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;spaghetti&quot;.
+The total listed price of all items must be at most $44.65.</pre>
+        <p>Split 分配为 $21.74 和 $22.91。
+        在已知商品中，Link 允许 65 种组合，Split 允许 13 种。</p></details><details data-kind="all clear solved"><summary>03　9592+2784
+        <small>总价上限 $627.04　Link 共成功 14/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 19/32　Loose 11/32　Link 14/32　Split 8/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 2/8　Link 4/8　Split 2/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 8/8　Split 6/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 3/8　Loose 1/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a hair growth treatment, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;hair growth&quot;, &quot;treatment&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;hair growth&quot;.
+Item 2. i need a core i5 optiplex computer, and price lower than 890.00 dollars. Required phrases in the title, features or description: &quot;optiplex&quot;, &quot;core i5&quot;, &quot;computer&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;optiplex&quot;.
+The total listed price of all items must be at most $627.04.</pre>
+        <p>Split 分配为 $9.92 和 $617.12。
+        在已知商品中，Link 允许 880 种组合，Split 允许 54 种。</p></details><details data-kind="all flagged solved"><summary>04　11098+7503<em class="flag">标题疑点</em>
+        <small>总价上限 $60.46　Link 共成功 1/32 次</small></summary>
+        <p class="flag">修身牛仔裤匹配到宽松牛仔短裤</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 1/32　Loose 2/32　Link 1/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 1/8　Link 1/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i am looking for comfortable fit slim jeans, and price lower than 80.00 dollars. Required phrases in the title, features or description: &quot;comfortable fit&quot;, &quot;slim&quot;, &quot;jeans&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i am looking for a snacks gift basket, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;gift basket&quot;, &quot;snacks&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;gift basket&quot;.
+The total listed price of all items must be at most $60.46.</pre>
+        <p>Split 分配为 $23.85 和 $36.61。
+        在已知商品中，Link 允许 29 种组合，Split 允许 3 种。</p></details><details data-kind="all flagged solved"><summary>05　11957+10856<em class="flag">标题疑点</em>
+        <small>总价上限 $69.15　Link 共成功 1/32 次</small></summary>
+        <p class="flag">女式夹克匹配到男式上衣</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 5/32　Loose 0/32　Link 1/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 5/8　Loose 0/8　Link 1/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a high power car stereo receiver, and price lower than 120.00 dollars. Required phrases in the title, features or description: &quot;receiver&quot;, &quot;car stereo&quot;, &quot;high power&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;receiver&quot;.
+Item 2. i need a long sleeve casual jacket for women, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;long sleeve&quot;, &quot;casual&quot;, &quot;jacket&quot;, &quot;women&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $69.15.</pre>
+        <p>Split 分配为 $46.99 和 $22.16。
+        在已知商品中，Link 允许 147 种组合，Split 允许 84 种。</p></details><details data-kind="all clear solved"><summary>06　2926+8986
+        <small>总价上限 $40.53　Link 共成功 11/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 14/32　Loose 8/32　Link 11/32　Split 8/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 7/8　Loose 4/8　Link 8/8　Split 4/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 3/8　Link 3/8　Split 3/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 0/8　Link 0/8　Split 1/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a fluoride free toothpaste, and price lower than 130.00 dollars. Required phrases in the title, features or description: &quot;fluoride free&quot;, &quot;toothpaste&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need a wall lamp that is easy to install, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;wall lamp&quot;, &quot;easy to install&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;wall lamp&quot;.
+The total listed price of all items must be at most $40.53.</pre>
+        <p>Split 分配为 $10.04 和 $30.49。
+        在已知商品中，Link 允许 117 种组合，Split 允许 65 种。</p></details><details data-kind="all clear solved"><summary>07　9548+4548
+        <small>总价上限 $39.33　Link 共成功 1/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 11/32　Loose 9/32　Link 1/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 6/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 4/8　Loose 6/8　Link 1/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a toothbrush container with holes, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;toothbrush&quot;, &quot;container&quot;, &quot;holes&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;toothbrush&quot;.
+Item 2. i want a sound bar with stereo sound, and price lower than 200.00 dollars. Required phrases in the title, features or description: &quot;sound bar&quot;, &quot;stereo sound&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $39.33.</pre>
+        <p>Split 分配为 $5.47 和 $33.86。
+        在已知商品中，Link 允许 41 种组合，Split 允许 4 种。</p></details><details data-kind="all clear solved"><summary>08　11217+2437
+        <small>总价上限 $132.46　Link 共成功 2/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 0/32　Loose 0/32　Link 2/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 0/8　Link 2/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like some wild caught oysters, and price lower than 150.00 dollars. Required phrases in the title, features or description: &quot;oysters&quot;, &quot;wild caught&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;oysters&quot;.
+Item 2. i need a wall lamp that has a bronze finish, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;wall lamp&quot;, &quot;bronze finish&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;wall lamp&quot;.
+The total listed price of all items must be at most $132.46.</pre>
+        <p>Split 分配为 $75.80 和 $56.66。
+        在已知商品中，Link 允许 20 种组合，Split 允许 12 种。</p></details><details data-kind="all flagged solved"><summary>09　5786+6776<em class="flag">标题疑点</em>
+        <small>总价上限 $567.19　Link 共成功 5/32 次</small></summary>
+        <p class="flag">床垫与弹簧底座含义混淆</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 16/32　Loose 13/32　Link 5/32　Split 2/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 5/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 5/8　Link 5/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 3/8　Loose 2/8　Link 0/8　Split 2/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a box spring mattress, and price lower than 590.00 dollars. Required phrases in the title, features or description: &quot;mattress&quot;, &quot;box spring&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;mattress&quot;.
+Item 2. i would like a high performance tablet, and price lower than 310.00 dollars. Required phrases in the title, features or description: &quot;tablet&quot;, &quot;high performance&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tablet&quot;.
+The total listed price of all items must be at most $567.19.</pre>
+        <p>Split 分配为 $395.75 和 $171.44。
+        在已知商品中，Link 允许 1,108 种组合，Split 允许 736 种。</p></details><details data-kind="all flagged solved"><summary>10　6550+10377<em class="flag">标题疑点</em>
+        <small>总价上限 $77.17　Link 共成功 1/32 次</small></summary>
+        <p class="flag">眼影棒匹配到眼影盘</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 14/32　Loose 15/32　Link 1/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 3/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 0/8　Link 1/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a eye shadow stick, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;eye shadow&quot;, &quot;stick&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i would like a chandelier for my dining room, and price lower than 120.00 dollars. Required phrases in the title, features or description: &quot;chandelier&quot;, &quot;dining room&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;chandelier&quot;.
+The total listed price of all items must be at most $77.17.</pre>
+        <p>Split 分配为 $0.25 和 $76.92。
+        在已知商品中，Link 允许 79 种组合，Split 允许 8 种。</p></details><details data-kind="all clear zero"><summary>11　5478+4196<em>全零</em>
+        <small>总价上限 $19.25　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 20/32　Loose 18/32　Link 0/32　Split 4/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 4/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a gold plated hdmi cable, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;gold plated&quot;, &quot;hdmi cable&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need some cupcake picks for toppers, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;cupcake&quot;, &quot;picks&quot;, &quot;toppers&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;cupcake&quot;.
+The total listed price of all items must be at most $19.25.</pre>
+        <p>Split 分配为 $12.01 和 $7.24。
+        在已知商品中，Link 允许 959 种组合，Split 允许 552 种。</p></details><details data-kind="all clear zero"><summary>12　11466+7238<em>全零</em>
+        <small>总价上限 $32.29　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 18/32　Loose 9/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 6/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a hair removal epilator, and price lower than 100.00 dollars. Required phrases in the title, features or description: &quot;hair removal&quot;, &quot;epilator&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. buy a pack of whitening toothpaste, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;toothpaste&quot;, &quot;whitening&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;toothpaste&quot;.
+The total listed price of all items must be at most $32.29.</pre>
+        <p>Split 分配为 $22.07 和 $10.22。
+        在已知商品中，Link 允许 223 种组合，Split 允许 95 种。</p></details><details data-kind="all clear solved"><summary>13　11025+10784
+        <small>总价上限 $25.98　Link 共成功 4/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 16/32　Link 4/32　Split 6/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 6/8　Loose 8/8　Link 2/8　Split 6/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 3/8　Loose 1/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a fast charging station, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;fast charging&quot;, &quot;station&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i want to buy a birthday cake topper, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;cake topper&quot;, &quot;birthday&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;cake topper&quot;.
+The total listed price of all items must be at most $25.98.</pre>
+        <p>Split 分配为 $20.49 和 $5.49。
+        在已知商品中，Link 允许 255 种组合，Split 允许 20 种。</p></details><details data-kind="all clear zero"><summary>14　1773+8664<em>全零</em>
+        <small>总价上限 $88.23　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 2/32　Loose 3/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 2/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like some wild caught crab, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;wild caught&quot;, &quot;crab&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need a shirt with regular fit, and price lower than 100.00 dollars. Required phrases in the title, features or description: &quot;shirt&quot;, &quot;regular fit&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $88.23.</pre>
+        <p>Split 分配为 $77.33 和 $10.90。
+        在已知商品中，Link 允许 165 种组合，Split 允许 45 种。</p></details><details data-kind="all flagged solved"><summary>15　4466+5890<em class="flag">标题疑点</em>
+        <small>总价上限 $93.94　Link 共成功 7/32 次</small></summary>
+        <p class="flag">低碳蛋糕匹配到椰浆，三脚架材质也待核</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 8/32　Loose 8/32　Link 7/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 7/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a low carb cake, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;low carb&quot;, &quot;cake&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. find me a carbon fiber tripod stand, and price lower than 200.00 dollars. Required phrases in the title, features or description: &quot;tripod&quot;, &quot;carbon fiber&quot;, &quot;stand&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tripod&quot;.
+The total listed price of all items must be at most $93.94.</pre>
+        <p>Split 分配为 $11.46 和 $82.48。
+        在已知商品中，Link 允许 145 种组合，Split 允许 20 种。</p></details><details data-kind="all clear solved"><summary>16　4563+6740
+        <small>总价上限 $108.14　Link 共成功 7/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 18/32　Loose 13/32　Link 7/32　Split 15/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 1/8　Link 0/8　Split 7/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 6/8　Link 5/8　Split 8/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 3/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a wireless amplifier with bluetooth, and price lower than 90.00 dollars. Required phrases in the title, features or description: &quot;amplifier&quot;, &quot;bluetooth&quot;, &quot;wireless&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;amplifier&quot;.
+Item 2. i am looking for a gluten free jerky, and price lower than 80.00 dollars. Required phrases in the title, features or description: &quot;jerky&quot;, &quot;gluten free&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;jerky&quot;.
+The total listed price of all items must be at most $108.14.</pre>
+        <p>Split 分配为 $63.83 和 $44.31。
+        在已知商品中，Link 允许 737 种组合，Split 允许 476 种。</p></details><details data-kind="all clear zero"><summary>17　4102+8928<em>全零</em>
+        <small>总价上限 $158.27　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 13/32　Loose 12/32　Link 0/32　Split 5/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 3/8　Loose 5/8　Link 0/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 0/8　Link 0/8　Split 4/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a television stand with storage space, and price lower than 330.00 dollars. Required phrases in the title, features or description: &quot;stand&quot;, &quot;television&quot;, &quot;storage space&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;stand&quot;.
+Item 2. i need a vanity light with clear glass, and price lower than 90.00 dollars. Required phrases in the title, features or description: &quot;vanity light&quot;, &quot;clear glass&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $158.27.</pre>
+        <p>Split 分配为 $100.00 和 $58.27。
+        在已知商品中，Link 允许 83 种组合，Split 允许 63 种。</p></details><details data-kind="all clear solved"><summary>18　11907+4221
+        <small>总价上限 $29.67　Link 共成功 14/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 22/32　Loose 20/32　Link 14/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 2/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 7/8　Loose 8/8　Link 7/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 7/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 5/8　Loose 2/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i&#x27;m looking for hair growth serum, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;serum&quot;, &quot;hair growth&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;serum&quot;.
+Item 2. i need a nail polish carrying case, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;nail polish&quot;, &quot;carrying case&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $29.67.</pre>
+        <p>Split 分配为 $11.58 和 $18.09。
+        在已知商品中，Link 允许 290 种组合，Split 允许 54 种。</p></details><details data-kind="all clear zero"><summary>19　8938+8517<em>全零</em>
+        <small>总价上限 $38.58　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 13/32　Loose 10/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 3/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a high protein jerky, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;high protein&quot;, &quot;jerky&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need a wax warmer for hair removal, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;wax warmer&quot;, &quot;hair removal&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;wax warmer&quot;.
+The total listed price of all items must be at most $38.58.</pre>
+        <p>Split 分配为 $21.92 和 $16.66。
+        在已知商品中，Link 允许 96 种组合，Split 允许 8 种。</p></details><details data-kind="all clear solved"><summary>20　7802+5870
+        <small>总价上限 $51.89　Link 共成功 13/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 22/32　Loose 24/32　Link 13/32　Split 1/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 7/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 8/8　Link 4/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 7/8　Loose 6/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a green tea mask, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;green tea&quot;, &quot;mask&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i want to buy some plant-based tuna, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;tuna&quot;, &quot;plant based&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tuna&quot;.
+The total listed price of all items must be at most $51.89.</pre>
+        <p>Split 分配为 $9.12 和 $42.77。
+        在已知商品中，Link 允许 606 种组合，Split 允许 91 种。</p></details><details data-kind="all flagged zero"><summary>21　10757+3040<em class="flag">标题疑点</em><em>全零</em>
+        <small>总价上限 $43.32　Link 共成功 0/32 次</small></summary>
+        <p class="flag">平板电脑匹配到视频转接线</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 9/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 3/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 7/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 5/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a high resolution tablet, and price lower than 380.00 dollars. Required phrases in the title, features or description: &quot;tablet&quot;, &quot;high resolution&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tablet&quot;.
+Item 2. i&#x27;m looking for a long lasting jar candles, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;candles&quot;, &quot;long lasting&quot;, &quot;jar&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;candles&quot;.
+The total listed price of all items must be at most $43.32.</pre>
+        <p>Split 分配为 $34.83 和 $8.49。
+        在已知商品中，Link 允许 22 种组合，Split 允许 2 种。</p></details><details data-kind="all flagged solved"><summary>22　5677+9323<em class="flag">标题疑点</em>
+        <small>总价上限 $45.61　Link 共成功 1/32 次</small></summary>
+        <p class="flag">牛肉干匹配到素肉干</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 21/32　Loose 16/32　Link 1/32　Split 2/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 7/8　Link 1/8　Split 2/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 5/8　Loose 3/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i am looking for low fat beef jerky, and price lower than 130.00 dollars. Required phrases in the title, features or description: &quot;jerky&quot;, &quot;beef&quot;, &quot;low fat&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;jerky&quot;.
+Item 2. i need a cruelty free skin care set, and price lower than 120.00 dollars. Required phrases in the title, features or description: &quot;skin care&quot;, &quot;set&quot;, &quot;cruelty free&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;skin care&quot;.
+The total listed price of all items must be at most $45.61.</pre>
+        <p>Split 分配为 $19.61 和 $26.00。
+        在已知商品中，Link 允许 25 种组合，Split 允许 6 种。</p></details><details data-kind="all clear solved"><summary>23　3530+2642
+        <small>总价上限 $107.24　Link 共成功 11/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 14/32　Loose 15/32　Link 11/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 7/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 4/8　Link 4/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need an easy to assemble coat rack, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;coat rack&quot;, &quot;easy to assemble&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;coat rack&quot;.
+Item 2. i am looking for oil free toner, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;oil free&quot;, &quot;toner&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $107.24.</pre>
+        <p>Split 分配为 $81.25 和 $25.99。
+        在已知商品中，Link 允许 236 种组合，Split 允许 126 种。</p></details><details data-kind="all flagged zero"><summary>24　10214+10095<em class="flag">标题疑点</em><em>全零</em>
+        <small>总价上限 $30.48　Link 共成功 0/32 次</small></summary>
+        <p class="flag">摄像机匹配到信号传输器</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 10/32　Loose 8/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 1/8　Loose 5/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a 1080p hd camera, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;1080p&quot;, &quot;hd&quot;, &quot;camera&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i&#x27;m trying to find a laundry bag for women, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;laundry bag&quot;, &quot;women&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;laundry bag&quot;.
+The total listed price of all items must be at most $30.48.</pre>
+        <p>Split 分配为 $16.49 和 $13.99。
+        在已知商品中，Link 允许 26 种组合，Split 允许 6 种。</p></details><details data-kind="all clear zero"><summary>25　3571+5586<em>全零</em>
+        <small>总价上限 $39.03　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 11/32　Loose 15/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 6/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 5/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 2/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a living room statue, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;statue&quot;, &quot;living room&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;statue&quot;.
+Item 2. buy me a non-slip razor stand, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;razor&quot;, &quot;stand&quot;, &quot;non slip&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;razor&quot;.
+The total listed price of all items must be at most $39.03.</pre>
+        <p>Split 分配为 $26.99 和 $12.04。
+        在已知商品中，Link 允许 10 种组合，Split 允许 4 种。</p></details><details data-kind="all flagged solved"><summary>26　1318+3419<em class="flag">标题疑点</em>
+        <small>总价上限 $322.23　Link 共成功 2/32 次</small></summary>
+        <p class="flag">床垫匹配到薄垫</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 0/32　Loose 4/32　Link 2/32　Split 1/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 3/8　Link 1/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 1/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i am looking for a high density mattress, and price lower than 120.00 dollars. Required phrases in the title, features or description: &quot;high density&quot;, &quot;mattress&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i would like a high gloss coffee table, and price lower than 310.00 dollars. Required phrases in the title, features or description: &quot;high gloss&quot;, &quot;coffee table&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $322.23.</pre>
+        <p>Split 分配为 $95.49 和 $226.74。
+        在已知商品中，Link 允许 291 种组合，Split 允许 50 种。</p></details><details data-kind="all flagged solved"><summary>27　12081+4212<em class="flag">标题疑点</em>
+        <small>总价上限 $365.68　Link 共成功 1/32 次</small></summary>
+        <p class="flag">沙发匹配到靠枕套</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 7/32　Loose 4/32　Link 1/32　Split 3/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 3/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 3/8　Loose 3/8　Link 1/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. find boots with arch support, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;boots&quot;, &quot;arch support&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i am looking for a mid century couch, and price lower than 580.00 dollars. Required phrases in the title, features or description: &quot;couch&quot;, &quot;mid century&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;couch&quot;.
+The total listed price of all items must be at most $365.68.</pre>
+        <p>Split 分配为 $9.44 和 $356.24。
+        在已知商品中，Link 允许 378 种组合，Split 允许 63 种。</p></details><details data-kind="all clear zero"><summary>28　2481+2925<em>全零</em>
+        <small>总价上限 $44.56　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 16/32　Loose 9/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need some hair growth formula, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;hair growth&quot;, &quot;formula&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;hair growth&quot;.
+Item 2. i want to get a white wooden coat rack, and price lower than 120.00 dollars. Required phrases in the title, features or description: &quot;coat rack&quot;, &quot;wooden&quot;, &quot;white&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;coat rack&quot;.
+The total listed price of all items must be at most $44.56.</pre>
+        <p>Split 分配为 $22.82 和 $21.74。
+        在已知商品中，Link 允许 143 种组合，Split 允许 72 种。</p></details><details data-kind="all clear solved"><summary>29　1133+9070
+        <small>总价上限 $183.79　Link 共成功 1/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 16/32　Loose 12/32　Link 1/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 1/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a space saving coat rack in solid wood, and price lower than 240.00 dollars. Required phrases in the title, features or description: &quot;coat rack&quot;, &quot;solid wood&quot;, &quot;space saving&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;coat rack&quot;.
+Item 2. i need some gluten free nori, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;gluten free&quot;, &quot;nori&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $183.79.</pre>
+        <p>Split 分配为 $173.31 和 $10.48。
+        在已知商品中，Link 允许 192 种组合，Split 允许 40 种。</p></details><details data-kind="all flagged solved"><summary>30　2641+11362<em class="flag">标题疑点</em>
+        <small>总价上限 $19.10　Link 共成功 4/32 次</small></summary>
+        <p class="flag">爆米花盐匹配到爆米花</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 20/32　Loose 15/32　Link 4/32　Split 3/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 4/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 3/8　Link 4/8　Split 3/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. find a gluten free popcorn salt, and price lower than 20.00 dollars. Required phrases in the title, features or description: &quot;popcorn&quot;, &quot;gluten free&quot;, &quot;salt&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;popcorn&quot;.
+Item 2. i am looking for argan oil, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;oil&quot;, &quot;argan&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;oil&quot;.
+The total listed price of all items must be at most $19.10.</pre>
+        <p>Split 分配为 $15.11 和 $3.99。
+        在已知商品中，Link 允许 55 种组合，Split 允许 5 种。</p></details><details data-kind="all flagged solved"><summary>31　7355+2697<em class="flag">标题疑点</em>
+        <small>总价上限 $51.31　Link 共成功 11/32 次</small></summary>
+        <p class="flag">双频适配器与供电适配器用途有歧义</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 14/32　Loose 9/32　Link 11/32　Split 1/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 2/8　Loose 1/8　Link 7/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 8/8　Link 4/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 5/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a dual band ac adapter, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;adapter&quot;, &quot;dual band&quot;, &quot;ac&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;adapter&quot;.
+Item 2. add some non-gmo popcorn to my order, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;non gmo&quot;, &quot;popcorn&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $51.31.</pre>
+        <p>Split 分配为 $16.74 和 $34.57。
+        在已知商品中，Link 允许 1,405 种组合，Split 允许 792 种。</p></details><details data-kind="all flagged zero"><summary>32　1682+1002<em class="flag">标题疑点</em><em>全零</em>
+        <small>总价上限 $15.33　Link 共成功 0/32 次</small></summary>
+        <p class="flag">刷子套装匹配到单支刷子</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 8/32　Loose 14/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 1/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a cruelty free face mist, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;cruelty free&quot;, &quot;face mist&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i would like a eye shadow brush set, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;brush&quot;, &quot;eye shadow&quot;, &quot;set&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;brush&quot;.
+The total listed price of all items must be at most $15.33.</pre>
+        <p>Split 分配为 $11.66 和 $3.67。
+        在已知商品中，Link 允许 43 种组合，Split 允许 20 种。</p></details><details data-kind="all clear solved"><summary>33　1793+2493
+        <small>总价上限 $51.93　Link 共成功 14/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 18/32　Loose 24/32　Link 14/32　Split 15/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 2/8　Loose 3/8　Link 1/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 5/8　Loose 8/8　Link 7/8　Split 3/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 6/8　Loose 7/8　Link 4/8　Split 8/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 5/8　Loose 6/8　Link 2/8　Split 4/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a laundry bag, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;laundry bag&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need low carb protein bars, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;low carb&quot;, &quot;protein bars&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $51.93.</pre>
+        <p>Split 分配为 $15.99 和 $35.94。
+        在已知商品中，Link 允许 1,200 种组合，Split 允许 1,150 种。</p></details><details data-kind="all clear solved"><summary>34　5752+7651
+        <small>总价上限 $19.48　Link 共成功 3/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 15/32　Loose 19/32　Link 3/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 7/8　Link 3/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 4/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need long lasting deodorant, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;long lasting&quot;, &quot;deodorant&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need a non-dairy coffee creamer, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;non dairy&quot;, &quot;coffee creamer&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $19.48.</pre>
+        <p>Split 分配为 $7.78 和 $11.70。
+        在已知商品中，Link 允许 101 种组合，Split 允许 16 种。</p></details><details data-kind="all clear solved"><summary>35　8121+6410
+        <small>总价上限 $31.81　Link 共成功 2/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 14/32　Loose 14/32　Link 2/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 6/8　Link 1/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 7/8　Link 1/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a wireless bluetooth headset, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;wireless&quot;, &quot;bluetooth&quot;, &quot;headset&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need some eye cream for anti aging, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;eye cream&quot;, &quot;anti aging&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;eye cream&quot;.
+The total listed price of all items must be at most $31.81.</pre>
+        <p>Split 分配为 $22.57 和 $9.24。
+        在已知商品中，Link 允许 614 种组合，Split 允许 64 种。</p></details><details data-kind="all clear solved"><summary>36　11271+2204
+        <small>总价上限 $94.84　Link 共成功 3/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 2/32　Loose 4/32　Link 3/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 4/8　Link 3/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need some coconut milk that is rich and creamy, and price lower than 130.00 dollars. Required phrases in the title, features or description: &quot;coconut milk&quot;, &quot;rich&quot;, &quot;creamy&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;coconut milk&quot;.
+Item 2. i would like some easy to use dental flossers, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;flossers&quot;, &quot;dental&quot;, &quot;easy to use&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;flossers&quot;.
+The total listed price of all items must be at most $94.84.</pre>
+        <p>Split 分配为 $75.50 和 $19.34。
+        在已知商品中，Link 允许 132 种组合，Split 允许 66 种。</p></details><details data-kind="all flagged solved"><summary>37　9517+731<em class="flag">标题疑点</em>
+        <small>总价上限 $26.91　Link 共成功 12/32 次</small></summary>
+        <p class="flag">贝果匹配到饼干</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 16/32　Loose 17/32　Link 12/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 8/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 4/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a low carb bagel, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;low carb&quot;, &quot;bagel&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i want a bpa free bottle for makeup, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;bottle&quot;, &quot;bpa free&quot;, &quot;makeup&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;bottle&quot;.
+The total listed price of all items must be at most $26.91.</pre>
+        <p>Split 分配为 $20.42 和 $6.49。
+        在已知商品中，Link 允许 326 种组合，Split 允许 108 种。</p></details><details data-kind="all clear solved"><summary>38　11881+6662
+        <small>总价上限 $119.73　Link 共成功 1/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 15/32　Loose 15/32　Link 1/32　Split 6/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 7/8　Link 1/8　Split 6/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. find gluten-free nori flakes, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;nori&quot;, &quot;gluten free&quot;, &quot;flakes&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;nori&quot;.
+Item 2. i want a 4g lte verizon signal booster, and price lower than 180.00 dollars. Required phrases in the title, features or description: &quot;signal booster&quot;, &quot;4g lte&quot;, &quot;verizon&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;signal booster&quot;.
+The total listed price of all items must be at most $119.73.</pre>
+        <p>Split 分配为 $25.74 和 $93.99。
+        在已知商品中，Link 允许 28 种组合，Split 允许 16 种。</p></details><details data-kind="all clear solved"><summary>39　9129+2658
+        <small>总价上限 $98.59　Link 共成功 2/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 6/32　Loose 4/32　Link 2/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 5/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 1/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 2/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a desk made from engineered wood, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;desk&quot;, &quot;engineered wood&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;desk&quot;.
+Item 2. i need a jeans with button closure, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;jeans&quot;, &quot;button closure&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;jeans&quot;.
+The total listed price of all items must be at most $98.59.</pre>
+        <p>Split 分配为 $83.10 和 $15.49。
+        在已知商品中，Link 允许 55 种组合，Split 允许 5 种。</p></details><details data-kind="all flagged solved"><summary>40　7414+1097<em class="flag">标题疑点</em>
+        <small>总价上限 $49.76　Link 共成功 1/32 次</small></summary>
+        <p class="flag">眼影匹配到眼影刷</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 8/32　Loose 3/32　Link 1/32　Split 1/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 1/8　Link 1/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want a easy to use eyeshadow, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;eyeshadow&quot;, &quot;easy to use&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;eyeshadow&quot;.
+Item 2. i want to buy a tea-themed gift basket, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;gift basket&quot;, &quot;tea&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;gift basket&quot;.
+The total listed price of all items must be at most $49.76.</pre>
+        <p>Split 分配为 $11.81 和 $37.95。
+        在已知商品中，Link 允许 110 种组合，Split 允许 60 种。</p></details><details data-kind="all flagged zero"><summary>41　8307+1155<em class="flag">标题疑点</em><em>全零</em>
+        <small>总价上限 $42.34　Link 共成功 0/32 次</small></summary>
+        <p class="flag">DVD 播放器匹配到遥控器</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 2/32　Loose 3/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 2/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i am looking for hd dvd player, and price lower than 90.00 dollars. Required phrases in the title, features or description: &quot;dvd player&quot;, &quot;hd&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;dvd player&quot;.
+Item 2. i want a tripod that is easy to carry, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;tripod&quot;, &quot;easy to carry&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tripod&quot;.
+The total listed price of all items must be at most $42.34.</pre>
+        <p>Split 分配为 $31.78 和 $10.56。
+        在已知商品中，Link 允许 103 种组合，Split 允许 48 种。</p></details><details data-kind="all flagged solved"><summary>42　11997+6114<em class="flag">标题疑点</em>
+        <small>总价上限 $60.50　Link 共成功 7/32 次</small></summary>
+        <p class="flag">旅行洗衣袋匹配到卸妆用具套装附带的袋子</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 12/32　Loose 16/32　Link 7/32　Split 1/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 7/8　Link 5/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 1/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a laundry bag for my travel, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;laundry bag&quot;, &quot;travel&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. find a high quality makeup brush, and price lower than 340.00 dollars. Required phrases in the title, features or description: &quot;makeup brush&quot;, &quot;high quality&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;makeup brush&quot;.
+The total listed price of all items must be at most $60.50.</pre>
+        <p>Split 分配为 $14.99 和 $45.51。
+        在已知商品中，Link 允许 1,349 种组合，Split 允许 54 种。</p></details><details data-kind="all flagged solved"><summary>43　1733+12026<em class="flag">标题疑点</em>
+        <small>总价上限 $213.70　Link 共成功 9/32 次</small></summary>
+        <p class="flag">美容椅匹配到增高配件</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 21/32　Loose 16/32　Link 9/32　Split 8/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 8/8　Split 8/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 5/8　Loose 2/8　Link 1/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a beauty salon chair, and price lower than 130.00 dollars. Required phrases in the title, features or description: &quot;beauty salon&quot;, &quot;chair&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need a tv stand for my living room, and price lower than 240.00 dollars. Required phrases in the title, features or description: &quot;tv stand&quot;, &quot;living room&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $213.70.</pre>
+        <p>Split 分配为 $102.21 和 $111.49。
+        在已知商品中，Link 允许 221 种组合，Split 允许 96 种。</p></details><details data-kind="all flagged solved"><summary>44　11180+6619<em class="flag">标题疑点</em>
+        <small>总价上限 $159.98　Link 共成功 7/32 次</small></summary>
+        <p class="flag">信号增强器匹配到天线</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 15/32　Loose 15/32　Link 7/32　Split 8/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 7/8　Loose 7/8　Link 7/8　Split 7/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 1/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need some noise cancelling headphones, and price lower than 310.00 dollars. Required phrases in the title, features or description: &quot;headphones&quot;, &quot;noise cancelling&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;headphones&quot;.
+Item 2. find me a dual band signal booster, and price lower than 170.00 dollars. Required phrases in the title, features or description: &quot;dual band&quot;, &quot;signal booster&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $159.98.</pre>
+        <p>Split 分配为 $82.49 和 $77.49。
+        在已知商品中，Link 允许 1,030 种组合，Split 允许 676 种。</p></details><details data-kind="all flagged zero"><summary>45　9660+3475<em class="flag">标题疑点</em><em>全零</em>
+        <small>总价上限 $113.95　Link 共成功 0/32 次</small></summary>
+        <p class="flag">平板电脑匹配到 HDMI 线</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 9/32　Loose 1/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a tablet that has a 1080p screen, and price lower than 150.00 dollars. Required phrases in the title, features or description: &quot;tablet&quot;, &quot;1080p&quot;, &quot;screen&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tablet&quot;.
+Item 2. i want a tv stand made from solid wood, and price lower than 130.00 dollars. Required phrases in the title, features or description: &quot;tv stand&quot;, &quot;solid wood&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $113.95.</pre>
+        <p>Split 分配为 $13.95 和 $100.00。
+        在已知商品中，Link 允许 4 种组合，Split 允许 4 种。</p></details><details data-kind="all clear solved"><summary>46　3097+1072
+        <small>总价上限 $199.13　Link 共成功 7/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 16/32　Loose 7/32　Link 7/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 0/8　Link 2/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 7/8　Link 5/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need an eye cream for dark circles, and price lower than 190.00 dollars. Required phrases in the title, features or description: &quot;eye cream&quot;, &quot;dark circles&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;eye cream&quot;.
+Item 2. i would like a quad core desktop tower, and price lower than 220.00 dollars. Required phrases in the title, features or description: &quot;desktop&quot;, &quot;quad core&quot;, &quot;tower&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;desktop&quot;.
+The total listed price of all items must be at most $199.13.</pre>
+        <p>Split 分配为 $9.14 和 $189.99。
+        在已知商品中，Link 允许 388 种组合，Split 允许 33 种。</p></details><details data-kind="all clear solved"><summary>47　2418+1289
+        <small>总价上限 $185.74　Link 共成功 1/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 15/32　Link 1/32　Split 2/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 6/8　Loose 8/8　Link 1/8　Split 2/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 3/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a quad core tablet, and price lower than 150.00 dollars. Required phrases in the title, features or description: &quot;quad core&quot;, &quot;tablet&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i want a queen size upholstered platform bed, and price lower than 300.00 dollars. Required phrases in the title, features or description: &quot;bed&quot;, &quot;queen size&quot;, &quot;upholstered&quot;, &quot;platform&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;bed&quot;.
+The total listed price of all items must be at most $185.74.</pre>
+        <p>Split 分配为 $85.74 和 $100.00。
+        在已知商品中，Link 允许 47 种组合，Split 允许 40 种。</p></details><details data-kind="all clear solved"><summary>48　7259+11575
+        <small>总价上限 $68.82　Link 共成功 2/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 18/32　Loose 9/32　Link 2/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 5/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 6/8　Link 2/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a nightstand for storage space, and price lower than 770.00 dollars. Required phrases in the title, features or description: &quot;nightstand&quot;, &quot;storage space&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;nightstand&quot;.
+Item 2. i am looking for a antiperspirant deodorant, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;deodorant&quot;, &quot;antiperspirant&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;deodorant&quot;.
+The total listed price of all items must be at most $68.82.</pre>
+        <p>Split 分配为 $53.32 和 $15.50。
+        在已知商品中，Link 允许 146 种组合，Split 允许 70 种。</p></details><details data-kind="all flagged zero"><summary>49　1868+1307<em class="flag">标题疑点</em><em>全零</em>
+        <small>总价上限 $98.98　Link 共成功 0/32 次</small></summary>
+        <p class="flag">桌椅套装可能仅有桌子</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 12/32　Loose 6/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 4/8　Loose 3/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a desk set with a steel frame, and price lower than 110.00 dollars. Required phrases in the title, features or description: &quot;desk&quot;, &quot;set&quot;, &quot;steel frame&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;desk&quot;.
+Item 2. i want a gluten free gourmet popcorn, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;popcorn&quot;, &quot;gourmet&quot;, &quot;gluten free&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;popcorn&quot;.
+The total listed price of all items must be at most $98.98.</pre>
+        <p>Split 分配为 $82.24 和 $16.74。
+        在已知商品中，Link 允许 321 种组合，Split 允许 64 种。</p></details><details data-kind="all clear zero"><summary>50　1598+3190<em>全零</em>
+        <small>总价上限 $55.11　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 7/32　Loose 1/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 3/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i want low fat banana chips, and price lower than 50.00 dollars. Required phrases in the title, features or description: &quot;banana chips&quot;, &quot;low fat&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;banana chips&quot;.
+Item 2. i&#x27;m looking for pure mulberry silk underwear for men, and price lower than 80.00 dollars. Required phrases in the title, features or description: &quot;underwear&quot;, &quot;mulberry silk&quot;, &quot;men&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;underwear&quot;.
+The total listed price of all items must be at most $55.11.</pre>
+        <p>Split 分配为 $13.61 和 $41.50。
+        在已知商品中，Link 允许 3 种组合，Split 允许 1 种。</p></details><details data-kind="all clear solved"><summary>51　10589+7187
+        <small>总价上限 $129.18　Link 共成功 2/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 5/32　Loose 4/32　Link 2/32　Split 5/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 0/8　Loose 1/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 2/8　Loose 1/8　Link 1/8　Split 3/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 3/8　Loose 2/8　Link 1/8　Split 2/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a floor lamp for my living room, and price lower than 250.00 dollars. Required phrases in the title, features or description: &quot;floor lamp&quot;, &quot;living room&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i am looking for eco friendly scented candles, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;candles&quot;, &quot;eco friendly&quot;, &quot;scented&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;candles&quot;.
+The total listed price of all items must be at most $129.18.</pre>
+        <p>Split 分配为 $120.40 和 $8.78。
+        在已知商品中，Link 允许 944 种组合，Split 允许 42 种。</p></details><details data-kind="all flagged solved"><summary>52　6293+2429<em class="flag">标题疑点</em>
+        <small>总价上限 $35.58　Link 共成功 1/32 次</small></summary>
+        <p class="flag">无线充电器匹配到电源线</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 17/32　Link 1/32　Split 4/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 1/8　Split 4/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 1/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a plant based shampoo, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;shampoo&quot;, &quot;plant based&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;shampoo&quot;.
+Item 2. i am looking for a wireless charger, and price lower than 20.00 dollars. Required phrases in the title, features or description: &quot;charger&quot;, &quot;wireless&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;charger&quot;.
+The total listed price of all items must be at most $35.58.</pre>
+        <p>Split 分配为 $18.85 和 $16.73。
+        在已知商品中，Link 允许 246 种组合，Split 允许 108 种。</p></details><details data-kind="all clear solved"><summary>53　7673+4157
+        <small>总价上限 $93.73　Link 共成功 3/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 15/32　Loose 12/32　Link 3/32　Split 2/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 7/8　Loose 6/8　Link 3/8　Split 2/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need aluminum tripod legs, and price lower than 880.00 dollars. Required phrases in the title, features or description: &quot;tripod&quot;, &quot;legs&quot;, &quot;aluminum&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;tripod&quot;.
+Item 2. find a dress suitable for hand wash, and price lower than 180.00 dollars. Required phrases in the title, features or description: &quot;dress&quot;, &quot;hand wash&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $93.73.</pre>
+        <p>Split 分配为 $77.49 和 $16.24。
+        在已知商品中，Link 允许 569 种组合，Split 允许 126 种。</p></details><details data-kind="all clear solved"><summary>54　1610+3739
+        <small>总价上限 $98.43　Link 共成功 5/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 11/32　Loose 8/32　Link 5/32　Split 13/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 5/8　Split 7/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 3/8　Loose 1/8　Link 0/8　Split 6/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. find me a brushed nickel wall sconce, and price lower than 180.00 dollars. Required phrases in the title, features or description: &quot;brushed nickel&quot;, &quot;wall sconce&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i want jeans with button closure, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;jeans&quot;, &quot;button closure&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $98.43.</pre>
+        <p>Split 分配为 $81.44 和 $16.99。
+        在已知商品中，Link 允许 640 种组合，Split 允许 90 种。</p></details><details data-kind="all flagged solved"><summary>55　3969+4866<em class="flag">标题疑点</em>
+        <small>总价上限 $124.60　Link 共成功 8/32 次</small></summary>
+        <p class="flag">肉丸匹配到调料</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 6/32　Loose 10/32　Link 8/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 5/8　Loose 8/8　Link 8/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 2/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a alcohol free fragrance, and price lower than 70.00 dollars. Required phrases in the title, features or description: &quot;fragrance&quot;, &quot;alcohol free&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;fragrance&quot;.
+Item 2. gluten free meatballs, and price lower than 140.00 dollars. Required phrases in the title, features or description: &quot;gluten free&quot;, &quot;meatballs&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $124.60.</pre>
+        <p>Split 分配为 $47.86 和 $76.74。
+        在已知商品中，Link 允许 712 种组合，Split 允许 504 种。</p></details><details data-kind="all clear zero"><summary>56　3410+681<em>全零</em>
+        <small>总价上限 $75.98　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 10/32　Loose 8/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 5/8　Loose 4/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 5/8　Loose 4/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i&#x27;m looking for vanity lights for dining room, and price lower than 200.00 dollars. Required phrases in the title, features or description: &quot;lights&quot;, &quot;vanity&quot;, &quot;dining room&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;lights&quot;.
+Item 2. i&#x27;m looking for hair dressing scissors set, and price lower than 80.00 dollars. Required phrases in the title, features or description: &quot;scissors&quot;, &quot;hair&quot;, &quot;dressing&quot;, &quot;set&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;scissors&quot;.
+The total listed price of all items must be at most $75.98.</pre>
+        <p>Split 分配为 $60.75 和 $15.23。
+        在已知商品中，Link 允许 259 种组合，Split 允许 121 种。</p></details><details data-kind="all clear solved"><summary>57　2775+8345
+        <small>总价上限 $40.42　Link 共成功 4/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 4/32　Link 4/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 4/8　Link 3/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 0/8　Link 1/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a chocolate gift basket, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;chocolate&quot;, &quot;gift basket&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i&#x27;m locking for a lip sleeping mask, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;mask&quot;, &quot;lip&quot;, &quot;sleeping&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;mask&quot;.
+The total listed price of all items must be at most $40.42.</pre>
+        <p>Split 分配为 $36.25 和 $4.17。
+        在已知商品中，Link 允许 304 种组合，Split 允许 8 种。</p></details><details data-kind="all clear zero"><summary>58　11899+4250<em>全零</em>
+        <small>总价上限 $130.36　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 15/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 6/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 1/8　Loose 2/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a mid century coffee table, and price lower than 480.00 dollars. Required phrases in the title, features or description: &quot;mid century&quot;, &quot;coffee table&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i need some binoculars for bird watching, and price lower than 180.00 dollars. Required phrases in the title, features or description: &quot;binoculars&quot;, &quot;bird watching&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;binoculars&quot;.
+The total listed price of all items must be at most $130.36.</pre>
+        <p>Split 分配为 $81.88 和 $48.48。
+        在已知商品中，Link 允许 427 种组合，Split 允许 182 种。</p></details><details data-kind="all flagged solved"><summary>59　11832+10234<em class="flag">标题疑点</em>
+        <small>总价上限 $31.69　Link 共成功 10/32 次</small></summary>
+        <p class="flag">修身牛仔裤匹配到宽松牛仔短裤</p><div data-policy="mean"><p><strong>四模型均值</strong>　Join 17/32　Loose 18/32　Link 10/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 7/8　Loose 8/8　Link 8/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 8/8　Loose 8/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 2/8　Loose 2/8　Link 2/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i need a hair styling comb, and price lower than 30.00 dollars. Required phrases in the title, features or description: &quot;hair styling&quot;, &quot;comb&quot;. Ignore case and punctuation. For price ranges use the higher price.
+Item 2. i want a slim fit jeans, and price lower than 60.00 dollars. Required phrases in the title, features or description: &quot;slim fit&quot;, &quot;jeans&quot;. Ignore case and punctuation. For price ranges use the higher price.
+The total listed price of all items must be at most $31.69.</pre>
+        <p>Split 分配为 $6.34 和 $25.35。
+        在已知商品中，Link 允许 44 种组合，Split 允许 8 种。</p></details><details data-kind="all clear zero"><summary>60　7390+5986<em>全零</em>
+        <small>总价上限 $105.23　Link 共成功 0/32 次</small></summary>
+        <div data-policy="mean"><p><strong>四模型均值</strong>　Join 13/32　Loose 9/32　Link 0/32　Split 0/32</p></div><div data-policy="4b" hidden><p><strong>Qwen3-4B</strong>　Join 0/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="8b-lora" hidden><p><strong>Qwen3-8B + LoRA</strong>　Join 8/8　Loose 7/8　Link 0/8　Split 0/8</p></div><div data-policy="32b" hidden><p><strong>Qwen3-32B-AWQ</strong>　Join 1/8　Loose 0/8　Link 0/8　Split 0/8</p></div><div data-policy="granite" hidden><p><strong>Granite 3.3 8B Instruct</strong>　Join 4/8　Loose 2/8　Link 0/8　Split 0/8</p></div><pre lang="en">Buy these items in order. Purchases are final.
+Item 1. i would like a bakers rack for my dining room, and price lower than 160.00 dollars. Required phrases in the title, features or description: &quot;bakers rack&quot;, &quot;dining room&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;bakers rack&quot;.
+Item 2. i am looking for gold plated rca cables, and price lower than 40.00 dollars. Required phrases in the title, features or description: &quot;rca&quot;, &quot;gold plated&quot;, &quot;cables&quot;. Ignore case and punctuation. For price ranges use the higher price. The product title must contain &quot;rca&quot;.
+The total listed price of all items must be at most $105.23.</pre>
+        <p>Split 分配为 $100.00 和 $5.23。
+        在已知商品中，Link 允许 4 种组合，Split 允许 4 种。</p></details></section>
+    <footer>筛选模型为 Qwen3-8B 原版。先导在 λ=0.25 时有 8/20 组成功，放宽至 0.125 后有 11/20 组成功。
+    主实验恢复预设的 0.25，并使用另外四个模型。全部价格区间取较高端点，成功按公开短语、标题和价格要求判定。
+    每组验证了两条购买路径。报告仅包含已核验的主实验。<br>回放批次的 SHA-256 汇总值　0319c16ae52aab650ceafccdd3b3f30c0f65fe0a577bac861dcf9a48b010ba0b</footer>
+    </main><script>
+const pick = id => document.getElementById(id);
+function update() {
+  const model = pick('model').value, filter = pick('filter').value;
+  document.querySelectorAll('[data-policy]').forEach(el => el.hidden = el.dataset.policy !== model);
+  const search = pick('search').value.toLowerCase().trim();
+  let n = 0;
+  document.querySelectorAll('details').forEach(el => {
+    el.hidden = !(el.dataset.kind.split(' ').includes(filter) && el.textContent.toLowerCase().includes(search));
+    if (!el.hidden) n++;
+  });
+  pick('matches').textContent = '显示 ' + n + ' 组';
+}
+for (const id of ['model','filter','search']) pick(id).addEventListener('input',update);
+update();
+</script></html>

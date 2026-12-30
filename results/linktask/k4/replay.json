@@ -1,0 +1,9 @@
+{
+  "replayed": {
+    "episodes": 3840,
+    "steps": 123873,
+    "purchases": 7563
+  },
+  "batches": 96,
+  "files_sha256": "7246d28976d36b74cd568ff199cf95c5511d76e134e8c12a1728ec7502e3a54d"
+}

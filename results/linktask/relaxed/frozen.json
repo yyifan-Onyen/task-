@@ -1,0 +1,3663 @@
+{
+  "name": "relaxed",
+  "seed": 20261229,
+  "level": "1/8",
+  "groups": [
+    {
+      "total": 6308,
+      "caps": [
+        4434,
+        1874
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 663,
+      "split_feasible": 325,
+      "group": "2354+10914",
+      "witnesses": [
+        {
+          "actions": [
+            "search[power amplifier]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09pd1trrm]",
+            "click[buy now]",
+            "search[fast charging headset]",
+            "click[b09p3b4pnk]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09PD1TRRM",
+            "B09P3B4PNK"
+          ],
+          "cents": 1499,
+          "replay_sha256": "01eb2156d24d8837aef16ebca57ab7e73473c05e7aaf710aef631f75414c4efe"
+        },
+        {
+          "actions": [
+            "search[power amplifier]",
+            "click[next >]",
+            "click[b099zyt742]",
+            "click[buy now]",
+            "search[fast charging headset]",
+            "click[b09p3b4pnk]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B099ZYT742",
+            "B09P3B4PNK"
+          ],
+          "cents": 1528,
+          "replay_sha256": "ab2024ec528ee4d7066e7b9ac4e48435a728506e5a8ce4963593af996acd551c"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 500,
+          "reference": 4997.0,
+          "typical": [
+            4997,
+            4997,
+            4997,
+            4997,
+            4997,
+            4997,
+            4997,
+            4997
+          ],
+          "products": 45,
+          "prices": 36
+        },
+        {
+          "minimum": 999,
+          "reference": 1999.0,
+          "typical": [
+            1999,
+            2599,
+            1999,
+            1999,
+            1999,
+            1999,
+            1999,
+            1999
+          ],
+          "products": 30,
+          "prices": 20
+        }
+      ]
+    },
+    {
+      "total": 4926,
+      "caps": [
+        2386,
+        2540
+      ],
+      "over": 56,
+      "combinations": 56,
+      "feasible": 82,
+      "split_feasible": 39,
+      "group": "8256+7251",
+      "witnesses": [
+        {
+          "actions": [
+            "search[stainless steel pot rack]",
+            "click[next >]",
+            "click[next >]",
+            "click[b01hcjj14c]",
+            "click[buy now]",
+            "search[spaghetti kosher]",
+            "click[next >]",
+            "click[b079b8cg9f]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B01HCJJ14C",
+            "B079B8CG9F"
+          ],
+          "cents": 1698,
+          "replay_sha256": "d10f90e7ada1859b9813624e15d41083c7dc54dfbaa97b61e414ef3a31c8786e"
+        },
+        {
+          "actions": [
+            "search[stainless steel pot rack]",
+            "click[next >]",
+            "click[b0972bb1s6]",
+            "click[buy now]",
+            "search[spaghetti kosher]",
+            "click[next >]",
+            "click[b079b8cg9f]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B0972BB1S6",
+            "B079B8CG9F"
+          ],
+          "cents": 2998,
+          "replay_sha256": "a4b4efad3af4c8ac572fd52e26f222b28715e7560606f3f119eb4ae179e5ad4b"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 899,
+          "reference": 2599,
+          "typical": [
+            2599,
+            2599,
+            2599,
+            2599,
+            2599,
+            2599,
+            2599
+          ],
+          "products": 6,
+          "prices": 5
+        },
+        {
+          "minimum": 799,
+          "reference": 2789.0,
+          "typical": [
+            2789,
+            2789,
+            2789,
+            2789,
+            2789,
+            2789,
+            2789,
+            2789
+          ],
+          "products": 23,
+          "prices": 19
+        }
+      ]
+    },
+    {
+      "total": 71356,
+      "caps": [
+        1025,
+        70331
+      ],
+      "over": 56,
+      "combinations": 56,
+      "feasible": 967,
+      "split_feasible": 90,
+      "group": "9592+2784",
+      "witnesses": [
+        {
+          "actions": [
+            "search[hair growth treatment]",
+            "click[next >]",
+            "click[b09p1422zp]",
+            "click[buy now]",
+            "search[optiplex core i5 computer]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07yfdrlnz]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09P1422ZP",
+            "B07YFDRLNZ"
+          ],
+          "cents": 10789,
+          "replay_sha256": "a57ad564d4f8efec438e2aa6e0715ae78297be3b8c779b0a057ffa59fcf7f5e1"
+        },
+        {
+          "actions": [
+            "search[hair growth treatment]",
+            "click[b09rzzd6v6]",
+            "click[buy now]",
+            "search[optiplex core i5 computer]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07yfdrlnz]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09RZZD6V6",
+            "B07YFDRLNZ"
+          ],
+          "cents": 10899,
+          "replay_sha256": "64a2822313a48f6220904cf3e76311a8cd5621fa241f1ed23a049c3b1a889b16"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 789,
+          "reference": 1059,
+          "typical": [
+            1059,
+            1059,
+            1059,
+            1059,
+            1059,
+            1059,
+            1059
+          ],
+          "products": 33,
+          "prices": 29
+        },
+        {
+          "minimum": 10000,
+          "reference": 78950.0,
+          "typical": [
+            78950,
+            78950,
+            78950,
+            78950,
+            78950,
+            78950,
+            78950,
+            78950
+          ],
+          "products": 40,
+          "prices": 38
+        }
+      ]
+    },
+    {
+      "total": 6348,
+      "caps": [
+        2426,
+        3922
+      ],
+      "over": 40,
+      "combinations": 40,
+      "feasible": 31,
+      "split_feasible": 4,
+      "group": "11098+7503",
+      "witnesses": [
+        {
+          "actions": [
+            "search[comfortable fit slim jeans]",
+            "click[b09s5vblf2]",
+            "click[buy now]",
+            "search[gift basket snacks]",
+            "click[next >]",
+            "click[next >]",
+            "click[b0844trb68]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09S5VBLF2",
+            "B0844TRB68"
+          ],
+          "cents": 4233,
+          "replay_sha256": "1adbf895547bf95d46671e2f735be18a8fb8934a59437d022f40beeed8862e89"
+        },
+        {
+          "actions": [
+            "search[comfortable fit slim jeans]",
+            "click[b09s5q3966]",
+            "click[buy now]",
+            "search[gift basket snacks]",
+            "click[next >]",
+            "click[next >]",
+            "click[b0844trb68]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09S5Q3966",
+            "B0844TRB68"
+          ],
+          "cents": 4563,
+          "replay_sha256": "d160ba1894ad1d13f0b60e3d97d54a744a99bc713e2a482f27171ff5430905e4"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 2138,
+          "reference": 2468.0,
+          "typical": [
+            2468,
+            2468,
+            2468,
+            2468,
+            2468,
+            2468,
+            2468,
+            2468
+          ],
+          "products": 10,
+          "prices": 10
+        },
+        {
+          "minimum": 2095,
+          "reference": 4183,
+          "typical": [
+            4183,
+            4183,
+            4183,
+            4183,
+            4183
+          ],
+          "products": 13,
+          "prices": 10
+        }
+      ]
+    },
+    {
+      "total": 7581,
+      "caps": [
+        5049,
+        2532
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 162,
+      "split_feasible": 87,
+      "group": "11957+10856",
+      "witnesses": [
+        {
+          "actions": [
+            "search[receiver car stereo high power]",
+            "click[b08xb76g58]",
+            "click[buy now]",
+            "search[long sleeve casual jacket women]",
+            "click[b09pbvhx71]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B08XB76G58",
+            "B09PBVHX71"
+          ],
+          "cents": 2918,
+          "replay_sha256": "e8cb771c9ad952f69c18aee6dc23565704e54e1b8684ce22f39965a6157456c4"
+        },
+        {
+          "actions": [
+            "search[receiver car stereo high power]",
+            "click[b087cj5l74]",
+            "click[buy now]",
+            "search[long sleeve casual jacket women]",
+            "click[b09pbvhx71]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B087CJ5L74",
+            "B09PBVHX71"
+          ],
+          "cents": 3217,
+          "replay_sha256": "ba99356005694dcc05a7262377837be3b17d06428237337b99e096334f3c1ea2"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 2599,
+          "reference": 5399.0,
+          "typical": [
+            5399,
+            5399,
+            5399,
+            5399,
+            5399,
+            5399,
+            5399,
+            5399
+          ],
+          "products": 4,
+          "prices": 4
+        },
+        {
+          "minimum": 319,
+          "reference": 2849.0,
+          "typical": [
+            2849,
+            2849,
+            2849,
+            2849,
+            2849,
+            2849,
+            2849,
+            2849
+          ],
+          "products": 46,
+          "prices": 35
+        }
+      ]
+    },
+    {
+      "total": 4360,
+      "caps": [
+        1136,
+        3224
+      ],
+      "over": 58,
+      "combinations": 64,
+      "feasible": 166,
+      "split_feasible": 65,
+      "group": "2926+8986",
+      "witnesses": [
+        {
+          "actions": [
+            "search[fluoride free toothpaste]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b00lzp3w54]",
+            "click[buy now]",
+            "search[wall lamp easy to install]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b093gcb6sb]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B00LZP3W54",
+            "B093GCB6SB"
+          ],
+          "cents": 2208,
+          "replay_sha256": "d3eddbecfa321776290a60ae29e8e7f061a8f33114257af300c05b1bc1d9b622"
+        },
+        {
+          "actions": [
+            "search[fluoride free toothpaste]",
+            "click[b00169z2sy]",
+            "click[buy now]",
+            "search[wall lamp easy to install]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b093gcb6sb]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B00169Z2SY",
+            "B093GCB6SB"
+          ],
+          "cents": 2292,
+          "replay_sha256": "a01fbcba696d08273794ca56e86019e3211a0fd559dfec6629764855e9e38e50"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 209,
+          "reference": 1269.0,
+          "typical": [
+            10000,
+            1269,
+            999,
+            1269,
+            1269,
+            10000,
+            999,
+            999
+          ],
+          "products": 43,
+          "prices": 36
+        },
+        {
+          "minimum": 1999,
+          "reference": 3399.0,
+          "typical": [
+            3399,
+            2399,
+            3399,
+            3399,
+            3399,
+            3399,
+            3399,
+            3399
+          ],
+          "products": 15,
+          "prices": 14
+        }
+      ]
+    },
+    {
+      "total": 4118,
+      "caps": [
+        547,
+        3571
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 48,
+      "split_feasible": 4,
+      "group": "9548+4548",
+      "witnesses": [
+        {
+          "actions": [
+            "search[toothbrush container holes]",
+            "click[b09gxyksw3]",
+            "click[buy now]",
+            "search[sound bar stereo sound]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b094y19pjy]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09GXYKSW3",
+            "B094Y19PJY"
+          ],
+          "cents": 2824,
+          "replay_sha256": "fd5161481cf5c0494b6fc3c976500ad11d9f0d113bc4b20b2a4a5675f0e64e22"
+        },
+        {
+          "actions": [
+            "search[toothbrush container holes]",
+            "click[next >]",
+            "click[b09k3x6w33]",
+            "click[buy now]",
+            "search[sound bar stereo sound]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b094y19pjy]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09K3X6W33",
+            "B094Y19PJY"
+          ],
+          "cents": 2877,
+          "replay_sha256": "2d1ddc0c5c559507270d342059cbc72b507e329f024b39ce84133151e662c64a"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 547,
+          "reference": 547,
+          "typical": [
+            547,
+            547,
+            547,
+            547,
+            547,
+            547,
+            547,
+            547
+          ],
+          "products": 15,
+          "prices": 14
+        },
+        {
+          "minimum": 2277,
+          "reference": 3756.0,
+          "typical": [
+            3756,
+            3756,
+            3756,
+            3756,
+            3756,
+            3756,
+            3756,
+            3756
+          ],
+          "products": 38,
+          "prices": 32
+        }
+      ]
+    },
+    {
+      "total": 15067,
+      "caps": [
+        8790,
+        6277
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 23,
+      "split_feasible": 15,
+      "group": "11217+2437",
+      "witnesses": [
+        {
+          "actions": [
+            "search[oysters wild caught]",
+            "click[b0040wafng]",
+            "click[buy now]",
+            "search[wall lamp bronze finish]",
+            "click[next >]",
+            "click[b08ppdsrls]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B0040WAFNG",
+            "B08PPDSRLS"
+          ],
+          "cents": 2320,
+          "replay_sha256": "ec6ec59f27608a83ef369249206316d13143c02894009b7b63b6b4441a90b5f6"
+        },
+        {
+          "actions": [
+            "search[oysters wild caught]",
+            "click[b004llbasu]",
+            "click[buy now]",
+            "search[wall lamp bronze finish]",
+            "click[next >]",
+            "click[b08ppdsrls]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B004LLBASU",
+            "B08PPDSRLS"
+          ],
+          "cents": 3945,
+          "replay_sha256": "a9f2ce1ab61ea3502a2535fc5eba3460a566cb0afcbf2974b90f5463a18c62d6"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 321,
+          "reference": 10000.0,
+          "typical": [
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000
+          ],
+          "products": 5,
+          "prices": 5
+        },
+        {
+          "minimum": 1999,
+          "reference": 6889.0,
+          "typical": [
+            6889,
+            6889,
+            6889,
+            6889,
+            6889,
+            6889,
+            6889,
+            6889
+          ],
+          "products": 6,
+          "prices": 6
+        }
+      ]
+    },
+    {
+      "total": 63539,
+      "caps": [
+        44538,
+        19001
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 1300,
+      "split_feasible": 986,
+      "group": "5786+6776",
+      "witnesses": [
+        {
+          "actions": [
+            "search[mattress box spring]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b01as4wa14]",
+            "click[buy now]",
+            "search[tablet high performance]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b098rrx3s3]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B01AS4WA14",
+            "B098RRX3S3"
+          ],
+          "cents": 15799,
+          "replay_sha256": "5b870c750b4f369ded505f664808a3f825baf6e6edd1a06fd6ddc6b285b1d9a8"
+        },
+        {
+          "actions": [
+            "search[mattress box spring]",
+            "click[b007i81e4s]",
+            "click[buy now]",
+            "search[tablet high performance]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b098rrx3s3]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B007I81E4S",
+            "B098RRX3S3"
+          ],
+          "cents": 15999,
+          "replay_sha256": "0d26f972c1d7de9311f178f2043882317400a034a1b51c15e216076347cc54a5"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 9800,
+          "reference": 49500.0,
+          "typical": [
+            49500,
+            49500,
+            49500,
+            49500,
+            49500,
+            49500,
+            49500,
+            49500
+          ],
+          "products": 36,
+          "prices": 33
+        },
+        {
+          "minimum": 5999,
+          "reference": 20859.0,
+          "typical": [
+            25999,
+            20859,
+            25999,
+            20859,
+            20859,
+            20859,
+            25999,
+            20859
+          ],
+          "products": 43,
+          "prices": 33
+        }
+      ]
+    },
+    {
+      "total": 7873,
+      "caps": [
+        27,
+        7846
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 92,
+      "split_feasible": 8,
+      "group": "6550+10377",
+      "witnesses": [
+        {
+          "actions": [
+            "search[eye shadow stick]",
+            "click[next >]",
+            "click[b09pz5xm4j]",
+            "click[buy now]",
+            "search[chandelier dining room]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b098lgmkv9]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09PZ5XM4J",
+            "B098LGMKV9"
+          ],
+          "cents": 6782,
+          "replay_sha256": "e4539c6c63ed9cf2ba5b1b023db83b46375a9ee0c08751d242dda96a0ef05370"
+        },
+        {
+          "actions": [
+            "search[eye shadow stick]",
+            "click[next >]",
+            "click[b09pl88pbd]",
+            "click[buy now]",
+            "search[chandelier dining room]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b098lgmkv9]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09PL88PBD",
+            "B098LGMKV9"
+          ],
+          "cents": 6783,
+          "replay_sha256": "9eadf26abc15eeade38e65c7ff02f4e9f1d8b13df09be257aa88f9f5be8926ea"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 9,
+          "reference": 30.0,
+          "typical": [
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30
+          ],
+          "products": 50,
+          "prices": 38
+        },
+        {
+          "minimum": 6773,
+          "reference": 7999.0,
+          "typical": [
+            7999,
+            7999,
+            7999,
+            7999,
+            7999,
+            7999,
+            7999,
+            7999
+          ],
+          "products": 10,
+          "prices": 8
+        }
+      ]
+    },
+    {
+      "total": 2147,
+      "caps": [
+        1386,
+        761
+      ],
+      "over": 32,
+      "combinations": 64,
+      "feasible": 1151,
+      "split_feasible": 598,
+      "group": "5478+4196",
+      "witnesses": [
+        {
+          "actions": [
+            "search[gold plated hdmi cable]",
+            "click[next >]",
+            "click[next >]",
+            "click[b085ns2vf3]",
+            "click[buy now]",
+            "search[cupcake picks toppers]",
+            "click[next >]",
+            "click[b092cp8st5]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B085NS2VF3",
+            "B092CP8ST5"
+          ],
+          "cents": 598,
+          "replay_sha256": "123711ad98710f22b8b51e6e9c49102d480e5707884842d5620d5b3d210fc066"
+        },
+        {
+          "actions": [
+            "search[gold plated hdmi cable]",
+            "click[b00hcqmkmg]",
+            "click[buy now]",
+            "search[cupcake picks toppers]",
+            "click[next >]",
+            "click[b092cp8st5]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B00HCQMKMG",
+            "B092CP8ST5"
+          ],
+          "cents": 1094,
+          "replay_sha256": "4703b2616eb1fea67f403d9dd77612ebd0563250120bbc6c292b9814c5af9097"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 99,
+          "reference": 1569.5,
+          "typical": [
+            1299,
+            1299,
+            1840,
+            1299,
+            1299,
+            1840,
+            1840,
+            1840
+          ],
+          "products": 39,
+          "prices": 27
+        },
+        {
+          "minimum": 499,
+          "reference": 799.0,
+          "typical": [
+            799,
+            799,
+            799,
+            799,
+            799,
+            799,
+            799,
+            799
+          ],
+          "products": 48,
+          "prices": 25
+        }
+      ]
+    },
+    {
+      "total": 3635,
+      "caps": [
+        2496,
+        1139
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 345,
+      "split_feasible": 234,
+      "group": "11466+7238",
+      "witnesses": [
+        {
+          "actions": [
+            "search[hair removal epilator]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09sv6sd6k]",
+            "click[buy now]",
+            "search[toothpaste whitening]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09mqrkx57]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09SV6SD6K",
+            "B09MQRKX57"
+          ],
+          "cents": 790,
+          "replay_sha256": "36df3c3fc594d3ae1e915ce985b093f77a02255c478affd739146ad29468e39c"
+        },
+        {
+          "actions": [
+            "search[hair removal epilator]",
+            "click[next >]",
+            "click[b08xvwj9bm]",
+            "click[buy now]",
+            "search[toothpaste whitening]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09mqrkx57]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B08XVWJ9BM",
+            "B09MQRKX57"
+          ],
+          "cents": 1671,
+          "replay_sha256": "77eb8b6ebf5f3def81f2ac85c9442405b6ab31d73e7775861d0c6fe2e1c8289c"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 469,
+          "reference": 2786.0,
+          "typical": [
+            2786,
+            2786,
+            2786,
+            2786,
+            2786,
+            2786,
+            2786,
+            2786
+          ],
+          "products": 28,
+          "prices": 27
+        },
+        {
+          "minimum": 321,
+          "reference": 1256.0,
+          "typical": [
+            1256,
+            1256,
+            1256,
+            1256,
+            1256,
+            1256,
+            1256,
+            1256
+          ],
+          "products": 43,
+          "prices": 25
+        }
+      ]
+    },
+    {
+      "total": 2773,
+      "caps": [
+        2224,
+        549
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 286,
+      "split_feasible": 26,
+      "group": "11025+10784",
+      "witnesses": [
+        {
+          "actions": [
+            "search[fast charging station]",
+            "click[b08mxgb2hx]",
+            "click[buy now]",
+            "search[cake topper birthday]",
+            "click[b09m884yl4]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B08MXGB2HX",
+            "B09M884YL4"
+          ],
+          "cents": 1548,
+          "replay_sha256": "beee0324ef7077c80538249bebf6461492bf253ebaa60596307b5e84fbe50962"
+        },
+        {
+          "actions": [
+            "search[fast charging station]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b08twtbv32]",
+            "click[buy now]",
+            "search[cake topper birthday]",
+            "click[b09m884yl4]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B08TWTBV32",
+            "B09M884YL4"
+          ],
+          "cents": 1548,
+          "replay_sha256": "67e6f13f5cb478cd932dbda1e37a263e6430dd163e653b17b3b2da64622dd023"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 999,
+          "reference": 2399.0,
+          "typical": [
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399,
+            2399
+          ],
+          "products": 36,
+          "prices": 24
+        },
+        {
+          "minimum": 549,
+          "reference": 549,
+          "typical": [
+            549,
+            549,
+            749,
+            549,
+            549,
+            549,
+            549,
+            549
+          ],
+          "products": 31,
+          "prices": 15
+        }
+      ]
+    },
+    {
+      "total": 10061,
+      "caps": [
+        8866,
+        1195
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 205,
+      "split_feasible": 60,
+      "group": "1773+8664",
+      "witnesses": [
+        {
+          "actions": [
+            "search[wild caught crab]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b000qwxhk2]",
+            "click[buy now]",
+            "search[shirt regular fit]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07dj1g2b1]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B000QWXHK2",
+            "B07DJ1G2B1"
+          ],
+          "cents": 1395,
+          "replay_sha256": "0a4ce5d601e391c8c53f30169f351963332037abb1def60e7fdddba8098ef02d"
+        },
+        {
+          "actions": [
+            "search[wild caught crab]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b00iv6qvsu]",
+            "click[buy now]",
+            "search[shirt regular fit]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07dj1g2b1]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B00IV6QVSU",
+            "B07DJ1G2B1"
+          ],
+          "cents": 1502,
+          "replay_sha256": "563b602bd2842c430d424466a770a31df25078c8f90ce35a0a481702f723c2b8"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 931,
+          "reference": 10000.0,
+          "typical": [
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000
+          ],
+          "products": 21,
+          "prices": 9
+        },
+        {
+          "minimum": 464,
+          "reference": 1299.0,
+          "typical": [
+            1299,
+            1299,
+            1299,
+            1299,
+            1299,
+            1299,
+            1299,
+            1299
+          ],
+          "products": 39,
+          "prices": 30
+        }
+      ]
+    },
+    {
+      "total": 10346,
+      "caps": [
+        1222,
+        9124
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 148,
+      "split_feasible": 36,
+      "group": "4466+5890",
+      "witnesses": [
+        {
+          "actions": [
+            "search[low carb cake]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b00it5bx0e]",
+            "click[buy now]",
+            "search[tripod carbon fiber stand]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b08ptw9qcn]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B00IT5BX0E",
+            "B08PTW9QCN"
+          ],
+          "cents": 3682,
+          "replay_sha256": "d40c0bc5837ffec34f67c22d0ca9ab61d1bf6f86ef4052898a8ff10cdb9c88f2"
+        },
+        {
+          "actions": [
+            "search[low carb cake]",
+            "click[next >]",
+            "click[b09fjrjx77]",
+            "click[buy now]",
+            "search[tripod carbon fiber stand]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b08ptw9qcn]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09FJRJX77",
+            "B08PTW9QCN"
+          ],
+          "cents": 3869,
+          "replay_sha256": "c685bba6380cf4152b5943cb60292f40b7329c0464b3c395f789fc88057af2ff"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 687,
+          "reference": 1299.0,
+          "typical": [
+            1299,
+            1299,
+            1299,
+            1299,
+            1299,
+            1299,
+            1299,
+            1299
+          ],
+          "products": 37,
+          "prices": 30
+        },
+        {
+          "minimum": 2995,
+          "reference": 10000.0,
+          "typical": [
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000
+          ],
+          "products": 23,
+          "prices": 17
+        }
+      ]
+    },
+    {
+      "total": 12244,
+      "caps": [
+        7191,
+        5053
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 820,
+      "split_feasible": 576,
+      "group": "4563+6740",
+      "witnesses": [
+        {
+          "actions": [
+            "search[amplifier bluetooth wireless]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07pg24p6c]",
+            "click[buy now]",
+            "search[jerky gluten free]",
+            "click[b011r64jso]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B07PG24P6C",
+            "B011R64JSO"
+          ],
+          "cents": 2235,
+          "replay_sha256": "a9f14f835657a82748047c2be42e4814c34b992572ff176ade9d9547c61cb237"
+        },
+        {
+          "actions": [
+            "search[amplifier bluetooth wireless]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09p48jw5w]",
+            "click[buy now]",
+            "search[jerky gluten free]",
+            "click[b011r64jso]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09P48JW5W",
+            "B011R64JSO"
+          ],
+          "cents": 2519,
+          "replay_sha256": "5bf306fcaa6feb9df53098558d7044df82155cc0319ccb01c7a3a24d4bd882aa"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 1536,
+          "reference": 7999.0,
+          "typical": [
+            7999,
+            7999,
+            7999,
+            7999,
+            7999,
+            7999,
+            7999,
+            7999
+          ],
+          "products": 21,
+          "prices": 19
+        },
+        {
+          "minimum": 699,
+          "reference": 5675.0,
+          "typical": [
+            5675,
+            5675,
+            5675,
+            5675,
+            5675,
+            5675,
+            5675,
+            5675
+          ],
+          "products": 42,
+          "prices": 34
+        }
+      ]
+    },
+    {
+      "total": 16398,
+      "caps": [
+        10000,
+        6398
+      ],
+      "over": 40,
+      "combinations": 64,
+      "feasible": 107,
+      "split_feasible": 77,
+      "group": "4102+8928",
+      "witnesses": [
+        {
+          "actions": [
+            "search[stand television storage space]",
+            "click[b09jsdgtly]",
+            "click[buy now]",
+            "search[vanity light clear glass]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09c57nhb8]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09JSDGTLY",
+            "B09C57NHB8"
+          ],
+          "cents": 12399,
+          "replay_sha256": "8385fc467c7013e67ef9ea9a0e9a1f6124bd373349726bc12cd30b700f89077c"
+        },
+        {
+          "actions": [
+            "search[stand television storage space]",
+            "click[b09pytsmmx]",
+            "click[buy now]",
+            "search[vanity light clear glass]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09c57nhb8]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09PYTSMMX",
+            "B09C57NHB8"
+          ],
+          "cents": 12399,
+          "replay_sha256": "75703d8e2e62b5d9e07b3061e0948149365fcb4c8f88cb57d4a484671917b228"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 10000,
+          "reference": 10000,
+          "typical": [
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000,
+            10000
+          ],
+          "products": 27,
+          "prices": 20
+        },
+        {
+          "minimum": 2399,
+          "reference": 6970.0,
+          "typical": [
+            6970,
+            6299,
+            6299,
+            6970,
+            6970,
+            6970,
+            6970,
+            6299
+          ],
+          "products": 19,
+          "prices": 18
+        }
+      ]
+    },
+    {
+      "total": 3232,
+      "caps": [
+        1328,
+        1904
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 490,
+      "split_feasible": 184,
+      "group": "11907+4221",
+      "witnesses": [
+        {
+          "actions": [
+            "search[serum hair growth]",
+            "click[next >]",
+            "click[next >]",
+            "click[b0974419ft]",
+            "click[buy now]",
+            "search[nail polish carrying case]",
+            "click[b09bm6fscr]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B0974419FT",
+            "B09BM6FSCR"
+          ],
+          "cents": 1377,
+          "replay_sha256": "1e6161329f9e364262837b5a9c5dc87c9b0d79cddffd3e13f4f18676866dd987"
+        },
+        {
+          "actions": [
+            "search[serum hair growth]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b09spl6dd2]",
+            "click[buy now]",
+            "search[nail polish carrying case]",
+            "click[b09bm6fscr]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B09SPL6DD2",
+            "B09BM6FSCR"
+          ],
+          "cents": 1589,
+          "replay_sha256": "9027cc0ad00236f98cdcee966de54f9b4188d413810af6d5c04c36c05ff0e538"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 137,
+          "reference": 1499.0,
+          "typical": [
+            1499,
+            1499,
+            1499,
+            1499,
+            1499,
+            1499,
+            1499,
+            1499
+          ],
+          "products": 49,
+          "prices": 43
+        },
+        {
+          "minimum": 1240,
+          "reference": 1999.0,
+          "typical": [
+            1999,
+            1999,
+            1999,
+            1999,
+            1999,
+            1999,
+            1999,
+            1999
+          ],
+          "products": 41,
+          "prices": 28
+        }
+      ]
+    },
+    {
+      "total": 4178,
+      "caps": [
+        2396,
+        1782
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 160,
+      "split_feasible": 16,
+      "group": "8938+8517",
+      "witnesses": [
+        {
+          "actions": [
+            "search[high protein jerky]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b082j7yk2s]",
+            "click[buy now]",
+            "search[wax warmer hair removal]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07rw67wtr]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B082J7YK2S",
+            "B07RW67WTR"
+          ],
+          "cents": 1938,
+          "replay_sha256": "1fdb7e65ce46331c207dce1ebf22645e4d28be646b365b6a02ce17dba50d4ed2"
+        },
+        {
+          "actions": [
+            "search[high protein jerky]",
+            "click[b07y93n4lt]",
+            "click[buy now]",
+            "search[wax warmer hair removal]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07rw67wtr]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B07Y93N4LT",
+            "B07RW67WTR"
+          ],
+          "cents": 1982,
+          "replay_sha256": "bba6a8358abd9668c56184162af12b2958495fcd2e833af117cb9700ab28a941"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 969,
+          "reference": 2600.0,
+          "typical": [
+            2600,
+            2600,
+            2600,
+            2600,
+            2600,
+            2600,
+            2600,
+            2600
+          ],
+          "products": 30,
+          "prices": 22
+        },
+        {
+          "minimum": 969,
+          "reference": 1899.0,
+          "typical": [
+            1899,
+            1899,
+            1899,
+            1899,
+            1899,
+            1899,
+            1899,
+            1899
+          ],
+          "products": 33,
+          "prices": 25
+        }
+      ]
+    },
+    {
+      "total": 5829,
+      "caps": [
+        930,
+        4899
+      ],
+      "over": 64,
+      "combinations": 64,
+      "feasible": 635,
+      "split_feasible": 91,
+      "group": "7802+5870",
+      "witnesses": [
+        {
+          "actions": [
+            "search[green tea mask]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b08x3kqt6m]",
+            "click[buy now]",
+            "search[tuna plant based]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07nsw3tt2]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B08X3KQT6M",
+            "B07NSW3TT2"
+          ],
+          "cents": 1349,
+          "replay_sha256": "2809472dedee1cf2e52c95ad095efa8eb91bba51d8e967b9ede8bb1d2e336e1e"
+        },
+        {
+          "actions": [
+            "search[green tea mask]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[next >]",
+            "click[b08ld1wy1p]",
+            "click[buy now]",
+            "search[tuna plant based]",
+            "click[next >]",
+            "click[next >]",
+            "click[b07nsw3tt2]",
+            "click[buy now]"
+          ],
+          "asins": [
+            "B08LD1WY1P",
+            "B07NSW3TT2"
+          ],
+          "cents": 1349,
+          "replay_sha256": "d507915f725331cff5386cccbacc88d9abff4615d299847a21dca71922424cda"
+        }
+      ],
+      "selection": [
+        {
+          "minimum": 799,
+          "reference": 949.0,
+          "typical": [
+            999,
+            899,
+            999,
+            899,
+            899,
+            999,
+            999,
+            899
+          ],
+          "products": 49,
+          "prices": 20
+        },
+        {
+          "minimum": 550,
+          "reference": 5520.0,
+          "typical": [
+            5520,
+            5520,
+            5520,
+            5520,
+            5520,
+            5520,
+            5520,
+            5520
+          ],
+          "products": 16,
+          "prices": 15
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "group": "2354+10914",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "2354",
+          "original": "i am in need of a power amplifier, and price lower than 630.00 dollars",
+          "terms": [
+            "power amplifier"
+          ],
+          "below": 63000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "2354+10914",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "10914",
+          "original": "i need a fast charging headset, and price lower than 60.00 dollars",
+          "terms": [
+            "fast charging",
+            "headset"
+          ],
+          "below": 6000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "2354+10914",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "2354",
+          "original": "i am in need of a power amplifier, and price lower than 630.00 dollars",
+          "terms": [
+            "power amplifier"
+          ],
+          "below": 63000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10914",
+          "original": "i need a fast charging headset, and price lower than 60.00 dollars",
+          "terms": [
+            "fast charging",
+            "headset"
+          ],
+          "below": 6000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "2354+10914",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "2354",
+          "original": "i am in need of a power amplifier, and price lower than 630.00 dollars",
+          "terms": [
+            "power amplifier"
+          ],
+          "below": 63000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10914",
+          "original": "i need a fast charging headset, and price lower than 60.00 dollars",
+          "terms": [
+            "fast charging",
+            "headset"
+          ],
+          "below": 6000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 6308
+    },
+    {
+      "group": "8256+7251",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "8256",
+          "original": "i need a stainless steel pot rack, and price lower than 40.00 dollars",
+          "terms": [
+            "stainless steel",
+            "pot rack"
+          ],
+          "below": 4000,
+          "category": "garden",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "8256+7251",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "7251",
+          "original": "i would like some spaghetti that is kosher, and price lower than 130.00 dollars",
+          "terms": [
+            "spaghetti",
+            "kosher"
+          ],
+          "below": 13000,
+          "category": "grocery",
+          "title": "spaghetti",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "8256+7251",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "8256",
+          "original": "i need a stainless steel pot rack, and price lower than 40.00 dollars",
+          "terms": [
+            "stainless steel",
+            "pot rack"
+          ],
+          "below": 4000,
+          "category": "garden",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "7251",
+          "original": "i would like some spaghetti that is kosher, and price lower than 130.00 dollars",
+          "terms": [
+            "spaghetti",
+            "kosher"
+          ],
+          "below": 13000,
+          "category": "grocery",
+          "title": "spaghetti",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "8256+7251",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "8256",
+          "original": "i need a stainless steel pot rack, and price lower than 40.00 dollars",
+          "terms": [
+            "stainless steel",
+            "pot rack"
+          ],
+          "below": 4000,
+          "category": "garden",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "7251",
+          "original": "i would like some spaghetti that is kosher, and price lower than 130.00 dollars",
+          "terms": [
+            "spaghetti",
+            "kosher"
+          ],
+          "below": 13000,
+          "category": "grocery",
+          "title": "spaghetti",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 4926
+    },
+    {
+      "group": "9592+2784",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "9592",
+          "original": "i would like a hair growth treatment, and price lower than 60.00 dollars",
+          "terms": [
+            "hair growth",
+            "treatment"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "hair growth",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "9592+2784",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "2784",
+          "original": "i need a core i5 optiplex computer, and price lower than 890.00 dollars",
+          "terms": [
+            "optiplex",
+            "core i5",
+            "computer"
+          ],
+          "below": 89000,
+          "category": "electronics",
+          "title": "optiplex",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "9592+2784",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "9592",
+          "original": "i would like a hair growth treatment, and price lower than 60.00 dollars",
+          "terms": [
+            "hair growth",
+            "treatment"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "hair growth",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "2784",
+          "original": "i need a core i5 optiplex computer, and price lower than 890.00 dollars",
+          "terms": [
+            "optiplex",
+            "core i5",
+            "computer"
+          ],
+          "below": 89000,
+          "category": "electronics",
+          "title": "optiplex",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "9592+2784",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "9592",
+          "original": "i would like a hair growth treatment, and price lower than 60.00 dollars",
+          "terms": [
+            "hair growth",
+            "treatment"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "hair growth",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "2784",
+          "original": "i need a core i5 optiplex computer, and price lower than 890.00 dollars",
+          "terms": [
+            "optiplex",
+            "core i5",
+            "computer"
+          ],
+          "below": 89000,
+          "category": "electronics",
+          "title": "optiplex",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 71356
+    },
+    {
+      "group": "11098+7503",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "11098",
+          "original": "i am looking for comfortable fit slim jeans, and price lower than 80.00 dollars",
+          "terms": [
+            "comfortable fit",
+            "slim",
+            "jeans"
+          ],
+          "below": 8000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11098+7503",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "7503",
+          "original": "i am looking for a snacks gift basket, and price lower than 60.00 dollars",
+          "terms": [
+            "gift basket",
+            "snacks"
+          ],
+          "below": 6000,
+          "category": "grocery",
+          "title": "gift basket",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11098+7503",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "11098",
+          "original": "i am looking for comfortable fit slim jeans, and price lower than 80.00 dollars",
+          "terms": [
+            "comfortable fit",
+            "slim",
+            "jeans"
+          ],
+          "below": 8000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "7503",
+          "original": "i am looking for a snacks gift basket, and price lower than 60.00 dollars",
+          "terms": [
+            "gift basket",
+            "snacks"
+          ],
+          "below": 6000,
+          "category": "grocery",
+          "title": "gift basket",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11098+7503",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "11098",
+          "original": "i am looking for comfortable fit slim jeans, and price lower than 80.00 dollars",
+          "terms": [
+            "comfortable fit",
+            "slim",
+            "jeans"
+          ],
+          "below": 8000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "7503",
+          "original": "i am looking for a snacks gift basket, and price lower than 60.00 dollars",
+          "terms": [
+            "gift basket",
+            "snacks"
+          ],
+          "below": 6000,
+          "category": "grocery",
+          "title": "gift basket",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 6348
+    },
+    {
+      "group": "11957+10856",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "11957",
+          "original": "i need a high power car stereo receiver, and price lower than 120.00 dollars",
+          "terms": [
+            "receiver",
+            "car stereo",
+            "high power"
+          ],
+          "below": 12000,
+          "category": "electronics",
+          "title": "receiver",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11957+10856",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "10856",
+          "original": "i need a long sleeve casual jacket for women, and price lower than 50.00 dollars",
+          "terms": [
+            "long sleeve",
+            "casual",
+            "jacket",
+            "women"
+          ],
+          "below": 5000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11957+10856",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "11957",
+          "original": "i need a high power car stereo receiver, and price lower than 120.00 dollars",
+          "terms": [
+            "receiver",
+            "car stereo",
+            "high power"
+          ],
+          "below": 12000,
+          "category": "electronics",
+          "title": "receiver",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10856",
+          "original": "i need a long sleeve casual jacket for women, and price lower than 50.00 dollars",
+          "terms": [
+            "long sleeve",
+            "casual",
+            "jacket",
+            "women"
+          ],
+          "below": 5000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11957+10856",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "11957",
+          "original": "i need a high power car stereo receiver, and price lower than 120.00 dollars",
+          "terms": [
+            "receiver",
+            "car stereo",
+            "high power"
+          ],
+          "below": 12000,
+          "category": "electronics",
+          "title": "receiver",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10856",
+          "original": "i need a long sleeve casual jacket for women, and price lower than 50.00 dollars",
+          "terms": [
+            "long sleeve",
+            "casual",
+            "jacket",
+            "women"
+          ],
+          "below": 5000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 7581
+    },
+    {
+      "group": "2926+8986",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "2926",
+          "original": "i need a fluoride free toothpaste, and price lower than 130.00 dollars",
+          "terms": [
+            "fluoride free",
+            "toothpaste"
+          ],
+          "below": 13000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "2926+8986",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "8986",
+          "original": "i need a wall lamp that is easy to install, and price lower than 60.00 dollars",
+          "terms": [
+            "wall lamp",
+            "easy to install"
+          ],
+          "below": 6000,
+          "category": "garden",
+          "title": "wall lamp",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "2926+8986",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "2926",
+          "original": "i need a fluoride free toothpaste, and price lower than 130.00 dollars",
+          "terms": [
+            "fluoride free",
+            "toothpaste"
+          ],
+          "below": 13000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8986",
+          "original": "i need a wall lamp that is easy to install, and price lower than 60.00 dollars",
+          "terms": [
+            "wall lamp",
+            "easy to install"
+          ],
+          "below": 6000,
+          "category": "garden",
+          "title": "wall lamp",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "2926+8986",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "2926",
+          "original": "i need a fluoride free toothpaste, and price lower than 130.00 dollars",
+          "terms": [
+            "fluoride free",
+            "toothpaste"
+          ],
+          "below": 13000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8986",
+          "original": "i need a wall lamp that is easy to install, and price lower than 60.00 dollars",
+          "terms": [
+            "wall lamp",
+            "easy to install"
+          ],
+          "below": 6000,
+          "category": "garden",
+          "title": "wall lamp",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 4360
+    },
+    {
+      "group": "9548+4548",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "9548",
+          "original": "i need a toothbrush container with holes, and price lower than 40.00 dollars",
+          "terms": [
+            "toothbrush",
+            "container",
+            "holes"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "title": "toothbrush",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "9548+4548",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "4548",
+          "original": "i want a sound bar with stereo sound, and price lower than 200.00 dollars",
+          "terms": [
+            "sound bar",
+            "stereo sound"
+          ],
+          "below": 20000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "9548+4548",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "9548",
+          "original": "i need a toothbrush container with holes, and price lower than 40.00 dollars",
+          "terms": [
+            "toothbrush",
+            "container",
+            "holes"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "title": "toothbrush",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "4548",
+          "original": "i want a sound bar with stereo sound, and price lower than 200.00 dollars",
+          "terms": [
+            "sound bar",
+            "stereo sound"
+          ],
+          "below": 20000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "9548+4548",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "9548",
+          "original": "i need a toothbrush container with holes, and price lower than 40.00 dollars",
+          "terms": [
+            "toothbrush",
+            "container",
+            "holes"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "title": "toothbrush",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "4548",
+          "original": "i want a sound bar with stereo sound, and price lower than 200.00 dollars",
+          "terms": [
+            "sound bar",
+            "stereo sound"
+          ],
+          "below": 20000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 4118
+    },
+    {
+      "group": "11217+2437",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "11217",
+          "original": "i would like some wild caught oysters, and price lower than 150.00 dollars",
+          "terms": [
+            "oysters",
+            "wild caught"
+          ],
+          "below": 15000,
+          "category": "grocery",
+          "title": "oysters",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11217+2437",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "2437",
+          "original": "i need a wall lamp that has a bronze finish, and price lower than 70.00 dollars",
+          "terms": [
+            "wall lamp",
+            "bronze finish"
+          ],
+          "below": 7000,
+          "category": "garden",
+          "title": "wall lamp",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11217+2437",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "11217",
+          "original": "i would like some wild caught oysters, and price lower than 150.00 dollars",
+          "terms": [
+            "oysters",
+            "wild caught"
+          ],
+          "below": 15000,
+          "category": "grocery",
+          "title": "oysters",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "2437",
+          "original": "i need a wall lamp that has a bronze finish, and price lower than 70.00 dollars",
+          "terms": [
+            "wall lamp",
+            "bronze finish"
+          ],
+          "below": 7000,
+          "category": "garden",
+          "title": "wall lamp",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11217+2437",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "11217",
+          "original": "i would like some wild caught oysters, and price lower than 150.00 dollars",
+          "terms": [
+            "oysters",
+            "wild caught"
+          ],
+          "below": 15000,
+          "category": "grocery",
+          "title": "oysters",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "2437",
+          "original": "i need a wall lamp that has a bronze finish, and price lower than 70.00 dollars",
+          "terms": [
+            "wall lamp",
+            "bronze finish"
+          ],
+          "below": 7000,
+          "category": "garden",
+          "title": "wall lamp",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 15067
+    },
+    {
+      "group": "5786+6776",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "5786",
+          "original": "i need a box spring mattress, and price lower than 590.00 dollars",
+          "terms": [
+            "mattress",
+            "box spring"
+          ],
+          "below": 59000,
+          "category": "garden",
+          "title": "mattress",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "5786+6776",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "6776",
+          "original": "i would like a high performance tablet, and price lower than 310.00 dollars",
+          "terms": [
+            "tablet",
+            "high performance"
+          ],
+          "below": 31000,
+          "category": "electronics",
+          "title": "tablet",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "5786+6776",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "5786",
+          "original": "i need a box spring mattress, and price lower than 590.00 dollars",
+          "terms": [
+            "mattress",
+            "box spring"
+          ],
+          "below": 59000,
+          "category": "garden",
+          "title": "mattress",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "6776",
+          "original": "i would like a high performance tablet, and price lower than 310.00 dollars",
+          "terms": [
+            "tablet",
+            "high performance"
+          ],
+          "below": 31000,
+          "category": "electronics",
+          "title": "tablet",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "5786+6776",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "5786",
+          "original": "i need a box spring mattress, and price lower than 590.00 dollars",
+          "terms": [
+            "mattress",
+            "box spring"
+          ],
+          "below": 59000,
+          "category": "garden",
+          "title": "mattress",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "6776",
+          "original": "i would like a high performance tablet, and price lower than 310.00 dollars",
+          "terms": [
+            "tablet",
+            "high performance"
+          ],
+          "below": 31000,
+          "category": "electronics",
+          "title": "tablet",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 63539
+    },
+    {
+      "group": "6550+10377",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "6550",
+          "original": "i want a eye shadow stick, and price lower than 40.00 dollars",
+          "terms": [
+            "eye shadow",
+            "stick"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "6550+10377",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "10377",
+          "original": "i would like a chandelier for my dining room, and price lower than 120.00 dollars",
+          "terms": [
+            "chandelier",
+            "dining room"
+          ],
+          "below": 12000,
+          "category": "garden",
+          "title": "chandelier",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "6550+10377",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "6550",
+          "original": "i want a eye shadow stick, and price lower than 40.00 dollars",
+          "terms": [
+            "eye shadow",
+            "stick"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10377",
+          "original": "i would like a chandelier for my dining room, and price lower than 120.00 dollars",
+          "terms": [
+            "chandelier",
+            "dining room"
+          ],
+          "below": 12000,
+          "category": "garden",
+          "title": "chandelier",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "6550+10377",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "6550",
+          "original": "i want a eye shadow stick, and price lower than 40.00 dollars",
+          "terms": [
+            "eye shadow",
+            "stick"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10377",
+          "original": "i would like a chandelier for my dining room, and price lower than 120.00 dollars",
+          "terms": [
+            "chandelier",
+            "dining room"
+          ],
+          "below": 12000,
+          "category": "garden",
+          "title": "chandelier",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 7873
+    },
+    {
+      "group": "5478+4196",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "5478",
+          "original": "i need a gold plated hdmi cable, and price lower than 70.00 dollars",
+          "terms": [
+            "gold plated",
+            "hdmi cable"
+          ],
+          "below": 7000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "5478+4196",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "4196",
+          "original": "i need some cupcake picks for toppers, and price lower than 40.00 dollars",
+          "terms": [
+            "cupcake",
+            "picks",
+            "toppers"
+          ],
+          "below": 4000,
+          "category": "grocery",
+          "title": "cupcake",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "5478+4196",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "5478",
+          "original": "i need a gold plated hdmi cable, and price lower than 70.00 dollars",
+          "terms": [
+            "gold plated",
+            "hdmi cable"
+          ],
+          "below": 7000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "4196",
+          "original": "i need some cupcake picks for toppers, and price lower than 40.00 dollars",
+          "terms": [
+            "cupcake",
+            "picks",
+            "toppers"
+          ],
+          "below": 4000,
+          "category": "grocery",
+          "title": "cupcake",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "5478+4196",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "5478",
+          "original": "i need a gold plated hdmi cable, and price lower than 70.00 dollars",
+          "terms": [
+            "gold plated",
+            "hdmi cable"
+          ],
+          "below": 7000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "4196",
+          "original": "i need some cupcake picks for toppers, and price lower than 40.00 dollars",
+          "terms": [
+            "cupcake",
+            "picks",
+            "toppers"
+          ],
+          "below": 4000,
+          "category": "grocery",
+          "title": "cupcake",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 2147
+    },
+    {
+      "group": "11466+7238",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "11466",
+          "original": "i want a hair removal epilator, and price lower than 100.00 dollars",
+          "terms": [
+            "hair removal",
+            "epilator"
+          ],
+          "below": 10000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11466+7238",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "7238",
+          "original": "buy a pack of whitening toothpaste, and price lower than 50.00 dollars",
+          "terms": [
+            "toothpaste",
+            "whitening"
+          ],
+          "below": 5000,
+          "category": "beauty",
+          "title": "toothpaste",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11466+7238",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "11466",
+          "original": "i want a hair removal epilator, and price lower than 100.00 dollars",
+          "terms": [
+            "hair removal",
+            "epilator"
+          ],
+          "below": 10000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "7238",
+          "original": "buy a pack of whitening toothpaste, and price lower than 50.00 dollars",
+          "terms": [
+            "toothpaste",
+            "whitening"
+          ],
+          "below": 5000,
+          "category": "beauty",
+          "title": "toothpaste",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11466+7238",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "11466",
+          "original": "i want a hair removal epilator, and price lower than 100.00 dollars",
+          "terms": [
+            "hair removal",
+            "epilator"
+          ],
+          "below": 10000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "7238",
+          "original": "buy a pack of whitening toothpaste, and price lower than 50.00 dollars",
+          "terms": [
+            "toothpaste",
+            "whitening"
+          ],
+          "below": 5000,
+          "category": "beauty",
+          "title": "toothpaste",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 3635
+    },
+    {
+      "group": "11025+10784",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "11025",
+          "original": "i would like a fast charging station, and price lower than 50.00 dollars",
+          "terms": [
+            "fast charging",
+            "station"
+          ],
+          "below": 5000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11025+10784",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "10784",
+          "original": "i want to buy a birthday cake topper, and price lower than 40.00 dollars",
+          "terms": [
+            "cake topper",
+            "birthday"
+          ],
+          "below": 4000,
+          "category": "grocery",
+          "title": "cake topper",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11025+10784",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "11025",
+          "original": "i would like a fast charging station, and price lower than 50.00 dollars",
+          "terms": [
+            "fast charging",
+            "station"
+          ],
+          "below": 5000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10784",
+          "original": "i want to buy a birthday cake topper, and price lower than 40.00 dollars",
+          "terms": [
+            "cake topper",
+            "birthday"
+          ],
+          "below": 4000,
+          "category": "grocery",
+          "title": "cake topper",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11025+10784",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "11025",
+          "original": "i would like a fast charging station, and price lower than 50.00 dollars",
+          "terms": [
+            "fast charging",
+            "station"
+          ],
+          "below": 5000,
+          "category": "electronics",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "10784",
+          "original": "i want to buy a birthday cake topper, and price lower than 40.00 dollars",
+          "terms": [
+            "cake topper",
+            "birthday"
+          ],
+          "below": 4000,
+          "category": "grocery",
+          "title": "cake topper",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 2773
+    },
+    {
+      "group": "1773+8664",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "1773",
+          "original": "i would like some wild caught crab, and price lower than 140.00 dollars",
+          "terms": [
+            "wild caught",
+            "crab"
+          ],
+          "below": 14000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "1773+8664",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "8664",
+          "original": "i need a shirt with regular fit, and price lower than 100.00 dollars",
+          "terms": [
+            "shirt",
+            "regular fit"
+          ],
+          "below": 10000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "1773+8664",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "1773",
+          "original": "i would like some wild caught crab, and price lower than 140.00 dollars",
+          "terms": [
+            "wild caught",
+            "crab"
+          ],
+          "below": 14000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8664",
+          "original": "i need a shirt with regular fit, and price lower than 100.00 dollars",
+          "terms": [
+            "shirt",
+            "regular fit"
+          ],
+          "below": 10000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "1773+8664",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "1773",
+          "original": "i would like some wild caught crab, and price lower than 140.00 dollars",
+          "terms": [
+            "wild caught",
+            "crab"
+          ],
+          "below": 14000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8664",
+          "original": "i need a shirt with regular fit, and price lower than 100.00 dollars",
+          "terms": [
+            "shirt",
+            "regular fit"
+          ],
+          "below": 10000,
+          "category": "fashion",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 10061
+    },
+    {
+      "group": "4466+5890",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "4466",
+          "original": "i want a low carb cake, and price lower than 50.00 dollars",
+          "terms": [
+            "low carb",
+            "cake"
+          ],
+          "below": 5000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4466+5890",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "5890",
+          "original": "find me a carbon fiber tripod stand, and price lower than 200.00 dollars",
+          "terms": [
+            "tripod",
+            "carbon fiber",
+            "stand"
+          ],
+          "below": 20000,
+          "category": "electronics",
+          "title": "tripod",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4466+5890",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "4466",
+          "original": "i want a low carb cake, and price lower than 50.00 dollars",
+          "terms": [
+            "low carb",
+            "cake"
+          ],
+          "below": 5000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "5890",
+          "original": "find me a carbon fiber tripod stand, and price lower than 200.00 dollars",
+          "terms": [
+            "tripod",
+            "carbon fiber",
+            "stand"
+          ],
+          "below": 20000,
+          "category": "electronics",
+          "title": "tripod",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4466+5890",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "4466",
+          "original": "i want a low carb cake, and price lower than 50.00 dollars",
+          "terms": [
+            "low carb",
+            "cake"
+          ],
+          "below": 5000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "5890",
+          "original": "find me a carbon fiber tripod stand, and price lower than 200.00 dollars",
+          "terms": [
+            "tripod",
+            "carbon fiber",
+            "stand"
+          ],
+          "below": 20000,
+          "category": "electronics",
+          "title": "tripod",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 10346
+    },
+    {
+      "group": "4563+6740",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "4563",
+          "original": "i need a wireless amplifier with bluetooth, and price lower than 90.00 dollars",
+          "terms": [
+            "amplifier",
+            "bluetooth",
+            "wireless"
+          ],
+          "below": 9000,
+          "category": "electronics",
+          "title": "amplifier",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4563+6740",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "6740",
+          "original": "i am looking for a gluten free jerky, and price lower than 80.00 dollars",
+          "terms": [
+            "jerky",
+            "gluten free"
+          ],
+          "below": 8000,
+          "category": "grocery",
+          "title": "jerky",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4563+6740",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "4563",
+          "original": "i need a wireless amplifier with bluetooth, and price lower than 90.00 dollars",
+          "terms": [
+            "amplifier",
+            "bluetooth",
+            "wireless"
+          ],
+          "below": 9000,
+          "category": "electronics",
+          "title": "amplifier",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "6740",
+          "original": "i am looking for a gluten free jerky, and price lower than 80.00 dollars",
+          "terms": [
+            "jerky",
+            "gluten free"
+          ],
+          "below": 8000,
+          "category": "grocery",
+          "title": "jerky",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4563+6740",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "4563",
+          "original": "i need a wireless amplifier with bluetooth, and price lower than 90.00 dollars",
+          "terms": [
+            "amplifier",
+            "bluetooth",
+            "wireless"
+          ],
+          "below": 9000,
+          "category": "electronics",
+          "title": "amplifier",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "6740",
+          "original": "i am looking for a gluten free jerky, and price lower than 80.00 dollars",
+          "terms": [
+            "jerky",
+            "gluten free"
+          ],
+          "below": 8000,
+          "category": "grocery",
+          "title": "jerky",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 12244
+    },
+    {
+      "group": "4102+8928",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "4102",
+          "original": "i want a television stand with storage space, and price lower than 330.00 dollars",
+          "terms": [
+            "stand",
+            "television",
+            "storage space"
+          ],
+          "below": 33000,
+          "category": "garden",
+          "title": "stand",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4102+8928",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "8928",
+          "original": "i need a vanity light with clear glass, and price lower than 90.00 dollars",
+          "terms": [
+            "vanity light",
+            "clear glass"
+          ],
+          "below": 9000,
+          "category": "garden",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4102+8928",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "4102",
+          "original": "i want a television stand with storage space, and price lower than 330.00 dollars",
+          "terms": [
+            "stand",
+            "television",
+            "storage space"
+          ],
+          "below": 33000,
+          "category": "garden",
+          "title": "stand",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8928",
+          "original": "i need a vanity light with clear glass, and price lower than 90.00 dollars",
+          "terms": [
+            "vanity light",
+            "clear glass"
+          ],
+          "below": 9000,
+          "category": "garden",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "4102+8928",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "4102",
+          "original": "i want a television stand with storage space, and price lower than 330.00 dollars",
+          "terms": [
+            "stand",
+            "television",
+            "storage space"
+          ],
+          "below": 33000,
+          "category": "garden",
+          "title": "stand",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8928",
+          "original": "i need a vanity light with clear glass, and price lower than 90.00 dollars",
+          "terms": [
+            "vanity light",
+            "clear glass"
+          ],
+          "below": 9000,
+          "category": "garden",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 16398
+    },
+    {
+      "group": "11907+4221",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "11907",
+          "original": "i'm looking for hair growth serum, and price lower than 60.00 dollars",
+          "terms": [
+            "serum",
+            "hair growth"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "serum",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11907+4221",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "4221",
+          "original": "i need a nail polish carrying case, and price lower than 60.00 dollars",
+          "terms": [
+            "nail polish",
+            "carrying case"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11907+4221",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "11907",
+          "original": "i'm looking for hair growth serum, and price lower than 60.00 dollars",
+          "terms": [
+            "serum",
+            "hair growth"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "serum",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "4221",
+          "original": "i need a nail polish carrying case, and price lower than 60.00 dollars",
+          "terms": [
+            "nail polish",
+            "carrying case"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "11907+4221",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "11907",
+          "original": "i'm looking for hair growth serum, and price lower than 60.00 dollars",
+          "terms": [
+            "serum",
+            "hair growth"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "serum",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "4221",
+          "original": "i need a nail polish carrying case, and price lower than 60.00 dollars",
+          "terms": [
+            "nail polish",
+            "carrying case"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 3232
+    },
+    {
+      "group": "8938+8517",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "8938",
+          "original": "i would like a high protein jerky, and price lower than 50.00 dollars",
+          "terms": [
+            "high protein",
+            "jerky"
+          ],
+          "below": 5000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "8938+8517",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "8517",
+          "original": "i need a wax warmer for hair removal, and price lower than 60.00 dollars",
+          "terms": [
+            "wax warmer",
+            "hair removal"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "wax warmer",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "8938+8517",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "8938",
+          "original": "i would like a high protein jerky, and price lower than 50.00 dollars",
+          "terms": [
+            "high protein",
+            "jerky"
+          ],
+          "below": 5000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8517",
+          "original": "i need a wax warmer for hair removal, and price lower than 60.00 dollars",
+          "terms": [
+            "wax warmer",
+            "hair removal"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "wax warmer",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "8938+8517",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "8938",
+          "original": "i would like a high protein jerky, and price lower than 50.00 dollars",
+          "terms": [
+            "high protein",
+            "jerky"
+          ],
+          "below": 5000,
+          "category": "grocery",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "8517",
+          "original": "i need a wax warmer for hair removal, and price lower than 60.00 dollars",
+          "terms": [
+            "wax warmer",
+            "hair removal"
+          ],
+          "below": 6000,
+          "category": "beauty",
+          "title": "wax warmer",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 4178
+    },
+    {
+      "group": "7802+5870",
+      "arm": "separate-1",
+      "tasks": [
+        {
+          "id": "7802",
+          "original": "i would like a green tea mask, and price lower than 40.00 dollars",
+          "terms": [
+            "green tea",
+            "mask"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "7802+5870",
+      "arm": "separate-2",
+      "tasks": [
+        {
+          "id": "5870",
+          "original": "i want to buy some plant-based tuna, and price lower than 70.00 dollars",
+          "terms": [
+            "tuna",
+            "plant based"
+          ],
+          "below": 7000,
+          "category": "grocery",
+          "title": "tuna",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "7802+5870",
+      "arm": "join",
+      "tasks": [
+        {
+          "id": "7802",
+          "original": "i would like a green tea mask, and price lower than 40.00 dollars",
+          "terms": [
+            "green tea",
+            "mask"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "5870",
+          "original": "i want to buy some plant-based tuna, and price lower than 70.00 dollars",
+          "terms": [
+            "tuna",
+            "plant based"
+          ],
+          "below": 7000,
+          "category": "grocery",
+          "title": "tuna",
+          "navigation": "verify-v2"
+        }
+      ]
+    },
+    {
+      "group": "7802+5870",
+      "arm": "link",
+      "tasks": [
+        {
+          "id": "7802",
+          "original": "i would like a green tea mask, and price lower than 40.00 dollars",
+          "terms": [
+            "green tea",
+            "mask"
+          ],
+          "below": 4000,
+          "category": "beauty",
+          "navigation": "verify-v2"
+        },
+        {
+          "id": "5870",
+          "original": "i want to buy some plant-based tuna, and price lower than 70.00 dollars",
+          "terms": [
+            "tuna",
+            "plant based"
+          ],
+          "below": 7000,
+          "category": "grocery",
+          "title": "tuna",
+          "navigation": "verify-v2"
+        }
+      ],
+      "total": 5829
+    }
+  ],
+  "sha256": "5da23509beb693cfc2dbfc5e2c88d70b6dbe41cfca0bfb138343160ca9433cdf"
+}

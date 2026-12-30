@@ -1,0 +1,2512 @@
+{
+  "summary": {
+    "all": {
+      "4b": {
+        "n": 246,
+        "zero": 143,
+        "partial": 42,
+        "perfect": 61,
+        "middle": 21
+      },
+      "8b": {
+        "n": 246,
+        "zero": 93,
+        "partial": 49,
+        "perfect": 104,
+        "middle": 28
+      },
+      "8b-lora": {
+        "n": 246,
+        "zero": 88,
+        "partial": 54,
+        "perfect": 104,
+        "middle": 31
+      }
+    },
+    "nonredundant": {
+      "4b": {
+        "n": 204,
+        "zero": 136,
+        "partial": 32,
+        "perfect": 36,
+        "middle": 17
+      },
+      "8b": {
+        "n": 204,
+        "zero": 92,
+        "partial": 44,
+        "perfect": 68,
+        "middle": 25
+      },
+      "8b-lora": {
+        "n": 204,
+        "zero": 86,
+        "partial": 49,
+        "perfect": 69,
+        "middle": 30
+      }
+    }
+  },
+  "versions": [
+    {
+      "id": "11881",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "3190",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11575",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11217",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7673",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 2,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7187",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "10377",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "731",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9323",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "4196",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6662",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 5,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11907",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1289",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6707",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 7,
+        "8b": 7,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2641",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "5586",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9548",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11362",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1598",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "2925",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11180",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "7390",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1155",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "6776",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 2,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2784",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11957",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "10095",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "8345",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 5,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "5986",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 1,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "521",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7251",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7414",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "4541",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 6,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9974",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 6,
+        "8b": 8,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "681",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2429",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 6,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9129",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2658",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1097",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "3571",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6740",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2204",
+      "field": "max_cents",
+      "redundant": true,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11575",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6707",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 2,
+        "8b": 4,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "6662",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1289",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6707",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 7,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11180",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 3,
+        "8b": 8,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "1155",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2658",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6740",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11907",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7251",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 5,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "2429",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 2,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9129",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11575",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6662",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11180",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "8345",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "5986",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "9129",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 0,
+        "8b-lora": 5
+      }
+    },
+    {
+      "id": "6740",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11881",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "3190",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7673",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7187",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "10377",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "731",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9323",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "4196",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "6662",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11907",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1289",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6707",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2641",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 6,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "5586",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 4
+      }
+    },
+    {
+      "id": "9548",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 2,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11362",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1598",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2925",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11180",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1155",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6776",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 1,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2784",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 3,
+        "8b": 7,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11957",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "10095",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "8345",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 5,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "5986",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "521",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7251",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "7414",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 3,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "4541",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "9974",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "681",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 2,
+        "8b": 5,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "2429",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2658",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "1097",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "3571",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6740",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2204",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11575",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7673",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7187",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "731",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "9323",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "4196",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6662",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 6,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11907",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 7,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6707",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2641",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 3,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "5586",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9548",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "11362",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1598",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2925",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 6,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1155",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 4,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "6776",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "2784",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11957",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "10095",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 3,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "8345",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 6,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "5986",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 5,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "521",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7251",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 3,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7414",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9974",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2429",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9129",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 3,
+        "8b-lora": 5
+      }
+    },
+    {
+      "id": "2658",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1097",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 3,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "3571",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6740",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2204",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11881",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 4,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "10377",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9323",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11907",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2641",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "5586",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9548",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11362",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "1598",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1155",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "10095",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 3,
+        "8b-lora": 4
+      }
+    },
+    {
+      "id": "8345",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "5986",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "521",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "7414",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9974",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "2658",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1097",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2204",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "3190",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 6,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11575",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "10377",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 5
+      }
+    },
+    {
+      "id": "731",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "4196",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 2,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "6662",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11907",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 6,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "1289",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 2,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "6707",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2641",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "9548",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11362",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1598",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "2925",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 7,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "11180",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1155",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 0,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "6776",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2784",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11957",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 5,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "8345",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "5986",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "521",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7251",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7414",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9974",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "681",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2429",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "9129",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 5,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2658",
+      "field": "option",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1097",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "3571",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6740",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 7,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "2204",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "7673",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 2,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "731",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9323",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9548",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "11362",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1155",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6776",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 3,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7414",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9974",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2658",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1155",
+      "field": "max_cents",
+      "redundant": false,
+      "wins": {
+        "4b": 2,
+        "8b": 8,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "11881",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "3190",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7673",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11907",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6707",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 6,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "5586",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9548",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6776",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 5,
+        "8b": 7,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "11957",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "10095",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7187",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "731",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "2925",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "6776",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 7,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6740",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 6,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "8345",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 7,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11575",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "11575",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7673",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 4
+      }
+    },
+    {
+      "id": "7673",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7187",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 2,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7187",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "4196",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "4196",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "11907",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "11907",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 1,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "6707",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 5,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "6707",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "5586",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "5586",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 2,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "1155",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "1155",
+      "field": "description",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 1
+      }
+    },
+    {
+      "id": "11957",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 4,
+        "8b-lora": 2
+      }
+    },
+    {
+      "id": "11957",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "8345",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 7,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "8345",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "521",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 8,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "521",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "7251",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "7251",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 3
+      }
+    },
+    {
+      "id": "9974",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 1,
+        "8b": 8,
+        "8b-lora": 8
+      }
+    },
+    {
+      "id": "9974",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "681",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "681",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9129",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 2,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "9129",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 2,
+        "8b-lora": 6
+      }
+    },
+    {
+      "id": "1097",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 8,
+        "8b-lora": 7
+      }
+    },
+    {
+      "id": "1097",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2204",
+      "field": "title",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    },
+    {
+      "id": "2204",
+      "field": "features",
+      "redundant": false,
+      "wins": {
+        "4b": 0,
+        "8b": 0,
+        "8b-lora": 0
+      }
+    }
+  ]
+}
