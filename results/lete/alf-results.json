@@ -1,0 +1,3248 @@
+{
+  "4b": {
+    "parents": 24,
+    "methods": {
+      "prompt": {
+        "success": {
+          "mean": 0.17708333333333334,
+          "ci95": [
+            0.08333333333333333,
+            0.2864583333333333
+          ],
+          "seeds": [
+            0.17708333333333334
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3854166666666667,
+          "ci95": [
+            0.3229166666666667,
+            0.4427083333333333
+          ],
+          "seeds": [
+            0.3854166666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.125,
+            0.4583333333333333
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.5,
+          "ci95": [
+            0.2916666666666667,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4583333333333333,
+          "ci95": [
+            0.25,
+            0.6666666666666666
+          ],
+          "seeds": [
+            0.4583333333333333
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          12,
+          4,
+          4,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1
+        ]
+      },
+      "random": {
+        "success": {
+          "mean": 0.2604166666666667,
+          "ci95": [
+            0.14583333333333334,
+            0.3855468749999981
+          ],
+          "seeds": [
+            0.2604166666666667
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3541666666666667,
+          "ci95": [
+            0.2864583333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.3541666666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.375,
+          "ci95": [
+            0.16666666666666666,
+            0.5833333333333334
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.375,
+          "ci95": [
+            0.20833333333333334,
+            0.5833333333333334
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.5416666666666666,
+          "ci95": [
+            0.3333333333333333,
+            0.75
+          ],
+          "seeds": [
+            0.5416666666666666
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.20833333333333334
+          ],
+          "seeds": [
+            0.08333333333333333
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          9,
+          4,
+          4,
+          1,
+          1,
+          3,
+          0,
+          0,
+          2
+        ]
+      },
+      "rule": {
+        "success": {
+          "mean": 0.203125,
+          "ci95": [
+            0.109375,
+            0.3125
+          ],
+          "seeds": [
+            0.203125
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.359375,
+          "ci95": [
+            0.296875,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.359375
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.16666666666666666,
+            0.5416666666666666
+          ],
+          "seeds": [
+            0.3333333333333333
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.5416666666666666,
+          "ci95": [
+            0.3333333333333333,
+            0.75
+          ],
+          "seeds": [
+            0.5416666666666666
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          10,
+          5,
+          3,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1
+        ]
+      },
+      "lete0": {
+        "success": {
+          "mean": 0.3125,
+          "ci95": [
+            0.17708333333333334,
+            0.4583333333333333
+          ],
+          "seeds": [
+            0.3125
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.375,
+          "ci95": [
+            0.3072916666666667,
+            0.4322916666666667
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.16666666666666666,
+            0.5416666666666666
+          ],
+          "seeds": [
+            0.3333333333333333
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.375,
+          "ci95": [
+            0.20833333333333334,
+            0.5833333333333334
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4583333333333333,
+          "ci95": [
+            0.25,
+            0.6666666666666666
+          ],
+          "seeds": [
+            0.4583333333333333
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          9,
+          3,
+          4,
+          1,
+          1,
+          2,
+          0,
+          0,
+          4
+        ]
+      },
+      "blind0": {
+        "success": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.15104166666666666,
+            0.4479166666666667
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.40625,
+          "ci95": [
+            0.3541666666666667,
+            0.453125
+          ],
+          "seeds": [
+            0.40625
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.20833333333333334,
+          "ci95": [
+            0.041666666666666664,
+            0.375
+          ],
+          "seeds": [
+            0.20833333333333334
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          10,
+          4,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          4
+        ]
+      },
+      "original": {
+        "success": {
+          "mean": 0.9791666666666666,
+          "ci95": [
+            0.953125,
+            1.0
+          ],
+          "seeds": [
+            0.9791666666666666
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.4791666666666667,
+          "ci95": [
+            0.453125,
+            0.5
+          ],
+          "seeds": [
+            0.4791666666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": [
+            0.0
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.875,
+          "ci95": [
+            0.75,
+            1.0
+          ],
+          "seeds": [
+            0.875
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          21
+        ]
+      },
+      "cross-lete0": {
+        "success": {
+          "mean": 0.109375,
+          "ci95": [
+            0.03125,
+            0.21354166666666666
+          ],
+          "seeds": [
+            0.109375
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.4427083333333333,
+          "ci95": [
+            0.390625,
+            0.484375
+          ],
+          "seeds": [
+            0.4427083333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.2916666666666667
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.7083333333333334,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "seeds": [
+            0.7083333333333334
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          17,
+          3,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "lete": {
+        "success": {
+          "mean": 0.3125,
+          "ci95": [
+            0.17708333333333334,
+            0.4583333333333333
+          ],
+          "seeds": [
+            0.3125
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.375,
+          "ci95": [
+            0.3072916666666667,
+            0.4322916666666667
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.16666666666666666,
+            0.5416666666666666
+          ],
+          "seeds": [
+            0.3333333333333333
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.375,
+          "ci95": [
+            0.20833333333333334,
+            0.5833333333333334
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4583333333333333,
+          "ci95": [
+            0.25,
+            0.6666666666666666
+          ],
+          "seeds": [
+            0.4583333333333333
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          9,
+          3,
+          4,
+          1,
+          1,
+          2,
+          0,
+          0,
+          4
+        ]
+      },
+      "blind": {
+        "success": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.15104166666666666,
+            0.4479166666666667
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.40625,
+          "ci95": [
+            0.3541666666666667,
+            0.453125
+          ],
+          "seeds": [
+            0.40625
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.20833333333333334,
+          "ci95": [
+            0.041666666666666664,
+            0.375
+          ],
+          "seeds": [
+            0.20833333333333334
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          10,
+          4,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          4
+        ]
+      },
+      "cross-lete": {
+        "success": {
+          "mean": 0.109375,
+          "ci95": [
+            0.03125,
+            0.21354166666666666
+          ],
+          "seeds": [
+            0.109375
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.4427083333333333,
+          "ci95": [
+            0.390625,
+            0.484375
+          ],
+          "seeds": [
+            0.4427083333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.2916666666666667
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.7083333333333334,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "seeds": [
+            0.7083333333333334
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          17,
+          3,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "contrasts": {
+      "lete-prompt": {
+        "error": {
+          "mean": -0.010416666666666666,
+          "ci95": [
+            -0.0625,
+            0.046875
+          ],
+          "seeds": [
+            -0.010416666666666666
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            -0.125,
+            0.20833333333333334
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": 0.13541666666666666,
+          "ci95": [
+            0.005208333333333333,
+            0.28125
+          ],
+          "seeds": [
+            0.13541666666666666
+          ],
+          "sd": null
+        }
+      },
+      "lete-blind": {
+        "error": {
+          "mean": -0.03125,
+          "ci95": [
+            -0.10416666666666667,
+            0.036458333333333336
+          ],
+          "seeds": [
+            -0.03125
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.125,
+          "ci95": [
+            -0.08333333333333333,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": 0.020833333333333332,
+          "ci95": [
+            -0.140625,
+            0.1875
+          ],
+          "seeds": [
+            0.020833333333333332
+          ],
+          "sd": null
+        }
+      },
+      "lete-random": {
+        "error": {
+          "mean": 0.020833333333333332,
+          "ci95": [
+            -0.041666666666666664,
+            0.08854166666666667
+          ],
+          "seeds": [
+            0.020833333333333332
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": -0.041666666666666664,
+          "ci95": [
+            -0.25,
+            0.16666666666666666
+          ],
+          "seeds": [
+            -0.041666666666666664
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": 0.052083333333333336,
+          "ci95": [
+            -0.109375,
+            0.21875
+          ],
+          "seeds": [
+            0.052083333333333336
+          ],
+          "sd": null
+        }
+      },
+      "lete-rule": {
+        "error": {
+          "mean": 0.015625,
+          "ci95": [
+            -0.046875,
+            0.078125
+          ],
+          "seeds": [
+            0.015625
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.0,
+          "ci95": [
+            -0.20833333333333334,
+            0.20833333333333334
+          ],
+          "seeds": [
+            0.0
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": 0.109375,
+          "ci95": [
+            -0.03125,
+            0.2604166666666667
+          ],
+          "seeds": [
+            0.109375
+          ],
+          "sd": null
+        }
+      },
+      "lete-original": {
+        "error": {
+          "mean": -0.10416666666666667,
+          "ci95": [
+            -0.171875,
+            -0.036458333333333336
+          ],
+          "seeds": [
+            -0.10416666666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.08333333333333333,
+            0.5
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": -0.6666666666666666,
+          "ci95": [
+            -0.8125,
+            -0.5104166666666666
+          ],
+          "seeds": [
+            -0.6666666666666666
+          ],
+          "sd": null
+        }
+      },
+      "lete-cross-lete": {
+        "error": {
+          "mean": -0.06770833333333333,
+          "ci95": [
+            -0.140625,
+            0.0
+          ],
+          "seeds": [
+            -0.06770833333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.20833333333333334,
+          "ci95": [
+            0.0,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.20833333333333334
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": 0.203125,
+          "ci95": [
+            0.052083333333333336,
+            0.359375
+          ],
+          "seeds": [
+            0.203125
+          ],
+          "sd": null
+        }
+      }
+    },
+    "behavior": {
+      "lete": {
+        "counts": {
+          "all": {
+            "add": 6,
+            "remove": 7,
+            "replace": 11,
+            "fewer": 9,
+            "more": 6,
+            "shared": 15,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 7,
+            "improved": 7
+          },
+          "zero": {
+            "add": 3,
+            "remove": 4,
+            "replace": 4,
+            "fewer": 5,
+            "more": 3,
+            "shared": 9,
+            "change_fields": 11,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 11,
+            "keep_second": 3,
+            "improved": 3
+          },
+          "perfect": {
+            "add": 2,
+            "remove": 0,
+            "replace": 4,
+            "fewer": 0,
+            "more": 2,
+            "shared": 2,
+            "change_fields": 6,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 6,
+            "keep_second": 4,
+            "improved": 4
+          },
+          "partial": {
+            "add": 1,
+            "remove": 3,
+            "replace": 3,
+            "fewer": 4,
+            "more": 1,
+            "shared": 4,
+            "change_fields": 7,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 7,
+            "keep_second": 0,
+            "improved": 0
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+cool": 8,
+            "clean+heat": 3,
+            "clean": 11,
+            "cool": 2
+          },
+          "second": {
+            "clean": 6,
+            "heat": 6,
+            "clean+cool": 8,
+            "cool": 4
+          },
+          "selected": {
+            "clean+cool": 9,
+            "clean+heat": 2,
+            "clean": 9,
+            "heat": 2,
+            "cool": 2
+          }
+        }
+      },
+      "blind": {
+        "counts": {
+          "all": {
+            "add": 3,
+            "remove": 8,
+            "replace": 13,
+            "fewer": 9,
+            "more": 7,
+            "shared": 12,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 6,
+            "improved": 6
+          },
+          "zero": {
+            "add": 0,
+            "remove": 7,
+            "replace": 7,
+            "fewer": 7,
+            "more": 2,
+            "shared": 8,
+            "change_fields": 14,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 14,
+            "keep_second": 5,
+            "improved": 5
+          },
+          "perfect": {
+            "add": 2,
+            "remove": 0,
+            "replace": 1,
+            "fewer": 0,
+            "more": 2,
+            "shared": 2,
+            "change_fields": 3,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 3,
+            "keep_second": 0,
+            "improved": 0
+          },
+          "partial": {
+            "add": 1,
+            "remove": 1,
+            "replace": 5,
+            "fewer": 2,
+            "more": 3,
+            "shared": 2,
+            "change_fields": 7,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 7,
+            "keep_second": 1,
+            "improved": 1
+          }
+        },
+        "fields": {
+          "first": {
+            "cool": 5,
+            "heat": 4,
+            "clean": 5,
+            "clean+heat": 5,
+            "clean+cool": 5
+          },
+          "second": {
+            "clean+heat": 3,
+            "clean+cool": 5,
+            "clean": 10,
+            "heat": 1,
+            "cool": 5
+          },
+          "selected": {
+            "cool": 3,
+            "heat": 3,
+            "clean": 8,
+            "clean+heat": 4,
+            "clean+cool": 6
+          }
+        }
+      },
+      "prompt": {
+        "counts": {
+          "all": {
+            "add": 0,
+            "remove": 12,
+            "replace": 12,
+            "fewer": 16,
+            "more": 0,
+            "shared": 20,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 8,
+            "improved": 8
+          },
+          "zero": {
+            "add": 0,
+            "remove": 10,
+            "replace": 10,
+            "fewer": 14,
+            "more": 0,
+            "shared": 16,
+            "change_fields": 20,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 20,
+            "keep_second": 7,
+            "improved": 7
+          },
+          "perfect": {},
+          "partial": {
+            "add": 0,
+            "remove": 2,
+            "replace": 2,
+            "fewer": 2,
+            "more": 0,
+            "shared": 4,
+            "change_fields": 4,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 4,
+            "keep_second": 1,
+            "improved": 1
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+heat": 13,
+            "clean+cool": 11
+          },
+          "second": {
+            "clean+cool": 6,
+            "cool": 7,
+            "clean": 8,
+            "clean+heat": 2,
+            "heat": 1
+          },
+          "selected": {
+            "clean+cool": 13,
+            "clean+heat": 8,
+            "cool": 1,
+            "clean": 2
+          }
+        }
+      },
+      "rule": {
+        "counts": {
+          "all": {
+            "add": 0,
+            "remove": 9,
+            "replace": 15,
+            "fewer": 9,
+            "more": 0,
+            "shared": 24,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 10,
+            "improved": 10
+          },
+          "zero": {
+            "add": 0,
+            "remove": 8,
+            "replace": 12,
+            "fewer": 8,
+            "more": 0,
+            "shared": 20,
+            "change_fields": 20,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 20,
+            "keep_second": 9,
+            "improved": 9
+          },
+          "perfect": {},
+          "partial": {
+            "add": 0,
+            "remove": 1,
+            "replace": 3,
+            "fewer": 1,
+            "more": 0,
+            "shared": 4,
+            "change_fields": 4,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 4,
+            "keep_second": 1,
+            "improved": 1
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+heat": 13,
+            "clean+cool": 11
+          },
+          "second": {
+            "clean+cool": 11,
+            "clean+heat": 4,
+            "clean": 6,
+            "heat": 1,
+            "cool": 2
+          },
+          "selected": {
+            "clean+cool": 14,
+            "clean+heat": 7,
+            "clean": 3
+          }
+        }
+      },
+      "random": {
+        "counts": {
+          "all": {
+            "add": 4,
+            "remove": 12,
+            "replace": 8,
+            "fewer": 13,
+            "more": 5,
+            "shared": 16,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 6,
+            "improved": 6
+          },
+          "zero": {
+            "add": 0,
+            "remove": 10,
+            "replace": 3,
+            "fewer": 10,
+            "more": 0,
+            "shared": 10,
+            "change_fields": 13,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 13,
+            "keep_second": 5,
+            "improved": 5
+          },
+          "perfect": {
+            "add": 2,
+            "remove": 0,
+            "replace": 2,
+            "fewer": 0,
+            "more": 2,
+            "shared": 2,
+            "change_fields": 4,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 4,
+            "keep_second": 1,
+            "improved": 1
+          },
+          "partial": {
+            "add": 2,
+            "remove": 2,
+            "replace": 3,
+            "fewer": 3,
+            "more": 3,
+            "shared": 4,
+            "change_fields": 7,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 7,
+            "keep_second": 0,
+            "improved": 0
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+heat": 6,
+            "heat": 2,
+            "clean": 7,
+            "clean+cool": 7,
+            "cool": 2
+          },
+          "second": {
+            "clean": 7,
+            "clean+cool": 3,
+            "cool": 6,
+            "clean+heat": 2,
+            "heat": 6
+          },
+          "selected": {
+            "clean+heat": 3,
+            "heat": 4,
+            "clean+cool": 7,
+            "clean": 9,
+            "cool": 1
+          }
+        }
+      }
+    },
+    "cost": {
+      "table": {
+        "episodes": 1696,
+        "seconds": 2360.834843466815,
+        "input_tokens": 46557478,
+        "output_tokens": 302210
+      },
+      "editor_training": {
+        "episodes": 0,
+        "updates": 128,
+        "seconds": 43.75076588394586,
+        "input_tokens": 142548,
+        "output_tokens": 8192
+      },
+      "editor_inference": {
+        "input_tokens": 19896,
+        "output_tokens": 144,
+        "seconds": 4.042164812970441
+      },
+      "solver_eval": {
+        "episodes": 1504,
+        "seconds": 2006.3850605498883,
+        "input_tokens": 40334509,
+        "output_tokens": 264776
+      },
+      "logical": {
+        "prompt": {
+          "qualified": 7,
+          "online": {
+            "input_tokens": 18064301,
+            "output_tokens": 115416,
+            "seconds": 763.5310516263825,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 2580614.4285714286,
+            "output_tokens": 16488.0,
+            "seconds": 109.07586451805464,
+            "episodes": 82.28571428571429
+          }
+        },
+        "random": {
+          "qualified": 9,
+          "online": {
+            "input_tokens": 16895852,
+            "output_tokens": 109769,
+            "seconds": 782.9102465538423,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1877316.888888889,
+            "output_tokens": 12196.555555555555,
+            "seconds": 86.99002739487136,
+            "episodes": 64.0
+          }
+        },
+        "rule": {
+          "qualified": 8,
+          "online": {
+            "input_tokens": 18361002,
+            "output_tokens": 116472,
+            "seconds": 759.185175358155,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 2295125.25,
+            "output_tokens": 14559.0,
+            "seconds": 94.89814691976937,
+            "episodes": 72.0
+          }
+        },
+        "lete0": {
+          "qualified": 8,
+          "online": {
+            "input_tokens": 15994257,
+            "output_tokens": 104701,
+            "seconds": 791.8279144703762,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1999282.125,
+            "output_tokens": 13087.625,
+            "seconds": 98.97848930879702,
+            "episodes": 72.0
+          },
+          "with_training_and_table": {
+            "input_tokens": 7827970.625,
+            "output_tokens": 51375.875,
+            "seconds": 396.82792245752063,
+            "episodes": 284.0,
+            "updates": 8.0
+          }
+        },
+        "blind0": {
+          "qualified": 5,
+          "online": {
+            "input_tokens": 16315406,
+            "output_tokens": 104592,
+            "seconds": 755.2177930574863,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 3263081.2,
+            "output_tokens": 20918.4,
+            "seconds": 151.04355861149728,
+            "episodes": 115.2
+          },
+          "with_training_and_table": {
+            "input_tokens": 12588680.4,
+            "output_tokens": 82179.6,
+            "seconds": 627.5685561370547,
+            "episodes": 454.4,
+            "updates": 12.8
+          }
+        },
+        "original": {
+          "qualified": 1,
+          "online": {
+            "input_tokens": 1370693,
+            "output_tokens": 13919,
+            "seconds": 245.0735129610053,
+            "episodes": 192
+          },
+          "per_qualified": {
+            "input_tokens": 1370693.0,
+            "output_tokens": 13919.0,
+            "seconds": 245.0735129610053,
+            "episodes": 192.0
+          }
+        }
+      }
+    }
+  },
+  "8b": {
+    "parents": 24,
+    "methods": {
+      "prompt": {
+        "success": {
+          "mean": 0.5677083333333334,
+          "ci95": [
+            0.421875,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5677083333333334
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3177083333333333,
+          "ci95": [
+            0.24479166666666666,
+            0.390625
+          ],
+          "seeds": [
+            0.3177083333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.4583333333333333,
+          "ci95": [
+            0.25,
+            0.6666666666666666
+          ],
+          "seeds": [
+            0.4583333333333333
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.5833333333333334,
+          "ci95": [
+            0.375,
+            0.7916666666666666
+          ],
+          "seeds": [
+            0.5833333333333334
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          4,
+          0,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          6
+        ]
+      },
+      "random": {
+        "success": {
+          "mean": 0.6041666666666666,
+          "ci95": [
+            0.4635416666666667,
+            0.7395833333333334
+          ],
+          "seeds": [
+            0.6041666666666666
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3020833333333333,
+          "ci95": [
+            0.22395833333333334,
+            0.3802083333333333
+          ],
+          "seeds": [
+            0.3020833333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.5,
+          "ci95": [
+            0.2916666666666667,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.20833333333333334
+          ],
+          "seeds": [
+            0.08333333333333333
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.5833333333333334,
+          "ci95": [
+            0.375,
+            0.7916666666666666
+          ],
+          "seeds": [
+            0.5833333333333334
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.16666666666666666,
+            0.5416666666666666
+          ],
+          "seeds": [
+            0.3333333333333333
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          2,
+          2,
+          1,
+          3,
+          4,
+          1,
+          3,
+          0,
+          8
+        ]
+      },
+      "rule": {
+        "success": {
+          "mean": 0.609375,
+          "ci95": [
+            0.4635416666666667,
+            0.75
+          ],
+          "seeds": [
+            0.609375
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3385416666666667,
+          "ci95": [
+            0.2708333333333333,
+            0.4010416666666667
+          ],
+          "seeds": [
+            0.3385416666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.08333333333333333,
+          "ci95": [
+            0.0,
+            0.20833333333333334
+          ],
+          "seeds": [
+            0.08333333333333333
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.5833333333333334,
+          "ci95": [
+            0.375,
+            0.7916666666666666
+          ],
+          "seeds": [
+            0.5833333333333334
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.16666666666666666,
+            0.5416666666666666
+          ],
+          "seeds": [
+            0.3333333333333333
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          2,
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          8
+        ]
+      },
+      "lete0": {
+        "success": {
+          "mean": 0.53125,
+          "ci95": [
+            0.4010416666666667,
+            0.6614583333333334
+          ],
+          "seeds": [
+            0.53125
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.22916666666666666,
+            0.3541666666666667
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.5,
+          "ci95": [
+            0.2916666666666667,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.7916666666666666,
+          "ci95": [
+            0.625,
+            0.9583333333333334
+          ],
+          "seeds": [
+            0.7916666666666666
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          1,
+          4,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          4
+        ]
+      },
+      "blind0": {
+        "success": {
+          "mean": 0.46875,
+          "ci95": [
+            0.3333333333333333,
+            0.6042968749999981
+          ],
+          "seeds": [
+            0.46875
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3020833333333333,
+          "ci95": [
+            0.234375,
+            0.3645833333333333
+          ],
+          "seeds": [
+            0.3020833333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.5,
+          "ci95": [
+            0.2916666666666667,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.7083333333333334,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "seeds": [
+            0.7083333333333334
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          3,
+          3,
+          4,
+          3,
+          2,
+          2,
+          1,
+          2,
+          4
+        ]
+      },
+      "original": {
+        "success": {
+          "mean": 0.9427083333333334,
+          "ci95": [
+            0.8854166666666666,
+            0.984375
+          ],
+          "seeds": [
+            0.9427083333333334
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.4427083333333333,
+          "ci95": [
+            0.3854166666666667,
+            0.484375
+          ],
+          "seeds": [
+            0.4427083333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "seeds": [
+            0.0
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.20833333333333334,
+          "ci95": [
+            0.041666666666666664,
+            0.375
+          ],
+          "seeds": [
+            0.20833333333333334
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.7916666666666666,
+          "ci95": [
+            0.625,
+            0.9583333333333334
+          ],
+          "seeds": [
+            0.7916666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          1,
+          19
+        ]
+      },
+      "cross-lete0": {
+        "success": {
+          "mean": 0.625,
+          "ci95": [
+            0.4583333333333333,
+            0.7760416666666666
+          ],
+          "seeds": [
+            0.625
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3854166666666667,
+          "ci95": [
+            0.3177083333333333,
+            0.4479166666666667
+          ],
+          "seeds": [
+            0.3854166666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          4,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          10
+        ]
+      },
+      "lete": {
+        "success": {
+          "mean": 0.53125,
+          "ci95": [
+            0.4010416666666667,
+            0.6614583333333334
+          ],
+          "seeds": [
+            0.53125
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.22916666666666666,
+            0.3541666666666667
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.5,
+          "ci95": [
+            0.2916666666666667,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.7916666666666666,
+          "ci95": [
+            0.625,
+            0.9583333333333334
+          ],
+          "seeds": [
+            0.7916666666666666
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          1,
+          4,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          4
+        ]
+      },
+      "blind": {
+        "success": {
+          "mean": 0.46875,
+          "ci95": [
+            0.3333333333333333,
+            0.6042968749999981
+          ],
+          "seeds": [
+            0.46875
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3020833333333333,
+          "ci95": [
+            0.234375,
+            0.3645833333333333
+          ],
+          "seeds": [
+            0.3020833333333333
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.5,
+          "ci95": [
+            0.2916666666666667,
+            0.7083333333333334
+          ],
+          "seeds": [
+            0.5
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.7083333333333334,
+          "ci95": [
+            0.5,
+            0.875
+          ],
+          "seeds": [
+            0.7083333333333334
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          3,
+          3,
+          4,
+          3,
+          2,
+          2,
+          1,
+          2,
+          4
+        ]
+      },
+      "cross-lete": {
+        "success": {
+          "mean": 0.625,
+          "ci95": [
+            0.4583333333333333,
+            0.7760416666666666
+          ],
+          "seeds": [
+            0.625
+          ],
+          "sd": null
+        },
+        "error": {
+          "mean": 0.3854166666666667,
+          "ci95": [
+            0.3177083333333333,
+            0.4479166666666667
+          ],
+          "seeds": [
+            0.3854166666666667
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "zero": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.041666666666666664,
+            0.3333333333333333
+          ],
+          "seeds": [
+            0.16666666666666666
+          ],
+          "sd": null
+        },
+        "partial": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "perfect": {
+          "mean": 0.4166666666666667,
+          "ci95": [
+            0.20833333333333334,
+            0.625
+          ],
+          "seeds": [
+            0.4166666666666667
+          ],
+          "sd": null
+        },
+        "tau": 0.5,
+        "hist": [
+          4,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          10
+        ]
+      }
+    },
+    "contrasts": {
+      "lete-prompt": {
+        "error": {
+          "mean": -0.026041666666666668,
+          "ci95": [
+            -0.109375,
+            0.057291666666666664
+          ],
+          "seeds": [
+            -0.026041666666666668
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            -0.16666666666666666,
+            0.25
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": -0.036458333333333336,
+          "ci95": [
+            -0.125,
+            0.057291666666666664
+          ],
+          "seeds": [
+            -0.036458333333333336
+          ],
+          "sd": null
+        }
+      },
+      "lete-blind": {
+        "error": {
+          "mean": -0.010416666666666666,
+          "ci95": [
+            -0.057291666666666664,
+            0.036458333333333336
+          ],
+          "seeds": [
+            -0.010416666666666666
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.0,
+          "ci95": [
+            -0.125,
+            0.125
+          ],
+          "seeds": [
+            0.0
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": 0.0625,
+          "ci95": [
+            -0.020833333333333332,
+            0.16145833333333334
+          ],
+          "seeds": [
+            0.0625
+          ],
+          "sd": null
+        }
+      },
+      "lete-random": {
+        "error": {
+          "mean": -0.010416666666666666,
+          "ci95": [
+            -0.08854166666666667,
+            0.06770833333333333
+          ],
+          "seeds": [
+            -0.010416666666666666
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.0,
+          "ci95": [
+            -0.25,
+            0.25
+          ],
+          "seeds": [
+            0.0
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": -0.07291666666666667,
+          "ci95": [
+            -0.234375,
+            0.09895833333333333
+          ],
+          "seeds": [
+            -0.07291666666666667
+          ],
+          "sd": null
+        }
+      },
+      "lete-rule": {
+        "error": {
+          "mean": -0.046875,
+          "ci95": [
+            -0.11979166666666667,
+            0.020833333333333332
+          ],
+          "seeds": [
+            -0.046875
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.08333333333333333,
+          "ci95": [
+            -0.125,
+            0.2916666666666667
+          ],
+          "seeds": [
+            0.08333333333333333
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": -0.078125,
+          "ci95": [
+            -0.21875,
+            0.0625
+          ],
+          "seeds": [
+            -0.078125
+          ],
+          "sd": null
+        }
+      },
+      "lete-original": {
+        "error": {
+          "mean": -0.15104166666666666,
+          "ci95": [
+            -0.23958333333333334,
+            -0.052083333333333336
+          ],
+          "seeds": [
+            -0.15104166666666666
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.041666666666666664,
+            0.5833333333333334
+          ],
+          "seeds": [
+            0.3333333333333333
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": -0.4114583333333333,
+          "ci95": [
+            -0.5520833333333334,
+            -0.2604166666666667
+          ],
+          "seeds": [
+            -0.4114583333333333
+          ],
+          "sd": null
+        }
+      },
+      "lete-cross-lete": {
+        "error": {
+          "mean": -0.09375,
+          "ci95": [
+            -0.17708333333333334,
+            -0.010416666666666666
+          ],
+          "seeds": [
+            -0.09375
+          ],
+          "sd": null
+        },
+        "moderate": {
+          "mean": 0.25,
+          "ci95": [
+            0.041666666666666664,
+            0.4583333333333333
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "success": {
+          "mean": -0.09375,
+          "ci95": [
+            -0.23958333333333334,
+            0.0625
+          ],
+          "seeds": [
+            -0.09375
+          ],
+          "sd": null
+        }
+      }
+    },
+    "behavior": {
+      "lete": {
+        "counts": {
+          "all": {
+            "add": 2,
+            "remove": 9,
+            "replace": 13,
+            "fewer": 11,
+            "more": 4,
+            "shared": 20,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 6,
+            "improved": 6
+          },
+          "zero": {
+            "add": 1,
+            "remove": 0,
+            "replace": 2,
+            "fewer": 1,
+            "more": 1,
+            "shared": 2,
+            "change_fields": 3,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 3,
+            "keep_second": 1,
+            "improved": 1
+          },
+          "perfect": {
+            "add": 0,
+            "remove": 1,
+            "replace": 4,
+            "fewer": 2,
+            "more": 0,
+            "shared": 4,
+            "change_fields": 5,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 5,
+            "keep_second": 2,
+            "improved": 2
+          },
+          "partial": {
+            "add": 1,
+            "remove": 8,
+            "replace": 7,
+            "fewer": 8,
+            "more": 3,
+            "shared": 14,
+            "change_fields": 16,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 16,
+            "keep_second": 3,
+            "improved": 3
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+cool": 13,
+            "clean+heat": 7,
+            "clean": 1,
+            "cool": 3
+          },
+          "second": {
+            "heat": 4,
+            "clean+heat": 6,
+            "clean+cool": 7,
+            "cool": 6,
+            "clean": 1
+          },
+          "selected": {
+            "clean+cool": 14,
+            "clean+heat": 3,
+            "clean": 1,
+            "cool": 5,
+            "heat": 1
+          }
+        }
+      },
+      "blind": {
+        "counts": {
+          "all": {
+            "add": 3,
+            "remove": 11,
+            "replace": 10,
+            "fewer": 14,
+            "more": 3,
+            "shared": 20,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 6,
+            "improved": 6
+          },
+          "zero": {
+            "add": 0,
+            "remove": 1,
+            "replace": 2,
+            "fewer": 2,
+            "more": 0,
+            "shared": 2,
+            "change_fields": 3,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 3,
+            "keep_second": 1,
+            "improved": 1
+          },
+          "perfect": {
+            "add": 0,
+            "remove": 0,
+            "replace": 4,
+            "fewer": 2,
+            "more": 0,
+            "shared": 2,
+            "change_fields": 4,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 4,
+            "keep_second": 2,
+            "improved": 2
+          },
+          "partial": {
+            "add": 3,
+            "remove": 10,
+            "replace": 4,
+            "fewer": 10,
+            "more": 3,
+            "shared": 16,
+            "change_fields": 17,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 17,
+            "keep_second": 3,
+            "improved": 3
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+cool": 15,
+            "cool": 4,
+            "clean+heat": 5
+          },
+          "second": {
+            "heat": 6,
+            "cool": 7,
+            "clean+cool": 6,
+            "clean": 2,
+            "clean+heat": 3
+          },
+          "selected": {
+            "clean+cool": 16,
+            "cool": 4,
+            "heat": 2,
+            "clean+heat": 2
+          }
+        }
+      },
+      "prompt": {
+        "counts": {
+          "all": {
+            "add": 0,
+            "remove": 15,
+            "replace": 9,
+            "fewer": 18,
+            "more": 1,
+            "shared": 20,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 4,
+            "improved": 4
+          },
+          "zero": {
+            "add": 0,
+            "remove": 3,
+            "replace": 1,
+            "fewer": 3,
+            "more": 0,
+            "shared": 4,
+            "change_fields": 4,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 4,
+            "keep_second": 1,
+            "improved": 1
+          },
+          "perfect": {
+            "add": 0,
+            "remove": 3,
+            "replace": 3,
+            "fewer": 5,
+            "more": 0,
+            "shared": 4,
+            "change_fields": 6,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 6,
+            "keep_second": 2,
+            "improved": 2
+          },
+          "partial": {
+            "add": 0,
+            "remove": 9,
+            "replace": 5,
+            "fewer": 10,
+            "more": 1,
+            "shared": 12,
+            "change_fields": 14,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 14,
+            "keep_second": 1,
+            "improved": 1
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+cool": 16,
+            "clean+heat": 7,
+            "cool": 1
+          },
+          "second": {
+            "heat": 3,
+            "clean+heat": 6,
+            "clean": 9,
+            "cool": 6
+          },
+          "selected": {
+            "clean+cool": 14,
+            "heat": 1,
+            "clean+heat": 5,
+            "cool": 3,
+            "clean": 1
+          }
+        }
+      },
+      "rule": {
+        "counts": {
+          "all": {
+            "add": 0,
+            "remove": 13,
+            "replace": 11,
+            "fewer": 15,
+            "more": 0,
+            "shared": 21,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 5,
+            "improved": 5
+          },
+          "zero": {
+            "add": 0,
+            "remove": 1,
+            "replace": 3,
+            "fewer": 1,
+            "more": 0,
+            "shared": 4,
+            "change_fields": 4,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 4,
+            "keep_second": 2,
+            "improved": 2
+          },
+          "perfect": {
+            "add": 0,
+            "remove": 3,
+            "replace": 3,
+            "fewer": 3,
+            "more": 0,
+            "shared": 6,
+            "change_fields": 6,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 6,
+            "keep_second": 1,
+            "improved": 1
+          },
+          "partial": {
+            "add": 0,
+            "remove": 9,
+            "replace": 5,
+            "fewer": 11,
+            "more": 0,
+            "shared": 11,
+            "change_fields": 14,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 14,
+            "keep_second": 2,
+            "improved": 2
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+cool": 16,
+            "clean+heat": 7,
+            "cool": 1
+          },
+          "second": {
+            "clean+heat": 5,
+            "heat": 2,
+            "clean": 9,
+            "cool": 5,
+            "clean+cool": 3
+          },
+          "selected": {
+            "clean+cool": 15,
+            "clean+heat": 4,
+            "heat": 1,
+            "clean": 1,
+            "cool": 3
+          }
+        }
+      },
+      "random": {
+        "counts": {
+          "all": {
+            "add": 4,
+            "remove": 12,
+            "replace": 8,
+            "fewer": 13,
+            "more": 5,
+            "shared": 16,
+            "change_fields": 24,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 24,
+            "keep_second": 8,
+            "improved": 8
+          },
+          "zero": {
+            "add": 0,
+            "remove": 3,
+            "replace": 2,
+            "fewer": 3,
+            "more": 0,
+            "shared": 3,
+            "change_fields": 5,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 5,
+            "keep_second": 3,
+            "improved": 3
+          },
+          "perfect": {
+            "add": 2,
+            "remove": 2,
+            "replace": 4,
+            "fewer": 2,
+            "more": 3,
+            "shared": 4,
+            "change_fields": 8,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 8,
+            "keep_second": 3,
+            "improved": 3
+          },
+          "partial": {
+            "add": 2,
+            "remove": 7,
+            "replace": 2,
+            "fewer": 8,
+            "more": 2,
+            "shared": 9,
+            "change_fields": 11,
+            "relax_price": 0,
+            "drop_price": 0,
+            "tighten_price": 0,
+            "n": 11,
+            "keep_second": 2,
+            "improved": 2
+          }
+        },
+        "fields": {
+          "first": {
+            "clean+heat": 6,
+            "heat": 2,
+            "clean": 7,
+            "clean+cool": 7,
+            "cool": 2
+          },
+          "second": {
+            "clean": 7,
+            "clean+cool": 3,
+            "cool": 6,
+            "clean+heat": 2,
+            "heat": 6
+          },
+          "selected": {
+            "clean+heat": 4,
+            "heat": 3,
+            "clean": 8,
+            "cool": 3,
+            "clean+cool": 6
+          }
+        }
+      }
+    },
+    "cost": {
+      "table": {
+        "episodes": 1696,
+        "seconds": 2174.374441095919,
+        "input_tokens": 31469502,
+        "output_tokens": 262097
+      },
+      "editor_training": {
+        "episodes": 0,
+        "updates": 128,
+        "seconds": 64.05355913401581,
+        "input_tokens": 142548,
+        "output_tokens": 8192
+      },
+      "editor_inference": {
+        "input_tokens": 19896,
+        "output_tokens": 144,
+        "seconds": 5.069608516059816
+      },
+      "solver_eval": {
+        "episodes": 1440,
+        "seconds": 1804.5183332600864,
+        "input_tokens": 27639078,
+        "output_tokens": 221649
+      },
+      "logical": {
+        "prompt": {
+          "qualified": 11,
+          "online": {
+            "input_tokens": 12247590,
+            "output_tokens": 98001,
+            "seconds": 719.7139073191556,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1113417.2727272727,
+            "output_tokens": 8909.181818181818,
+            "seconds": 65.42853702901415,
+            "episodes": 52.36363636363637
+          }
+        },
+        "random": {
+          "qualified": 12,
+          "online": {
+            "input_tokens": 12034545,
+            "output_tokens": 94687,
+            "seconds": 721.8461300167482,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1002878.75,
+            "output_tokens": 7890.583333333333,
+            "seconds": 60.153844168062356,
+            "episodes": 48.0
+          }
+        },
+        "rule": {
+          "qualified": 10,
+          "online": {
+            "input_tokens": 12131034,
+            "output_tokens": 95298,
+            "seconds": 724.172065548971,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1213103.4,
+            "output_tokens": 9529.8,
+            "seconds": 72.41720655489709,
+            "episodes": 57.6
+          }
+        },
+        "lete0": {
+          "qualified": 12,
+          "online": {
+            "input_tokens": 12976120,
+            "output_tokens": 100135,
+            "seconds": 720.6179755312387,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1081343.3333333333,
+            "output_tokens": 8344.583333333334,
+            "seconds": 60.05149796093656,
+            "episodes": 48.0
+          },
+          "with_training_and_table": {
+            "input_tokens": 3709804.3333333335,
+            "output_tokens": 30527.333333333332,
+            "seconds": 244.00100071134798,
+            "episodes": 189.33333333333334,
+            "updates": 5.333333333333333
+          }
+        },
+        "blind0": {
+          "qualified": 12,
+          "online": {
+            "input_tokens": 13138112,
+            "output_tokens": 101329,
+            "seconds": 722.4240323279515,
+            "episodes": 576
+          },
+          "per_qualified": {
+            "input_tokens": 1094842.6666666667,
+            "output_tokens": 8444.083333333334,
+            "seconds": 60.20200269399596,
+            "episodes": 48.0
+          },
+          "with_training_and_table": {
+            "input_tokens": 3723177.6666666665,
+            "output_tokens": 30626.833333333332,
+            "seconds": 243.98603672073898,
+            "episodes": 189.33333333333334,
+            "updates": 5.333333333333333
+          }
+        },
+        "original": {
+          "qualified": 4,
+          "online": {
+            "input_tokens": 1313727,
+            "output_tokens": 13410,
+            "seconds": 234.24991932881534,
+            "episodes": 192
+          },
+          "per_qualified": {
+            "input_tokens": 328431.75,
+            "output_tokens": 3352.5,
+            "seconds": 58.562479832203834,
+            "episodes": 48.0
+          }
+        }
+      }
+    }
+  },
+  "cross": {
+    "transfer": {
+      "4b": {
+        "source": {
+          "mean": 0.375,
+          "ci95": [
+            0.3072916666666667,
+            0.4322916666666667
+          ],
+          "seeds": [
+            0.375
+          ],
+          "sd": null
+        },
+        "foreign": {
+          "mean": 0.3854166666666667,
+          "ci95": [
+            0.3177083333333333,
+            0.4479166666666667
+          ],
+          "seeds": [
+            0.3854166666666667
+          ],
+          "sd": null
+        },
+        "difference": {
+          "mean": 0.010416666666666666,
+          "ci95": [
+            -0.08333333333333333,
+            0.10416666666666667
+          ],
+          "seeds": [
+            0.010416666666666666
+          ],
+          "sd": null
+        },
+        "foreign_moderate": {
+          "mean": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "seeds": [
+            0.25
+          ],
+          "sd": null
+        },
+        "paired_zero": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.2916666666666667
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        }
+      },
+      "8b": {
+        "source": {
+          "mean": 0.2916666666666667,
+          "ci95": [
+            0.22916666666666666,
+            0.3541666666666667
+          ],
+          "seeds": [
+            0.2916666666666667
+          ],
+          "sd": null
+        },
+        "foreign": {
+          "mean": 0.4427083333333333,
+          "ci95": [
+            0.390625,
+            0.484375
+          ],
+          "seeds": [
+            0.4427083333333333
+          ],
+          "sd": null
+        },
+        "difference": {
+          "mean": 0.15104166666666666,
+          "ci95": [
+            0.07291666666666667,
+            0.22916666666666666
+          ],
+          "seeds": [
+            0.15104166666666666
+          ],
+          "sd": null
+        },
+        "foreign_moderate": {
+          "mean": 0.125,
+          "ci95": [
+            0.0,
+            0.2916666666666667
+          ],
+          "seeds": [
+            0.125
+          ],
+          "sd": null
+        },
+        "paired_zero": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "seeds": [
+            0.041666666666666664
+          ],
+          "sd": null
+        }
+      }
+    },
+    "unique_lete": 42,
+    "zero_lete": 4,
+    "unique_common": 57,
+    "zero_common": 6
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "scores": [
+    {
+      "i": "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl",
+      "j": null,
+      "w": 7,
+      "seconds": 10.046418373391498,
+      "input_tokens": 62512,
+      "output_tokens": 571
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114545_244903/game.tw-pddl",
+      "j": 2,
+      "w": 0,
+      "seconds": 10.046418373391498,
+      "input_tokens": 257875,
+      "output_tokens": 1924
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114545_244903/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.046418373391498,
+      "input_tokens": 84631,
+      "output_tokens": 802
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+      "j": 4,
+      "w": 8,
+      "seconds": 10.046418373391498,
+      "input_tokens": 73625,
+      "output_tokens": 804
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-1/trial_T20190909_102706_443288/game.tw-pddl",
+      "j": 2,
+      "w": 4,
+      "seconds": 10.046418373391498,
+      "input_tokens": 211210,
+      "output_tokens": 1495
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.528671224601567,
+      "input_tokens": 45200,
+      "output_tokens": 536
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pan-None-SinkBasin-1/trial_T20190908_232530_634436/game.tw-pddl",
+      "j": 2,
+      "w": 3,
+      "seconds": 10.528671224601567,
+      "input_tokens": 197333,
+      "output_tokens": 1570
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl",
+      "j": 3,
+      "w": 1,
+      "seconds": 10.528671224601567,
+      "input_tokens": 280254,
+      "output_tokens": 1754
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "j": null,
+      "w": 6,
+      "seconds": 10.528671224601567,
+      "input_tokens": 83716,
+      "output_tokens": 674
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.528671224601567,
+      "input_tokens": 28609,
+      "output_tokens": 410
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+      "j": 2,
+      "w": 3,
+      "seconds": 10.505392027192283,
+      "input_tokens": 204888,
+      "output_tokens": 1505
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+      "j": 3,
+      "w": 7,
+      "seconds": 10.505392027192283,
+      "input_tokens": 130226,
+      "output_tokens": 1297
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pot-None-Cabinet-1/trial_T20190908_184335_961034/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.505392027192283,
+      "input_tokens": 47769,
+      "output_tokens": 491
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pot-None-CounterTop-1/trial_T20190909_113238_759245/game.tw-pddl",
+      "j": 2,
+      "w": 2,
+      "seconds": 10.505392027192283,
+      "input_tokens": 256283,
+      "output_tokens": 1631
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Bowl-None-Cabinet-10/trial_T20190909_061130_844814/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.505392027192283,
+      "input_tokens": 69983,
+      "output_tokens": 665
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl",
+      "j": 4,
+      "w": 5,
+      "seconds": 7.770038080401719,
+      "input_tokens": 130702,
+      "output_tokens": 1232
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171933_349922/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 7.770038080401719,
+      "input_tokens": 23558,
+      "output_tokens": 388
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl",
+      "j": 4,
+      "w": 8,
+      "seconds": 7.770038080401719,
+      "input_tokens": 58996,
+      "output_tokens": 688
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145143_820541/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 7.770038080401719,
+      "input_tokens": 23584,
+      "output_tokens": 368
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145143_820541/game.tw-pddl",
+      "j": 4,
+      "w": 5,
+      "seconds": 7.770038080401719,
+      "input_tokens": 133485,
+      "output_tokens": 1253
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+      "j": 4,
+      "w": 8,
+      "seconds": 9.544342771009543,
+      "input_tokens": 108708,
+      "output_tokens": 958
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+      "j": null,
+      "w": 6,
+      "seconds": 9.544342771009543,
+      "input_tokens": 110849,
+      "output_tokens": 862
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 9.544342771009543,
+      "input_tokens": 35315,
+      "output_tokens": 449
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl",
+      "j": 2,
+      "w": 1,
+      "seconds": 9.544342771009543,
+      "input_tokens": 254745,
+      "output_tokens": 1896
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl",
+      "j": 3,
+      "w": 8,
+      "seconds": 9.544342771009543,
+      "input_tokens": 166926,
+      "output_tokens": 1446
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl",
+      "j": 0,
+      "w": 4,
+      "seconds": 10.3090028341976,
+      "input_tokens": 160424,
+      "output_tokens": 1636
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-1/trial_T20190909_091033_436380/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 10.3090028341976,
+      "input_tokens": 37575,
+      "output_tokens": 482
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-SinkBasin-10/trial_T20190907_040233_171346/game.tw-pddl",
+      "j": null,
+      "w": 4,
+      "seconds": 10.3090028341976,
+      "input_tokens": 174657,
+      "output_tokens": 1249
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pan-None-SinkBasin-1/trial_T20190908_232530_634436/game.tw-pddl",
+      "j": 1,
+      "w": 4,
+      "seconds": 10.3090028341976,
+      "input_tokens": 186229,
+      "output_tokens": 1467
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Plate-None-Shelf-1/trial_T20190907_114616_377252/game.tw-pddl",
+      "j": 2,
+      "w": 4,
+      "seconds": 10.3090028341976,
+      "input_tokens": 207595,
+      "output_tokens": 1613
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-1/trial_T20190909_091033_436380/game.tw-pddl",
+      "j": 2,
+      "w": 7,
+      "seconds": 9.390116075600963,
+      "input_tokens": 112425,
+      "output_tokens": 1127
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "j": 4,
+      "w": 8,
+      "seconds": 9.390116075600963,
+      "input_tokens": 65160,
+      "output_tokens": 728
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Bowl-None-Cabinet-10/trial_T20190909_061130_844814/game.tw-pddl",
+      "j": 2,
+      "w": 4,
+      "seconds": 9.390116075600963,
+      "input_tokens": 188513,
+      "output_tokens": 1496
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-SinkBasin-10/trial_T20190907_040233_171346/game.tw-pddl",
+      "j": 1,
+      "w": 1,
+      "seconds": 9.390116075600963,
+      "input_tokens": 234521,
+      "output_tokens": 1755
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+      "j": 2,
+      "w": 1,
+      "seconds": 9.390116075600963,
+      "input_tokens": 255467,
+      "output_tokens": 1795
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 8.71055233340012,
+      "input_tokens": 65121,
+      "output_tokens": 732
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 8.71055233340012,
+      "input_tokens": 28042,
+      "output_tokens": 386
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Pan-None-Fridge-1/trial_T20190908_105408_717097/game.tw-pddl",
+      "j": 2,
+      "w": 8,
+      "seconds": 8.71055233340012,
+      "input_tokens": 59497,
+      "output_tokens": 690
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Plate-None-Fridge-1/trial_T20190908_010540_689076/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 8.71055233340012,
+      "input_tokens": 33550,
+      "output_tokens": 416
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl",
+      "j": 4,
+      "w": 2,
+      "seconds": 8.71055233340012,
+      "input_tokens": 235278,
+      "output_tokens": 1674
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Bowl-None-Cabinet-10/trial_T20190909_061130_844814/game.tw-pddl",
+      "j": 0,
+      "w": 1,
+      "seconds": 9.877756748592947,
+      "input_tokens": 249780,
+      "output_tokens": 1671
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114545_244903/game.tw-pddl",
+      "j": 0,
+      "w": 6,
+      "seconds": 9.877756748592947,
+      "input_tokens": 145376,
+      "output_tokens": 1372
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-1/trial_T20190909_091033_436380/game.tw-pddl",
+      "j": 1,
+      "w": 2,
+      "seconds": 9.877756748592947,
+      "input_tokens": 211424,
+      "output_tokens": 1820
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Pan-None-Fridge-1/trial_T20190908_105408_717097/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 9.877756748592947,
+      "input_tokens": 29978,
+      "output_tokens": 400
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl",
+      "j": 1,
+      "w": 0,
+      "seconds": 9.877756748592947,
+      "input_tokens": 247808,
+      "output_tokens": 2045
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.448042430402712,
+      "input_tokens": 34650,
+      "output_tokens": 435
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Bowl-None-Cabinet-10/trial_T20190909_061130_844814/game.tw-pddl",
+      "j": 1,
+      "w": 1,
+      "seconds": 10.448042430402712,
+      "input_tokens": 258897,
+      "output_tokens": 1699
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Plate-None-Fridge-1/trial_T20190908_010540_689076/game.tw-pddl",
+      "j": 0,
+      "w": 1,
+      "seconds": 10.448042430402712,
+      "input_tokens": 270469,
+      "output_tokens": 1502
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl",
+      "j": 2,
+      "w": 1,
+      "seconds": 10.448042430402712,
+      "input_tokens": 256180,
+      "output_tokens": 1724
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Plate-None-Fridge-1/trial_T20190908_010540_689076/game.tw-pddl",
+      "j": 4,
+      "w": 2,
+      "seconds": 10.448042430402712,
+      "input_tokens": 264728,
+      "output_tokens": 1437
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-1/trial_T20190909_102706_443288/game.tw-pddl",
+      "j": 1,
+      "w": 5,
+      "seconds": 9.498736083798576,
+      "input_tokens": 164936,
+      "output_tokens": 1452
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+      "j": 3,
+      "w": 0,
+      "seconds": 9.498736083798576,
+      "input_tokens": 275707,
+      "output_tokens": 1949
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "j": 3,
+      "w": 0,
+      "seconds": 9.498736083798576,
+      "input_tokens": 259218,
+      "output_tokens": 2046
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Plate-None-Shelf-1/trial_T20190907_114616_377252/game.tw-pddl",
+      "j": 4,
+      "w": 8,
+      "seconds": 9.498736083798576,
+      "input_tokens": 47950,
+      "output_tokens": 590
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171933_349922/game.tw-pddl",
+      "j": 1,
+      "w": 4,
+      "seconds": 9.498736083798576,
+      "input_tokens": 204514,
+      "output_tokens": 1345
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pan-None-SinkBasin-1/trial_T20190908_232530_634436/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 11.006647982995492,
+      "input_tokens": 25480,
+      "output_tokens": 376
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pot-None-Cabinet-1/trial_T20190908_184335_961034/game.tw-pddl",
+      "j": 2,
+      "w": 3,
+      "seconds": 11.006647982995492,
+      "input_tokens": 200025,
+      "output_tokens": 1444
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl",
+      "j": 4,
+      "w": 2,
+      "seconds": 11.006647982995492,
+      "input_tokens": 201723,
+      "output_tokens": 1674
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Cup-None-Shelf-1/trial_T20190909_151825_980574/game.tw-pddl",
+      "j": 4,
+      "w": 0,
+      "seconds": 11.006647982995492,
+      "input_tokens": 284119,
+      "output_tokens": 2015
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 11.006647982995492,
+      "input_tokens": 44928,
+      "output_tokens": 552
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Pan-None-Fridge-1/trial_T20190908_105408_717097/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 9.147502913000062,
+      "input_tokens": 44946,
+      "output_tokens": 570
+    },
+    {
+      "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+      "j": 1,
+      "w": 0,
+      "seconds": 9.147502913000062,
+      "input_tokens": 270884,
+      "output_tokens": 1788
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl",
+      "j": 2,
+      "w": 6,
+      "seconds": 9.147502913000062,
+      "input_tokens": 121342,
+      "output_tokens": 1027
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Plate-None-Shelf-1/trial_T20190907_114616_377252/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 9.147502913000062,
+      "input_tokens": 44025,
+      "output_tokens": 533
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "j": 1,
+      "w": 8,
+      "seconds": 9.147502913000062,
+      "input_tokens": 98778,
+      "output_tokens": 1097
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171933_349922/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 10.083525164809544,
+      "input_tokens": 67215,
+      "output_tokens": 713
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.083525164809544,
+      "input_tokens": 45684,
+      "output_tokens": 547
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "j": 4,
+      "w": 6,
+      "seconds": 10.083525164809544,
+      "input_tokens": 99764,
+      "output_tokens": 883
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Cup-None-Shelf-1/trial_T20190909_151825_980574/game.tw-pddl",
+      "j": 0,
+      "w": 3,
+      "seconds": 10.083525164809544,
+      "input_tokens": 227388,
+      "output_tokens": 1532
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl",
+      "j": 4,
+      "w": 7,
+      "seconds": 10.083525164809544,
+      "input_tokens": 112835,
+      "output_tokens": 1054
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Plate-None-Shelf-1/trial_T20190907_114616_377252/game.tw-pddl",
+      "j": 3,
+      "w": 1,
+      "seconds": 10.544542652799283,
+      "input_tokens": 246419,
+      "output_tokens": 1723
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl",
+      "j": 3,
+      "w": 0,
+      "seconds": 10.544542652799283,
+      "input_tokens": 255411,
+      "output_tokens": 1983
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Plate-None-Shelf-1/trial_T20190907_114616_377252/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.544542652799283,
+      "input_tokens": 43752,
+      "output_tokens": 480
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145143_820541/game.tw-pddl",
+      "j": 2,
+      "w": 0,
+      "seconds": 10.544542652799283,
+      "input_tokens": 273729,
+      "output_tokens": 1961
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114545_244903/game.tw-pddl",
+      "j": 1,
+      "w": 1,
+      "seconds": 10.544542652799283,
+      "input_tokens": 237724,
+      "output_tokens": 1782
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl",
+      "j": 3,
+      "w": 6,
+      "seconds": 8.744377030606847,
+      "input_tokens": 154295,
+      "output_tokens": 1456
+    },
+    {
+      "i": "train/pick_clean_then_place_in_recep-Cup-None-Shelf-1/trial_T20190909_151825_980574/game.tw-pddl",
+      "j": null,
+      "w": 6,
+      "seconds": 8.744377030606847,
+      "input_tokens": 118593,
+      "output_tokens": 954
+    },
+    {
+      "i": "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-1/trial_T20190909_091033_436380/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 8.744377030606847,
+      "input_tokens": 37394,
+      "output_tokens": 416
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pot-None-Cabinet-1/trial_T20190908_184335_961034/game.tw-pddl",
+      "j": 0,
+      "w": 6,
+      "seconds": 8.744377030606847,
+      "input_tokens": 93547,
+      "output_tokens": 865
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pot-None-CounterTop-1/trial_T20190909_113238_759245/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 8.744377030606847,
+      "input_tokens": 42841,
+      "output_tokens": 503
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171933_349922/game.tw-pddl",
+      "j": 2,
+      "w": 5,
+      "seconds": 10.001121595606673,
+      "input_tokens": 154590,
+      "output_tokens": 1437
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl",
+      "j": 0,
+      "w": 7,
+      "seconds": 10.001121595606673,
+      "input_tokens": 68728,
+      "output_tokens": 692
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl",
+      "j": 4,
+      "w": 0,
+      "seconds": 10.001121595606673,
+      "input_tokens": 280325,
+      "output_tokens": 1677
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-1/trial_T20190909_102706_443288/game.tw-pddl",
+      "j": null,
+      "w": 8,
+      "seconds": 10.001121595606673,
+      "input_tokens": 38452,
+      "output_tokens": 480
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+      "j": 1,
+      "w": 7,
+      "seconds": 10.001121595606673,
+      "input_tokens": 105393,
+      "output_tokens": 1119
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-1/trial_T20190909_102706_443288/game.tw-pddl",
+      "j": 3,
+      "w": 8,
+      "seconds": 9.42112891440047,
+      "input_tokens": 142206,
+      "output_tokens": 1286
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 9.42112891440047,
+      "input_tokens": 47364,
+      "output_tokens": 608
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Pot-None-CounterTop-1/trial_T20190909_113238_759245/game.tw-pddl",
+      "j": 0,
+      "w": 4,
+      "seconds": 9.42112891440047,
+      "input_tokens": 182336,
+      "output_tokens": 1357
+    },
+    {
+      "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "j": 3,
+      "w": 8,
+      "seconds": 9.42112891440047,
+      "input_tokens": 95810,
+      "output_tokens": 1113
+    },
+    {
+      "i": "valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-SinkBasin-10/trial_T20190907_040233_171346/game.tw-pddl",
+      "j": 2,
+      "w": 8,
+      "seconds": 9.42112891440047,
+      "input_tokens": 99110,
+      "output_tokens": 1017
+    },
+    {
+      "i": "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-1/trial_T20190909_102706_443288/game.tw-pddl",
+      "j": 0,
+      "w": 8,
+      "seconds": 20.724207072984427,
+      "input_tokens": 62839,
+      "output_tokens": 687
+    }
+  ],
+  "cost": {
+    "episodes": 728,
+    "seconds": 898.6137832570239,
+    "input_tokens": 12716645,
+    "output_tokens": 103803
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "i": "train/pick_cool_then_place_in_recep-Pan-None-SinkBasin-1/trial_T20190908_232530_634436/game.tw-pddl",
+    "j": 1,
+    "instruction": "put a cool pan in sinkbasin.",
+    "note": "锅具先经冰箱降温，再放入水槽。目标明确，日常动机较弱。"
+  },
+  {
+    "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+    "j": 2,
+    "instruction": "put a cool egg in microwave.",
+    "note": "冷却鸡蛋后放进微波炉。最后仅放置，不加热，目标相容。"
+  },
+  {
+    "i": "valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+    "j": 1,
+    "instruction": "put a hot mug in cabinet.",
+    "note": "加热杯子后放入橱柜。对象和终态匹配，未约束温度保持时间。"
+  },
+  {
+    "i": "train/pick_cool_then_place_in_recep-Pot-None-Cabinet-1/trial_T20190908_184335_961034/game.tw-pddl",
+    "j": 0,
+    "instruction": "put a clean pot in cabinet.",
+    "note": "从水槽取锅，清洗后放入橱柜。清楚且相容。"
+  },
+  {
+    "i": "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl",
+    "j": 4,
+    "instruction": "put a clean cool egg in garbagecan.",
+    "note": "鸡蛋清洗冷却后丢入垃圾桶。两项操作完整，生活合理性存疑。"
+  },
+  {
+    "i": "train/pick_clean_then_place_in_recep-Plate-None-Shelf-1/trial_T20190907_114616_377252/game.tw-pddl",
+    "j": 3,
+    "instruction": "put a clean hot plate in shelf.",
+    "note": "洗盘子、加热、放入架子。操作齐全，in shelf 的英文表达生硬。"
+  },
+  {
+    "i": "valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145143_820541/game.tw-pddl",
+    "j": 4,
+    "instruction": "put a clean cool apple in garbagecan.",
+    "note": "苹果清洗冷却后丢入垃圾桶。两项操作完整，生活合理性存疑。"
+  },
+  {
+    "i": "valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+    "j": 4,
+    "instruction": "put a clean cool potato in microwave.",
+    "note": "土豆清洗冷却后放入微波炉。仅放置，不要求加热，条件相容。"
+  }
+]

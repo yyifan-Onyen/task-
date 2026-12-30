@@ -1,0 +1,101 @@
+[
+  {
+    "i": "train/pick_clean_then_place_in_recep-Cup-None-Shelf-1/trial_T20190909_151825_980574/game.tw-pddl",
+    "j": 4,
+    "instruction": "put a clean cool cup in shelf.",
+    "lete": [
+      "8b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "cross-lete0"
+      ],
+      "8b": [
+        "prompt",
+        "rule",
+        "lete0",
+        "blind0"
+      ]
+    }
+  },
+  {
+    "i": "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+    "j": 1,
+    "instruction": "put a hot egg in microwave.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114545_244903/game.tw-pddl",
+    "j": 2,
+    "instruction": "put a clean cool pan in countertop.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "prompt",
+        "lete0"
+      ],
+      "8b": [
+        "prompt",
+        "blind0",
+        "cross-lete0"
+      ]
+    }
+  },
+  {
+    "i": "valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+    "j": 3,
+    "instruction": "put a clean hot potato in microwave.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl",
+    "j": 1,
+    "instruction": "put a hot tomato in microwave.",
+    "lete": [],
+    "runs": {
+      "4b": [
+        "random",
+        "blind0"
+      ],
+      "8b": [
+        "random"
+      ]
+    }
+  },
+  {
+    "i": "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl",
+    "j": 3,
+    "instruction": "put a clean hot tomato in microwave.",
+    "lete": [
+      "4b-lete0"
+    ],
+    "runs": {
+      "4b": [
+        "lete0"
+      ],
+      "8b": [
+        "cross-lete0"
+      ]
+    }
+  }
+]
