@@ -158,3 +158,11 @@ def test_edit_changes():
     x = changed(m, 0, 1)
     assert x["relax_price"] and not x["change_fields"] and x["replace"]
     assert changed(m, 0, 2)["add"] and changed(m, 2, 0)["remove"]
+
+
+def test_published_review_keys_without_merchandise():
+    from tgte.lete_review import sample_keys
+
+    for env in ("web", "alf"):
+        reviews = read(R / (env + "-review.json"))
+        assert Counter(sample_keys(env)) == Counter((r["i"], r["j"]) for r in reviews)

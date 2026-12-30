@@ -12,27 +12,32 @@ from tgte.lete_results import estimate, groups
 from tgte.linked import upper_price
 
 
-def sample(env):
-    menus, split = data(env)
+def sample_keys(env):
+    _, split = data(env)
     selected = read(R / "evaluation" / env / "locked.json")
-    docs = []
     for s in SIZES:
         for i in sorted(split["test"], key=lambda i: digest([SEED, "review", s, i]))[
             : (8 if env == "web" else 4)
         ]:
-            j = selected[s]["lete0"][i]
-            m = menus[i]
-            c = m["choices"][j]
-            if env == "web":
-                p = product(c["witness"])
-                text = instruction(m["task"], c["edit"])
-                witness = c["witness"]
-                detail = p["Title"] + " ($%.2f)" % (upper_price(p) / 100)
-            else:
-                text = c["instruction"]
-                witness = " / ".join(c["actions"])
-                detail = m["task"]["original"]
-            docs.append(dict(id=i, choice=j, instruction=text, witness=witness, detail=detail))
+            yield i, selected[s]["lete0"][i]
+
+
+def sample(env):
+    menus, _ = data(env)
+    docs = []
+    for i, j in sample_keys(env):
+        m = menus[i]
+        c = m["choices"][j]
+        if env == "web":
+            p = product(c["witness"])
+            text = instruction(m["task"], c["edit"])
+            witness = c["witness"]
+            detail = p["Title"] + " ($%.2f)" % (upper_price(p) / 100)
+        else:
+            text = c["instruction"]
+            witness = " / ".join(c["actions"])
+            detail = m["task"]["original"]
+        docs.append(dict(id=i, choice=j, instruction=text, witness=witness, detail=detail))
     return sorted(docs, key=digest)
 
 
@@ -60,7 +65,7 @@ def checklist(env, dest):
 
 def sensitivity():
     qa = read(R / "web-review.json")
-    assert {(r["id"], r["choice"]) for r in sample("web")} == {(r["i"], r["j"]) for r in qa}
+    assert set(sample_keys("web")) == {(r["i"], r["j"]) for r in qa}
     excluded = {r["i"] for r in qa if r["flag"]}
     ids = [i for i in data("web")[1]["test"] if i not in excluded]
     out = dict(excluded=sorted(excluded), n=len(ids))
