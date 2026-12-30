@@ -1,0 +1,644 @@
+{
+  "config": {
+    "env": "solver",
+    "size": "4b",
+    "run": "mix2",
+    "seed": 20261230,
+    "mix": true
+  },
+  "verl": "0.8.0",
+  "rank": 16,
+  "base": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "lr": 1e-05,
+  "trainable": 11796480,
+  "curve": [
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 144046,
+      "output_tokens": 749,
+      "parents": [
+        "5101",
+        "7094"
+      ],
+      "seconds": 9.730245830025524
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 128846,
+      "output_tokens": 820,
+      "parents": [
+        "2825",
+        "10415"
+      ],
+      "seconds": 7.337045444000978
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 111357,
+      "output_tokens": 652,
+      "parents": [
+        "3097",
+        "2685"
+      ],
+      "seconds": 4.353588568978012
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 103803,
+      "output_tokens": 689,
+      "parents": [
+        "1225",
+        "6067"
+      ],
+      "seconds": 4.486754140001722
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 135848,
+      "output_tokens": 783,
+      "parents": [
+        "2271",
+        "11326"
+      ],
+      "seconds": 5.156539570016321
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 114168,
+      "output_tokens": 690,
+      "parents": [
+        "4846",
+        "10373"
+      ],
+      "seconds": 4.0803004849585705
+    },
+    {
+      "reward": 1.0,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 92816,
+      "output_tokens": 584,
+      "parents": [
+        "1233",
+        "3232"
+      ],
+      "seconds": 3.581393720000051
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 134819,
+      "output_tokens": 721,
+      "parents": [
+        "5034",
+        "728"
+      ],
+      "seconds": 4.4378607899998315
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 135788,
+      "output_tokens": 772,
+      "parents": [
+        "8037",
+        "11242"
+      ],
+      "seconds": 4.583077805989888
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 145622,
+      "output_tokens": 942,
+      "parents": [
+        "8205",
+        "1174"
+      ],
+      "seconds": 7.571427892020438
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 127435,
+      "output_tokens": 701,
+      "parents": [
+        "2439",
+        "626"
+      ],
+      "seconds": 4.5298930809949525
+    },
+    {
+      "reward": 0.5625,
+      "grad": 0.49781566858291626,
+      "informative": 1,
+      "input_tokens": 138174,
+      "output_tokens": 758,
+      "parents": [
+        "11183",
+        "10590"
+      ],
+      "seconds": 9.959387270035222
+    },
+    {
+      "reward": 0.25,
+      "grad": 0.5499060750007629,
+      "informative": 1,
+      "input_tokens": 192628,
+      "output_tokens": 2236,
+      "parents": [
+        "10140",
+        "9239"
+      ],
+      "seconds": 18.654852493025828
+    },
+    {
+      "reward": 0.75,
+      "grad": 0.7621229887008667,
+      "informative": 1,
+      "input_tokens": 142744,
+      "output_tokens": 734,
+      "parents": [
+        "6728",
+        "6114"
+      ],
+      "seconds": 8.093489916995168
+    },
+    {
+      "reward": 0.625,
+      "grad": 1.1004786491394043,
+      "informative": 1,
+      "input_tokens": 121837,
+      "output_tokens": 659,
+      "parents": [
+        "2448",
+        "10964"
+      ],
+      "seconds": 9.54767617303878
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 122386,
+      "output_tokens": 721,
+      "parents": [
+        "6353",
+        "11519"
+      ],
+      "seconds": 5.203817161964253
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 91320,
+      "output_tokens": 568,
+      "parents": [
+        "10814",
+        "6705"
+      ],
+      "seconds": 3.47617335699033
+    },
+    {
+      "reward": 0.1875,
+      "grad": 2.323225259780884,
+      "informative": 1,
+      "input_tokens": 125263,
+      "output_tokens": 771,
+      "parents": [
+        "5254",
+        "3797"
+      ],
+      "seconds": 8.483427589002531
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 150695,
+      "output_tokens": 923,
+      "parents": [
+        "4495",
+        "1351"
+      ],
+      "seconds": 8.018582152959425
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 138182,
+      "output_tokens": 747,
+      "parents": [
+        "978",
+        "4752"
+      ],
+      "seconds": 5.715863012010232
+    },
+    {
+      "reward": 0.9375,
+      "grad": 1.0668405294418335,
+      "informative": 1,
+      "input_tokens": 128677,
+      "output_tokens": 754,
+      "parents": [
+        "5708",
+        "1386"
+      ],
+      "seconds": 9.376299650000874
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 142990,
+      "output_tokens": 756,
+      "parents": [
+        "8308",
+        "3694"
+      ],
+      "seconds": 5.259876633004751
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 87625,
+      "output_tokens": 607,
+      "parents": [
+        "7352",
+        "6408"
+      ],
+      "seconds": 4.063699023972731
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 101830,
+      "output_tokens": 646,
+      "parents": [
+        "7895",
+        "6119"
+      ],
+      "seconds": 3.9575999029912055
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 118352,
+      "output_tokens": 680,
+      "parents": [
+        "7121",
+        "2031"
+      ],
+      "seconds": 4.360575793019962
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 137817,
+      "output_tokens": 926,
+      "parents": [
+        "7216",
+        "6931"
+      ],
+      "seconds": 6.022658983012661
+    },
+    {
+      "reward": 0.875,
+      "grad": 1.6626384258270264,
+      "informative": 2,
+      "input_tokens": 152656,
+      "output_tokens": 774,
+      "parents": [
+        "2605",
+        "5852"
+      ],
+      "seconds": 16.87266107700998
+    },
+    {
+      "reward": 0.4375,
+      "grad": 0.7321166396141052,
+      "informative": 1,
+      "input_tokens": 110593,
+      "output_tokens": 709,
+      "parents": [
+        "9618",
+        "5109"
+      ],
+      "seconds": 10.575292118010111
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 169860,
+      "output_tokens": 1007,
+      "parents": [
+        "1272",
+        "5544"
+      ],
+      "seconds": 9.907873189018574
+    },
+    {
+      "reward": 0.875,
+      "grad": 1.254512906074524,
+      "informative": 1,
+      "input_tokens": 139762,
+      "output_tokens": 792,
+      "parents": [
+        "7355",
+        "2218"
+      ],
+      "seconds": 10.057375613017939
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 112134,
+      "output_tokens": 678,
+      "parents": [
+        "5943",
+        "3831"
+      ],
+      "seconds": 3.9140127029968426
+    },
+    {
+      "reward": 0.5625,
+      "grad": 1.2415509223937988,
+      "informative": 1,
+      "input_tokens": 114152,
+      "output_tokens": 664,
+      "parents": [
+        "7573",
+        "4250"
+      ],
+      "seconds": 9.114150482986588
+    },
+    {
+      "reward": 0.8125,
+      "grad": 0.9852563142776489,
+      "informative": 1,
+      "input_tokens": 109217,
+      "output_tokens": 652,
+      "parents": [
+        "11501",
+        "8279"
+      ],
+      "seconds": 8.931609205028508
+    },
+    {
+      "reward": 0.5625,
+      "grad": 0.9148847460746765,
+      "informative": 1,
+      "input_tokens": 104990,
+      "output_tokens": 624,
+      "parents": [
+        "11606",
+        "9719"
+      ],
+      "seconds": 9.036154978966806
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 116156,
+      "output_tokens": 688,
+      "parents": [
+        "10530",
+        "8038"
+      ],
+      "seconds": 4.023944597982336
+    },
+    {
+      "reward": 0.375,
+      "grad": 0.6472741961479187,
+      "informative": 1,
+      "input_tokens": 110605,
+      "output_tokens": 673,
+      "parents": [
+        "7259",
+        "1404"
+      ],
+      "seconds": 8.946184774977155
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 131352,
+      "output_tokens": 913,
+      "parents": [
+        "11695",
+        "3175"
+      ],
+      "seconds": 5.444943867973052
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 127389,
+      "output_tokens": 671,
+      "parents": [
+        "10177",
+        "2752"
+      ],
+      "seconds": 4.331365092948545
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 124887,
+      "output_tokens": 657,
+      "parents": [
+        "1645",
+        "11424"
+      ],
+      "seconds": 4.780775461986195
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 113642,
+      "output_tokens": 669,
+      "parents": [
+        "8381",
+        "11130"
+      ],
+      "seconds": 4.112814100983087
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 190892,
+      "output_tokens": 956,
+      "parents": [
+        "11499",
+        "2935"
+      ],
+      "seconds": 7.1035645849769935
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 136727,
+      "output_tokens": 709,
+      "parents": [
+        "4891",
+        "8489"
+      ],
+      "seconds": 4.994141470990144
+    },
+    {
+      "reward": 0.3125,
+      "grad": 1.5472501516342163,
+      "informative": 2,
+      "input_tokens": 99953,
+      "output_tokens": 692,
+      "parents": [
+        "8683",
+        "11004"
+      ],
+      "seconds": 10.47031619696645
+    },
+    {
+      "reward": 1.0,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 86765,
+      "output_tokens": 619,
+      "parents": [
+        "7503",
+        "5700"
+      ],
+      "seconds": 4.070922973973211
+    },
+    {
+      "reward": 0.5625,
+      "grad": 0.40474510192871094,
+      "informative": 1,
+      "input_tokens": 116196,
+      "output_tokens": 706,
+      "parents": [
+        "11802",
+        "3399"
+      ],
+      "seconds": 8.571479409001768
+    },
+    {
+      "reward": 1.0,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 92078,
+      "output_tokens": 618,
+      "parents": [
+        "6717",
+        "10504"
+      ],
+      "seconds": 4.0875688959495164
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 95166,
+      "output_tokens": 638,
+      "parents": [
+        "7429",
+        "6850"
+      ],
+      "seconds": 3.7501439129700884
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 89384,
+      "output_tokens": 600,
+      "parents": [
+        "9519",
+        "893"
+      ],
+      "seconds": 3.7442286160076037
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 121600,
+      "output_tokens": 720,
+      "parents": [
+        "9326",
+        "6732"
+      ],
+      "seconds": 4.148292156984098
+    },
+    {
+      "reward": 0.5,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 154183,
+      "output_tokens": 765,
+      "parents": [
+        "4347",
+        "1227"
+      ],
+      "seconds": 5.185158453998156
+    },
+    {
+      "reward": 0.5625,
+      "grad": 0.8486071228981018,
+      "informative": 1,
+      "input_tokens": 173028,
+      "output_tokens": 1054,
+      "parents": [
+        "7612",
+        "6606"
+      ],
+      "seconds": 15.553985308972187
+    },
+    {
+      "reward": 1.0,
+      "grad": 0.0,
+      "informative": 0,
+      "input_tokens": 94043,
+      "output_tokens": 638,
+      "parents": [
+        "4846",
+        "5700"
+      ],
+      "seconds": 4.214930105023086
+    }
+  ],
+  "curve_sha256": "e84b909a12cc3a93b1805227dc1f19104eb701d127e7d8605f8f33bcfb1246f9",
+  "gpu": "1",
+  "seconds": 358.2855379090179,
+  "adapter_sha256": "93049f3f26a536dd22d0be25b9bc8d85abec29a2034357cc75b8934d64ce8b00"
+}

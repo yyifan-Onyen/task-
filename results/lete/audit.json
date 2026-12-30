@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "web": 22,
+    "alf": 4,
+    "solver": 12
+  },
+  "steps": {
+    "web": 1408,
+    "alf": 256,
+    "solver": 624
+  },
+  "distinct_adapters": 38,
+  "environments": {
+    "web": {
+      "4b": {
+        "parents": 60,
+        "arms": 19,
+        "table_episodes": 73712,
+        "trial_episodes": 6880,
+        "final_episodes": 5080
+      },
+      "8b": {
+        "parents": 60,
+        "arms": 19,
+        "table_episodes": 73712,
+        "trial_episodes": 6864,
+        "final_episodes": 5288
+      }
+    },
+    "alf": {
+      "4b": {
+        "parents": 24,
+        "arms": 7,
+        "table_episodes": 1696,
+        "trial_episodes": 744,
+        "final_episodes": 760
+      },
+      "8b": {
+        "parents": 24,
+        "arms": 7,
+        "table_episodes": 1696,
+        "trial_episodes": 712,
+        "final_episodes": 728
+      }
+    }
+  }
+}

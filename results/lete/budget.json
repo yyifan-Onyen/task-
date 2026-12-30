@@ -1,0 +1,177 @@
+{
+  "physical": {
+    "web-table": {
+      "episodes": 147424,
+      "seconds": 25679.44497920439,
+      "input_tokens": 1253748509,
+      "output_tokens": 7088561
+    },
+    "web-editor_training": {
+      "episodes": 0,
+      "updates": 1408,
+      "seconds": 3567.453698816942,
+      "input_tokens": 9545430,
+      "output_tokens": 90112
+    },
+    "web-editor_inference": {
+      "input_tokens": 2521390,
+      "output_tokens": 3000,
+      "seconds": 272.81947615212994
+    },
+    "web-solver_eval": {
+      "episodes": 24112,
+      "seconds": 4194.708596884273,
+      "input_tokens": 204338110,
+      "output_tokens": 1157288
+    },
+    "alf-table": {
+      "episodes": 3392,
+      "seconds": 4535.209284562734,
+      "input_tokens": 78026980,
+      "output_tokens": 564307
+    },
+    "alf-editor_training": {
+      "episodes": 0,
+      "updates": 256,
+      "seconds": 107.80432501796167,
+      "input_tokens": 285096,
+      "output_tokens": 16384
+    },
+    "alf-editor_inference": {
+      "input_tokens": 39792,
+      "output_tokens": 288,
+      "seconds": 9.111773329030257
+    },
+    "alf-solver_eval": {
+      "episodes": 2944,
+      "seconds": 3810.9033938099747,
+      "input_tokens": 67973587,
+      "output_tokens": 486425
+    },
+    "value-train_cost": {
+      "episodes": 9984,
+      "updates": 624,
+      "seconds": 4052.1577535559773,
+      "input_tokens": 55727712,
+      "output_tokens": 395549
+    },
+    "value-eval_cost": {
+      "episodes": 11520,
+      "seconds": 1717.7641965560615,
+      "input_tokens": 70989252,
+      "output_tokens": 453344
+    },
+    "alf-screen": {
+      "episodes": 4960,
+      "seconds": 5690.243582446012,
+      "input_tokens": 63729405,
+      "output_tokens": 496793
+    },
+    "web-table-choices": {
+      "input_tokens": 646852,
+      "output_tokens": 784,
+      "seconds": 69.66395623399876
+    }
+  },
+  "total": {
+    "episodes": 204336,
+    "seconds": 53707.28501656948,
+    "input_tokens": 1807572115,
+    "output_tokens": 10752835,
+    "updates": 2288
+  },
+  "logical": {
+    "web": {
+      "4b": {
+        "qualified": 10,
+        "online": {
+          "input_tokens": 27105478,
+          "output_tokens": 169503,
+          "seconds": 638.2915283088712,
+          "episodes": 4320
+        },
+        "per_qualified": {
+          "input_tokens": 2710547.8,
+          "output_tokens": 16950.3,
+          "seconds": 63.82915283088712,
+          "episodes": 432.0
+        },
+        "table_and_training_per_qualified": {
+          "input_tokens": 52874101.1,
+          "output_tokens": 323846.5,
+          "seconds": 1130.6954833028071,
+          "episodes": 7803.2,
+          "updates": 19.2
+        }
+      },
+      "8b": {
+        "qualified": 41,
+        "online": {
+          "input_tokens": 46293293,
+          "output_tokens": 244125,
+          "seconds": 946.6335457355202,
+          "episodes": 4320
+        },
+        "per_qualified": {
+          "input_tokens": 1129104.7073170731,
+          "output_tokens": 5954.268292682927,
+          "seconds": 23.088623066720004,
+          "episodes": 105.36585365853658
+        },
+        "table_and_training_per_qualified": {
+          "input_tokens": 19536065.585365854,
+          "output_tokens": 104592.68292682926,
+          "seconds": 412.86198458199226,
+          "episodes": 1903.219512195122,
+          "updates": 4.682926829268292
+        }
+      }
+    },
+    "alf": {
+      "4b": {
+        "qualified": 8,
+        "online": {
+          "input_tokens": 15994257,
+          "output_tokens": 104701,
+          "seconds": 791.8279144703762,
+          "episodes": 576
+        },
+        "per_qualified": {
+          "input_tokens": 1999282.125,
+          "output_tokens": 13087.625,
+          "seconds": 98.97848930879702,
+          "episodes": 72.0
+        },
+        "table_and_training_per_qualified": {
+          "input_tokens": 7827970.625,
+          "output_tokens": 51375.875,
+          "seconds": 396.82792245752063,
+          "episodes": 284.0,
+          "updates": 8.0
+        }
+      },
+      "8b": {
+        "qualified": 12,
+        "online": {
+          "input_tokens": 12976120,
+          "output_tokens": 100135,
+          "seconds": 720.6179755312387,
+          "episodes": 576
+        },
+        "per_qualified": {
+          "input_tokens": 1081343.3333333333,
+          "output_tokens": 8344.583333333334,
+          "seconds": 60.05149796093656,
+          "episodes": 48.0
+        },
+        "table_and_training_per_qualified": {
+          "input_tokens": 3709804.3333333335,
+          "output_tokens": 30527.333333333332,
+          "seconds": 244.00100071134798,
+          "episodes": 189.33333333333334,
+          "updates": 5.333333333333333
+        }
+      }
+    }
+  }
+}
