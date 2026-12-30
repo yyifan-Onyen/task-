@@ -134,3 +134,27 @@ def test_online_backprop():
     ]
     stats = update(model, SimpleNamespace(pad_token_id=0), GRPO(model, 1e-4), rows)
     assert stats["grad"] > 0 and stats["reward"] == 0.125 and stats["informative"] == 1
+
+
+def test_bootstrap_whole_parents():
+    from tgte.lete_results import estimate, metrics
+
+    e = estimate([[1, 0], [0, 1]])
+    assert e["mean"] == 0.5 and e["sd"] == 0 and e["ci95"] == [0.5, 0.5]
+    m = metrics(np.arange(9))
+    assert m["moderate"].sum() == 5 and m["partial"].sum() == 7 and m["error"].sum() == 2.5
+
+
+def test_edit_changes():
+    from tgte.lete_results import changed
+
+    m = dict(
+        choices=[
+            dict(ids=[0], edit=[dict(field="max_cents", value=500)]),
+            dict(ids=[1], edit=[dict(field="max_cents", value=600)]),
+            dict(ids=[0, 2], edit=[dict(field="max_cents", value=500), dict(field="title", value="plant")]),
+        ]
+    )
+    x = changed(m, 0, 1)
+    assert x["relax_price"] and not x["change_fields"] and x["replace"]
+    assert changed(m, 0, 2)["add"] and changed(m, 2, 0)["remove"]
