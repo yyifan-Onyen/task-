@@ -24,8 +24,17 @@ from tgte.tte_pool import SEED, R, save_gzip
 # These controls buy test-time source measurements not required by the inductive methods.
 EXTRA = ("direct", "source_mean", "delta_mean")
 PROBES = ("probe_random", "probe_direct", "probe_mean", "probe_shared")
-CALIBRATED = ("tte", "unshared", "absolute", "irt", "target", "target_delta", "structural")
-STATIC = ("random", "parent", "single_fit", "mean_fit", "shared", *EXTRA)
+CALIBRATED = (
+    "tte",
+    "unshared",
+    "absolute",
+    "irt",
+    "target",
+    "target_delta",
+    "structural",
+    "structural_unshared",
+)
+STATIC = ("random", "parent", "single_fit", "mean_fit", "shared", "structural_shared", *EXTRA)
 METHODS = (*CALIBRATED, *STATIC, *PROBES)
 
 
@@ -138,11 +147,13 @@ def adapt(transfer, item, tx, k, test, pairs, labels):
     delta = cal_x[:, 0] - labels
     parent = tx[test, 0, 0]
     scores, z = {}, {}
-    for method in ("tte", "unshared", "absolute", "structural"):
+    for method in ("tte", "unshared", "absolute", "structural", "structural_unshared"):
         direct = method == "absolute"
-        design = transfer[method if method in ("structural", "absolute") else "delta"]
+        design = transfer[
+            "structural" if method.startswith("structural") else "absolute" if direct else "delta"
+        ]
         scores[method], coords = design.predict(
-            which, labels if direct else delta, test, parent, shared=method != "unshared"
+            which, labels if direct else delta, test, parent, shared=not method.endswith("unshared")
         )
         z[method] = coords.tolist()
     scores["irt"] = rasch_predict(item[which], labels, item[test])
@@ -184,6 +195,7 @@ def select_fold(
         "single_fit": absolute[..., 0],
         "mean_fit": absolute.mean(axis=-1),
         "shared": tx[test, :, 0] - transfer["delta"].g[test],
+        "structural_shared": tx[test, :, 0] - transfer["structural"].g[test],
         "direct": source_test_edit[0],
         "source_mean": source_test_edit.mean(axis=0),
         "delta_mean": tx[test, :, 0] - (source_test_base[:, :, None] - source_test_edit).mean(axis=0),
@@ -195,6 +207,7 @@ def select_fold(
         dynamic, z = adapt(transfer, item, tx, k, test, pairs, cal_outcomes[:k])
         if k == 0:
             np.testing.assert_allclose(dynamic["tte"], static["shared"])
+            np.testing.assert_allclose(dynamic["structural"], static["structural_shared"])
         chosen = {m: v[:, 0] for m, v in ranked.items()}
         chosen.update({m: preference(v, order)[:, 0] for m, v in dynamic.items()})
         costs = {m: cost(m, k, len(test), len(cal), len(train), panel.width, len(fit.s)) for m in METHODS}

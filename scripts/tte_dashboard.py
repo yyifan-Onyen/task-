@@ -23,6 +23,8 @@ NAMES = {
     "tte": "TTE",
     "absolute": "直接预测成功率",
     "structural": "仅结构特征的增量",
+    "structural_shared": "仅结构特征，去个性化",
+    "structural_unshared": "仅结构特征，去共享",
     "unshared": "去掉共享项",
     "shared": "去掉个性化项",
     "irt": "解释性 IRT",

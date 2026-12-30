@@ -148,6 +148,15 @@ def test_inductive_selection_ignores_all_test_edit_scores():
             if m not in PROBES:
                 assert a["decisions"][m] == b["decisions"][m]
     assert out["budgets"]["0"]["decisions"]["tte"] == out["budgets"]["32"]["decisions"]["shared"]
+    assert (
+        out["budgets"]["0"]["decisions"]["structural"]
+        == out["budgets"]["32"]["decisions"]["structural_shared"]
+    )
+    assert (
+        out["budgets"]["0"]["decisions"]["structural_unshared"]
+        == out["budgets"]["0"]["decisions"]["parent"]
+    )
+    assert out["budgets"]["32"]["cost"]["structural_unshared"] == out["budgets"]["32"]["cost"]["tte"]
 
 
 def test_repeated_parent_intervals_and_rank_identity():

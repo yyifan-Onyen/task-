@@ -134,15 +134,17 @@ def summarize(records, k, y):
         for method in METHODS:
             c = ref[0]["budgets"][str(k)]["cost"][method]
             assert all(f["budgets"][str(k)]["cost"][method] == c for f in ref)
-            rows[method] = dict(cost_per_fold=c, tte_minus={})
+            rows[method] = dict(cost_per_fold=c, tte_minus={}, structural_minus={})
         for metric in CRITERIA:
             methods = [m for m in METHODS if metric in values[m]]
             v = np.stack([reduce_models(values[m][metric]) for m in methods], axis=1)
             stats = w @ v
             tte = stats[:, methods.index("tte")]
+            structural = stats[:, methods.index("structural")]
             for j, m in enumerate(methods):
                 rows[m][metric] = interval(stats[:, j])
                 rows[m]["tte_minus"][metric] = interval(tte - stats[:, j])
+                rows[m]["structural_minus"][metric] = interval(structural - stats[:, j])
         summary[alias] = rows
     return summary
 
