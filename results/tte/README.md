@@ -11,6 +11,7 @@ TTE 在一组已验证可执行的改法中选择一项。给定一道购物题�
 | 文件 | 用途 |
 |---|---|
 | `ENV-inventory.json`、`ENV-screen.json` | 题库构成和筛选流水。筛选值为空表示未通过，有值为完整候选记录的摘要 |
+| `ENV-rebuild.json` | 从空目录重新生成全部候选后逐份核对的计数与筛选清单摘要。对另一份候选目录运行 `tgte.tte_inventory ENV --compare 目录` 可检查 |
 | `ENV-menus.json.gz`、`ENV-split.json` | 以原题标识为键的菜单、参考路径、可解性检查摘要及五个原题块 |
 | `ENV-verification.json`、`web-review.json` | 参考路径和违规反例复核，以及 60 道购物题的见证商品语义抽查 |
 | `ENV-base.json`、`ENV-table.json` | 选题前原题和改题作答。矩阵按模型、原题、菜单下标排列 |

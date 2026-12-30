@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+from pathlib import Path
 
 import numpy as np
 
@@ -35,6 +36,24 @@ def census(env):
 
 def search_key(t):
     return tuple(sorted(norm(" ".join(t["terms"])).split()))
+
+
+def compare(env, directory):
+    """Compare every record from a separate build, including rejected tasks."""
+    screen = read(R / f"{env}-screen.json")
+    assert len(screen) == {"web": 526, "alf": 346}[env]
+    verified = 0
+    for i, expected in screen.items():
+        name = i if env == "web" else digest(i)[:16]
+        row = read(directory / (name + ".json"))
+        if expected is None:
+            assert row is None
+        else:
+            assert row["task"]["id"] == i and digest(row) == expected
+            verified += 1
+    return dict(
+        records=len(screen), verified=verified, rejected=len(screen) - verified, screen=digest(screen)
+    )
 
 
 def separate(panel, baskets):
@@ -121,9 +140,14 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("env", choices=["web", "alf"])
     p.add_argument("--collect", action="store_true")
+    p.add_argument("--compare", type=Path)
     args = p.parse_args()
     if args.collect:
         census(args.env)
+    if args.compare:
+        matched = compare(args.env, args.compare)
+        write(R / f"{args.env}-rebuild.json", matched)
+        print(matched)
     data = describe(Panel.open(args.env))
     write(R / f"{args.env}-inventory.json", data)
     print(data)
