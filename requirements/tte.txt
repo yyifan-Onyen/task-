@@ -1,0 +1,3 @@
+# Four-device collection in the recorded CUDA environment, separate from native simulators.
+-r inference.txt
+-r tte-offline.txt

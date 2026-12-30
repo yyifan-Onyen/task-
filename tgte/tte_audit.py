@@ -12,7 +12,7 @@ from tgte.lgte_pool import purchase
 from tgte.solve import action
 from tgte.transfer import LIMIT
 from tgte.tte_pool import R, W, load_gzip
-from tgte.tte_run import SETTINGS, blocks
+from tgte.tte_run import SETTINGS, blocks, selection_hash
 
 STAGES = ("base", "table", "rebase", "retest")
 
@@ -22,6 +22,8 @@ def check_block(path, jobs, key, env, alias, stage):
     assert block["key"] == key and block["model"] == list(MODELS[alias])
     assert (block["policy"], block["env"], block["stage"]) == (alias, env, stage)
     assert block["settings"] == SETTINGS and block["seconds"] > 0
+    if stage in ("rebase", "retest"):
+        assert block["selection_hash"] == selection_hash(env)
     limit = K if env == "web" else LIMIT
     cost = Counter(episodes=len(jobs), seconds=block["seconds"])
     points, seeds = {}, []
@@ -87,6 +89,8 @@ def collect(env, stage, workers):
         seed_sha256=digest(seeds),
         settings=SETTINGS,
     )
+    if stage in ("rebase", "retest"):
+        out["selection_hash"] = selection_hash(env)
     if path.exists():
         assert digest(read(path)) == digest(out)
     write(path, out)
@@ -102,7 +106,11 @@ def native_replay(args):
                 continue
             rows = load_gzip(path)["rows"]
             cmds = [
-                [i, [r["task"], r["edit"], r["seed"]], [s["action"] for s in r["steps"]]]
+                [
+                    i if env == "web" else 0,
+                    [r["task"], r["edit"], r["seed"]],
+                    [s["action"] for s in r["steps"]],
+                ]
                 for i, r in enumerate(rows)
             ]
             poses = browser.send(cmds)
@@ -112,21 +120,47 @@ def native_replay(args):
             print(path, len(rows), flush=True)
 
 
-def replay(env, stage, workers, every):
+def replay(env, stage, workers, every, ready=False):
     tasks = []
-    for alias, data in read(R / f"{env}-{stage}.json")["policies"].items():
+    if ready:
+        # Only consume complete blocks. Partial runs never publish a final audit.
+        inventory = {
+            alias: dict(
+                files={
+                    p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+                    for p in (W / env / stage / alias).glob("*.json.gz")
+                }
+            )
+            for alias in MODELS
+        }
+    else:
+        inventory = read(R / f"{env}-{stage}.json")["policies"]
+    for alias, data in inventory.items():
         values = sorted(data["files"].items(), key=lambda item: digest([env, stage, alias, item[0]]))
         for file, sha in values[::every]:
             path = W / env / stage / alias / file
             audit = W / "audit" / env / stage / alias / file.replace(".gz", "")
             tasks.append((path, audit, sha))
-    with ProcessPoolExecutor(workers) as pool:
-        list(pool.map(native_replay, [(env, tasks[j::workers]) for j in range(workers)]))
+    outstanding = [t for t in tasks if not t[1].exists()]
+    if outstanding:
+        with ProcessPoolExecutor(workers) as pool:
+            list(
+                pool.map(
+                    native_replay,
+                    [(env, outstanding[j::workers]) for j in range(min(workers, len(outstanding)))],
+                )
+            )
     summary = Counter()
     for _, audit, sha in tasks:
         result = read(audit)
         assert result.pop("sha256") == sha
         summary.update(result)
+    if ready:
+        print("Completed blocks", len(tasks), summary, flush=True)
+        return
+    if every == 1:
+        for key in ("episodes", "actions"):
+            assert summary[key] == sum(s["cost"][key] for s in inventory.values())
     write(
         R / f"{env}-{stage}-replay.json",
         dict(
@@ -144,8 +178,11 @@ if __name__ == "__main__":
     p.add_argument("stage", choices=STAGES)
     p.add_argument("--workers", type=int, default=5)
     p.add_argument("--replay", type=int, metavar="EVERY")
+    p.add_argument(
+        "--ready", action="store_true", help="Replay available blocks without publishing a total"
+    )
     a = p.parse_args()
-    if a.replay:
-        replay(a.env, a.stage, a.workers, a.replay)
+    if a.replay or a.ready:
+        replay(a.env, a.stage, a.workers, a.replay or 1, a.ready)
     else:
         collect(a.env, a.stage, a.workers)

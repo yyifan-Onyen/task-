@@ -38,8 +38,12 @@ def group_homes(menus):
 def assemble(env):
     if env == "alf":
         all_menus = {}
-        tasks = [task for file in sorted(OUTPUT.glob("tasks-*.json")) for task in read(file)]
-        assert len({t["id"] for t in tasks}) == len(tasks)
+        index = {}
+        for file in sorted(OUTPUT.glob("tasks-*.json")):
+            for task in read(file):
+                assert index.setdefault(task["id"], task) == task
+        tasks = list(index.values())
+        assert len(tasks) == 346, "Finish checking the ALFWorld candidate pool first"
         for t in tasks:
             m = read(OUTPUT / (digest(t["id"])[:16] + ".json"))
             if m:

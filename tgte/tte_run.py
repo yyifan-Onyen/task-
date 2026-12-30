@@ -3,6 +3,7 @@
 import argparse
 import fcntl
 import gzip
+import hashlib
 import json
 import os
 import time
@@ -200,13 +201,23 @@ def blocks(env, alias, stage):
         yield path, jobs, key
 
 
+@lru_cache(maxsize=2)
+def selection_hash(env):
+    """Retest blocks record both sealed selection artifacts, without reading any decisions."""
+    return digest(
+        [
+            hashlib.sha256((R / f"{env}-{suffix}").read_bytes()).hexdigest()
+            for suffix in ("lock.json", "predictions.json.gz", "stress-lock.json.gz")
+        ]
+    )
+
+
 def execute(env, alias, stages, max_blocks=None):
-    if any(s in ("retest", "rebase") for s in stages) and not (R / f"{env}-lock.json").exists():
-        raise ValueError(f"Freeze {env} predictions before independent measurements")
     policy = browser = None
     count = 0
     with ExitStack() as stack:
         for stage in stages:
+            provenance = selection_hash(env) if stage in ("retest", "rebase") else None
             for path, jobs, key in blocks(env, alias, stage):
                 path.parent.mkdir(parents=True, exist_ok=True)
                 with path.with_suffix(".lock").open("a") as lock:
@@ -215,7 +226,8 @@ def execute(env, alias, stages, max_blocks=None):
                     except BlockingIOError:
                         continue
                     if path.exists():
-                        if load_gzip(path)["key"] != key:
+                        data = load_gzip(path)
+                        if data["key"] != key or data.get("selection_hash") != provenance:
                             raise ValueError(f"{path} changed")
                         continue
                     if policy is None:
@@ -228,6 +240,7 @@ def execute(env, alias, stages, max_blocks=None):
                     seconds = time.monotonic() - start
                     block = dict(
                         key=key,
+                        selection_hash=provenance,
                         model=MODELS[alias],
                         policy=alias,
                         stage=stage,

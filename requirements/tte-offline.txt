@@ -1,0 +1,5 @@
+# Public response panels, transfer fitting, bootstrap analyses (Python 3.11)
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.1
+huggingface_hub==1.33.0

@@ -30,7 +30,16 @@ METHODS = (*CALIBRATED, *STATIC, *PROBES)
 
 
 def allocate(units, n):
-    """Integer numbers of eight-attempt evaluations, with a deterministic partial round."""
+    """Give two probes to a parent before moving to the next one.
+
+    With only one probe the empirical ranking cannot change a choice. All
+    planned budgets are even. For an odd extra unit, give a third evaluation.
+    """
+    if 1 < units < 2 * n:
+        counts = np.zeros(n, dtype=int)
+        counts[: units // 2] = 2
+        counts[0] += units % 2
+        return counts
     return np.full(n, units // n, dtype=int) + (np.arange(n) < units % n)
 
 

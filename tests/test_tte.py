@@ -204,3 +204,34 @@ def test_published_review_only_uses_task_information():
     selected = list(sample())
     assert len(selected) == len({row[0] for row in selected}) == 60
     assert all(c["witness"] in c["eligible"] for _, _, _, c in selected)
+
+
+def test_budget_probes_are_counted_and_actually_compared():
+    from tgte.tte_select import allocate, probes
+
+    calls = []
+    ranking = np.tile(np.arange(10), (20, 1))
+
+    def query(i, indices):
+        calls.extend((i, j) for j in indices)
+        return np.array([0.0, 0.5, 0.25, 0.0, 0.0])[np.arange(len(indices))]
+
+    for units in (0, 16, 20, 32, 40, 52, 84):
+        calls.clear()
+        counts = allocate(units, len(ranking))
+        result = probes(ranking, units, query)
+        assert not (counts == 1).any()
+        assert len(set(calls)) == units
+        assert np.array_equal(result, counts > 0)
+
+
+def test_group_sensitivity_weights_preserve_design():
+    from tgte.tte_robust import sample_weights
+
+    panel = Panel.open("alf")
+    w = sample_weights(panel, "by_floor")
+    np.testing.assert_allclose(w.sum(1), 1)
+    np.testing.assert_allclose(w[0], 0.01)
+    web = Panel.open("web")
+    assert (sample_weights(web, "no_conflicts")[0] > 0).sum() == 194
+    assert (sample_weights(web, "no_flags")[0] > 0).sum() == 185
