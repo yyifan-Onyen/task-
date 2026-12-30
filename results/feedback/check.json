@@ -1,0 +1,94 @@
+{
+  "4b-lora": {
+    "all": {
+      "pairs": 720,
+      "tasks": 120,
+      "correlation": 0.06709295186846466,
+      "ci95": [
+        -0.03845417900701281,
+        0.17063660955045554
+      ],
+      "middle_after_all_fail": 0.042071197411003236,
+      "middle_after_some_success": 0.05392156862745098
+    },
+    "same_type": {
+      "pairs": 360,
+      "tasks": 117,
+      "correlation": 0.10621198957428249,
+      "ci95": [
+        -0.07173368763091284,
+        0.30476395336328005
+      ],
+      "middle_after_all_fail": 0.03508771929824561,
+      "middle_after_some_success": 0.043010752688172046
+    },
+    "other_type": {
+      "pairs": 360,
+      "tasks": 109,
+      "correlation": 0.02854640283473358,
+      "ci95": [
+        -0.05747205269384903,
+        0.11328608141178519
+      ],
+      "middle_after_all_fail": 0.04926108374384237,
+      "middle_after_some_success": 0.06306306306306306
+    },
+    "shared_requirement": {
+      "pairs": 98,
+      "tasks": 70,
+      "correlation": 0.4165895550622396,
+      "ci95": [
+        -0.06902051809337752,
+        0.7148701204580945
+      ],
+      "middle_after_all_fail": 0.011834319526627219,
+      "middle_after_some_success": 0.07407407407407407
+    }
+  },
+  "8b-lora": {
+    "all": {
+      "pairs": 720,
+      "tasks": 120,
+      "correlation": 0.11210513642481783,
+      "ci95": [
+        0.002570072723422985,
+        0.22210898260979708
+      ],
+      "middle_after_all_fail": 0.07830687830687831,
+      "middle_after_some_success": 0.06262626262626263
+    },
+    "same_type": {
+      "pairs": 360,
+      "tasks": 117,
+      "correlation": 0.25565742732096736,
+      "ci95": [
+        0.11172193630602566,
+        0.3878461278631015
+      ],
+      "middle_after_all_fail": 0.047151277013752456,
+      "middle_after_some_success": 0.061611374407582936
+    },
+    "other_type": {
+      "pairs": 360,
+      "tasks": 109,
+      "correlation": -0.025011017037328408,
+      "ci95": [
+        -0.163903060466501,
+        0.1144762993470639
+      ],
+      "middle_after_all_fail": 0.11467889908256881,
+      "middle_after_some_success": 0.06338028169014084
+    },
+    "shared_requirement": {
+      "pairs": 98,
+      "tasks": 70,
+      "correlation": 0.4494016217207463,
+      "ci95": [
+        0.19797183762428983,
+        0.6508341799610357
+      ],
+      "middle_after_all_fail": 0.04316546762589928,
+      "middle_after_some_success": 0.08771929824561403
+    }
+  }
+}
