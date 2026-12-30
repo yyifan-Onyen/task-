@@ -338,3 +338,27 @@ def test_dashboard_has_an_explicit_label_and_independent_cost_for_every_method()
     assert row[0] == [832, 320, 80640, 0, 0, 0, 320, 512]
     assert row[1] == [0.2, 0.15, 0.25, 0.2, 0.15, 0.25]
     assert row[3] is None
+
+
+def test_saturation_is_descriptive_and_stratification_uses_originals():
+    from tgte.tte_coverage import availability, pooled, strata
+
+    rng = np.random.default_rng(42)
+    x = rng.integers(0, 9, size=(6, 14, 4)) / 8
+    y = rng.integers(0, 9, size=x.shape) / 8
+    x[:, :2] = 0
+    y[:, 0] = 0
+    y[:, 1] = [0.0, 0.125, 0.875, 1.0]
+    y[:, 2] = [0.0, 0.25, 0.875, 1.0]
+    masks = strata(rng.integers(0, 9, size=x.shape[:2]) / 8)
+    values = availability(x, y)
+    assert values["both_all_wrong"][:, 0].all()
+    assert values["both_no_moderate"][:, 1].all()
+    assert not values["retest_no_moderate"][:, 2].any()
+    assert np.all(values["observed_min_deviation"][:, 2] == 0.25)
+    for mask in masks.values():
+        result = pooled(mask, values)
+        assert result["pairs"] == mask.sum()
+        for k, v in values.items():
+            assert result["statistics"][k]["point"] == pytest.approx(v[mask].mean())
+    assert pooled(np.zeros(x.shape[:2], bool), values) is None

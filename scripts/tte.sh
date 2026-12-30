@@ -26,6 +26,7 @@ report_measurements() {
     "$py" -m tgte.tte_stats "$1"
     "$py" -m tgte.tte_results "$1"
     "$py" -m tgte.tte_effects "$1"
+    "$py" -m tgte.tte_coverage "$1"
     "$py" -m tgte.tte_robust "$1"
 }
 
