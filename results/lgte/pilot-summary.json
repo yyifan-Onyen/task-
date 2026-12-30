@@ -1,0 +1,495 @@
+{
+  "4b-lora": {
+    "model": {
+      "policy": "4b-lora",
+      "name": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "eeb2e900f9395b9d70c8386af0031020ef45b75cb8a72b3c597f4dabde3ae5e8"
+    },
+    "screening": {
+      "n": 120,
+      "rate": 0.98125,
+      "hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        4,
+        110
+      ],
+      "zero": 0,
+      "partial": 10,
+      "all": 110,
+      "middle": 6,
+      "mean_absolute_gap": 0.48125
+    },
+    "pilot": {
+      "n": 480,
+      "rate": 0.10364583333333334,
+      "hist": [
+        412,
+        6,
+        8,
+        4,
+        5,
+        3,
+        1,
+        5,
+        36
+      ],
+      "zero": 412,
+      "partial": 32,
+      "all": 36,
+      "middle": 21,
+      "mean_absolute_gap": 0.4817708333333333
+    },
+    "single": {
+      "n": 240,
+      "rate": 0.13072916666666667,
+      "hist": [
+        196,
+        3,
+        6,
+        4,
+        3,
+        2,
+        1,
+        4,
+        21
+      ],
+      "zero": 196,
+      "partial": 23,
+      "all": 21,
+      "middle": 16,
+      "mean_absolute_gap": 0.4734375
+    },
+    "pair": {
+      "n": 240,
+      "rate": 0.0765625,
+      "hist": [
+        216,
+        3,
+        2,
+        0,
+        2,
+        1,
+        0,
+        1,
+        15
+      ],
+      "zero": 216,
+      "partial": 9,
+      "all": 15,
+      "middle": 5,
+      "mean_absolute_gap": 0.4901041666666667
+    },
+    "pair_minus_single": {
+      "mean": -0.05416666666666667,
+      "ci95": [
+        -0.10520833333333333,
+        -0.0036458333333333334
+      ]
+    },
+    "single_by_field": {
+      "description": {
+        "n": 45,
+        "rate": 0.030555555555555555,
+        "hist": [
+          42,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "zero": 42,
+        "partial": 2,
+        "all": 1,
+        "middle": 1,
+        "mean_absolute_gap": 0.49166666666666664
+      },
+      "title": {
+        "n": 51,
+        "rate": 0.27205882352941174,
+        "hist": [
+          34,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          3,
+          10
+        ],
+        "zero": 34,
+        "partial": 7,
+        "all": 10,
+        "middle": 4,
+        "mean_absolute_gap": 0.4681372549019608
+      },
+      "max_cents": {
+        "n": 43,
+        "rate": 0.21220930232558138,
+        "hist": [
+          31,
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          7
+        ],
+        "zero": 31,
+        "partial": 5,
+        "all": 7,
+        "middle": 5,
+        "mean_absolute_gap": 0.4563953488372093
+      },
+      "option": {
+        "n": 35,
+        "rate": 0.075,
+        "hist": [
+          31,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "zero": 31,
+        "partial": 3,
+        "all": 1,
+        "middle": 1,
+        "mean_absolute_gap": 0.48214285714285715
+      },
+      "features": {
+        "n": 66,
+        "rate": 0.06628787878787878,
+        "hist": [
+          58,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2
+        ],
+        "zero": 58,
+        "partial": 6,
+        "all": 2,
+        "middle": 5,
+        "mean_absolute_gap": 0.4715909090909091
+      }
+    },
+    "outcomes": {
+      "same_asin": 2286,
+      "other_asin": 1091,
+      "timeout": 65,
+      "success": 398
+    },
+    "exact_same_failed_order": 2190,
+    "cost": {
+      "screen": {
+        "seconds": 555.68797850993,
+        "relabeled": 0,
+        "episodes": 2704,
+        "actions": 12163,
+        "input_tokens": 13202165,
+        "output_tokens": 96225
+      },
+      "pilot": {
+        "seconds": 703.5633986340836,
+        "relabeled": 0,
+        "episodes": 3840,
+        "actions": 20417,
+        "input_tokens": 25004204,
+        "output_tokens": 156046
+      },
+      "extract": {
+        "seconds": 88.96388765395386,
+        "input_tokens": 1107564,
+        "prompts": 747
+      }
+    }
+  },
+  "8b-lora": {
+    "model": {
+      "policy": "8b-lora",
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "adapter_seed": 20261228,
+      "adapter_sha256": "75a136095b1e06cb0022a5e7f9e9c0f7c0b96d2115e835adf83e32c546e497f6"
+    },
+    "screening": {
+      "n": 120,
+      "rate": 0.9677083333333333,
+      "hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        15,
+        98
+      ],
+      "zero": 0,
+      "partial": 22,
+      "all": 98,
+      "middle": 7,
+      "mean_absolute_gap": 0.46770833333333334
+    },
+    "pilot": {
+      "n": 480,
+      "rate": 0.26536458333333335,
+      "hist": [
+        315,
+        18,
+        13,
+        7,
+        5,
+        1,
+        9,
+        21,
+        91
+      ],
+      "zero": 315,
+      "partial": 74,
+      "all": 91,
+      "middle": 35,
+      "mean_absolute_gap": 0.4669270833333333
+    },
+    "single": {
+      "n": 240,
+      "rate": 0.31197916666666664,
+      "hist": [
+        145,
+        9,
+        8,
+        2,
+        4,
+        0,
+        6,
+        12,
+        54
+      ],
+      "zero": 145,
+      "partial": 41,
+      "all": 54,
+      "middle": 20,
+      "mean_absolute_gap": 0.4630208333333333
+    },
+    "pair": {
+      "n": 240,
+      "rate": 0.21875,
+      "hist": [
+        170,
+        9,
+        5,
+        5,
+        1,
+        1,
+        3,
+        9,
+        37
+      ],
+      "zero": 170,
+      "partial": 33,
+      "all": 37,
+      "middle": 15,
+      "mean_absolute_gap": 0.4708333333333333
+    },
+    "pair_minus_single": {
+      "mean": -0.09322916666666667,
+      "ci95": [
+        -0.15572916666666667,
+        -0.030208333333333334
+      ]
+    },
+    "single_by_field": {
+      "description": {
+        "n": 45,
+        "rate": 0.24444444444444444,
+        "hist": [
+          31,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          8
+        ],
+        "zero": 31,
+        "partial": 6,
+        "all": 8,
+        "middle": 2,
+        "mean_absolute_gap": 0.4666666666666667
+      },
+      "title": {
+        "n": 51,
+        "rate": 0.48284313725490197,
+        "hist": [
+          22,
+          0,
+          3,
+          1,
+          1,
+          0,
+          3,
+          2,
+          19
+        ],
+        "zero": 22,
+        "partial": 10,
+        "all": 19,
+        "middle": 8,
+        "mean_absolute_gap": 0.4485294117647059
+      },
+      "max_cents": {
+        "n": 43,
+        "rate": 0.4011627906976744,
+        "hist": [
+          20,
+          4,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          14
+        ],
+        "zero": 20,
+        "partial": 9,
+        "all": 14,
+        "middle": 3,
+        "mean_absolute_gap": 0.45930232558139533
+      },
+      "option": {
+        "n": 35,
+        "rate": 0.12857142857142856,
+        "hist": [
+          29,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        "zero": 29,
+        "partial": 2,
+        "all": 4,
+        "middle": 2,
+        "mean_absolute_gap": 0.4857142857142857
+      },
+      "features": {
+        "n": 66,
+        "rate": 0.26515151515151514,
+        "hist": [
+          43,
+          3,
+          1,
+          1,
+          0,
+          0,
+          3,
+          6,
+          9
+        ],
+        "zero": 43,
+        "partial": 14,
+        "all": 9,
+        "middle": 5,
+        "mean_absolute_gap": 0.4621212121212121
+      }
+    },
+    "outcomes": {
+      "same_asin": 633,
+      "other_asin": 1586,
+      "success": 1019,
+      "timeout": 602
+    },
+    "exact_same_failed_order": 575,
+    "cost": {
+      "screen": {
+        "seconds": 805.5301615009084,
+        "relabeled": 0,
+        "episodes": 2704,
+        "actions": 12658,
+        "input_tokens": 14383102,
+        "output_tokens": 105591
+      },
+      "pilot": {
+        "seconds": 1010.2735459701507,
+        "relabeled": 0,
+        "episodes": 3840,
+        "actions": 25425,
+        "input_tokens": 37170919,
+        "output_tokens": 210784
+      },
+      "extract": {
+        "seconds": 144.20300461002626,
+        "input_tokens": 1135502,
+        "prompts": 747
+      }
+    }
+  },
+  "joint": {
+    "both_zero": 300,
+    "zero_parents": 113,
+    "zero_singles": 138,
+    "all_four_double_zero": 22,
+    "same_item_anchors": 76,
+    "cross_policy_pearson": 0.4299981537066302
+  },
+  "pool": {
+    "screened": 338,
+    "common_pass": 263,
+    "pilot": 120,
+    "reserve": 129
+  },
+  "cost": {
+    "total": {
+      "seconds": 3308.221976879053,
+      "relabeled": 0,
+      "episodes": 13088,
+      "actions": 70663,
+      "input_tokens": 92003456,
+      "output_tokens": 568646,
+      "prompts": 1494
+    },
+    "gpu_hours": 0.9189505491330703,
+    "catalog_feasible": 7420,
+    "exhaustive_episodes_before_replay": 118720,
+    "per_variant": {
+      "seconds": 6.892129118498027,
+      "relabeled": 0.0,
+      "episodes": 27.266666666666666,
+      "actions": 147.21458333333334,
+      "input_tokens": 191673.86666666667,
+      "output_tokens": 1184.6791666666666,
+      "prompts": 3.1125
+    }
+  }
+}
