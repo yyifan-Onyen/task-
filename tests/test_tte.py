@@ -235,3 +235,41 @@ def test_group_sensitivity_weights_preserve_design():
     web = Panel.open("web")
     assert (sample_weights(web, "no_conflicts")[0] > 0).sum() == 194
     assert (sample_weights(web, "no_flags")[0] > 0).sum() == 185
+
+
+def test_orthogonal_repeatable_signal_and_paired_noise():
+    from tgte.tte_effects import components, decomposition
+
+    # Shared 0.1, family-specific ±0.05, and within-family ±0.01 contrasts.
+    shared = np.array([-0.1, 0.1])
+    family = np.repeat([0.05, -0.05, 0.0], 2)
+    individual = np.tile([0.01, -0.01], 3)
+    y = 0.5 + shared + (family + individual)[:, None, None] * np.array([-1.0, 1.0])
+    y = np.broadcast_to(y, (6, 8, 2))
+    parts = components(y)
+    np.testing.assert_allclose(parts["family"][:, :, 1], np.tile(family[:, None], (1, 8)), atol=1e-12)
+    d = decomposition(y, y)
+    assert d["signal"]["shared"]["point"] == pytest.approx(0.01)
+    assert d["signal"]["family"]["point"] == pytest.approx(np.mean(family**2))
+    assert d["signal"]["individual"]["point"] == pytest.approx(0.0001)
+    assert d["noise"]["point"] == pytest.approx(0)
+    noisy = decomposition(y, y + np.array([0.02, -0.02]))
+    assert noisy["noise"]["point"] == pytest.approx(0.0002)
+    assert sum(v["point"] for v in noisy["fraction"].values()) == pytest.approx(1)
+
+
+def test_edit_classes_partition_and_constant_prediction_control():
+    from tgte.tte_effects import control, groups
+
+    for env, count in [("web", 6), ("alf", 7)]:
+        masks = groups(Panel.open(env))
+        assert len(masks) == count and np.all(sum(masks.values()) == 1)
+    rng = np.random.default_rng(42)
+    y = rng.random((6, 12, 10))
+    flat = np.broadcast_to(y.mean(-1, keepdims=True), y.shape)
+    details = control(flat, y)["macro"]
+    assert details["mse_minus_flat"]["point"] == pytest.approx(0)
+    assert details["rank"] is None
+    perfect = control(y, y)["macro"]
+    assert perfect["mse_minus_flat"]["point"] == pytest.approx(-y.var(-1).mean())
+    assert perfect["rank"]["point"] == pytest.approx(1)
