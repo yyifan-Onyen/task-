@@ -1,0 +1,15 @@
+{
+  "stats": {
+    "misses": 2600,
+    "changed_destination": 500,
+    "operations": 1200,
+    "double_operation": 300,
+    "clean": 500,
+    "heat": 356,
+    "cool": 344,
+    "parents": 100,
+    "edits": 1000,
+    "actions": 7673
+  },
+  "menus": "a38a8d1aa4c0d1c9c506015ffcb9bac190496fb112e0eccc32c5f1c37054b465"
+}
