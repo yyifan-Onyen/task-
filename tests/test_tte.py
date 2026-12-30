@@ -362,3 +362,30 @@ def test_saturation_is_descriptive_and_stratification_uses_originals():
         for k, v in values.items():
             assert result["statistics"][k]["point"] == pytest.approx(v[mask].mean())
     assert pooled(np.zeros(x.shape[:2], bool), values) is None
+
+
+def test_household_command_categories_read_native_feedback():
+    from tgte.tte_actions import count
+
+    row = dict(
+        task=dict(id="train/any-Apple-None-Fridge-1/game.tw-pddl"),
+        ok=True,
+        steps=[
+            dict(action=s)
+            for s in ["take apple 1", "take apple 1 from table 2", "put apple 1 in/on fridge 1"]
+        ],
+        frames=[
+            dict(obs=s)
+            for s in [
+                "room",
+                "Nothing happens.",
+                "You pick up the apple 1 from the table 2.",
+                "You put the apple 1 in/on the fridge 1.",
+            ]
+        ],
+    )
+    r = count(row)
+    assert r["take"] == 2 and r["missing_from"] == r["nothing"] == r["target_picked"] == 1
+    row["frames"][2]["obs"] = "You pick up the tomato 1 from the table 2."
+    with pytest.raises(AssertionError):
+        count(row)

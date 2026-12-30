@@ -19,6 +19,10 @@ audit_first_measurements() {
     "$py" -m tgte.tte_audit "$1" base
     "$py" -m tgte.tte_audit "$1" table
     freeze_predictions "$1"
+    if [[ "$1" == alf ]]; then
+        "$py" -m tgte.tte_actions base --collect
+        "$py" -m tgte.tte_actions table --collect
+    fi
 }
 
 report_measurements() {
@@ -28,11 +32,20 @@ report_measurements() {
     "$py" -m tgte.tte_effects "$1"
     "$py" -m tgte.tte_coverage "$1"
     "$py" -m tgte.tte_robust "$1"
+    if [[ "$1" == alf ]]; then
+        for stage in base table rebase retest; do
+            "$py" -m tgte.tte_actions "$stage"
+        done
+    fi
 }
 
 audit_retests() {
     "$py" -m tgte.tte_audit "$1" rebase
     "$py" -m tgte.tte_audit "$1" retest
+    if [[ "$1" == alf ]]; then
+        "$py" -m tgte.tte_actions rebase --collect
+        "$py" -m tgte.tte_actions retest --collect
+    fi
     report_measurements "$1"
 }
 
