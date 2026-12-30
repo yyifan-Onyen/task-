@@ -11,11 +11,11 @@ GOAL.md 只由用户维护，智能体只读。
 - 实验结果和 GOAL.md 对不上，或者方法需要换时，把情况和建议写进实验记录，再告诉用户，由用户决定。
 - 只有用户在当次请求里明确要求修改 GOAL.md，才可以改。这个许可只管那一次。
 
-模型、训练方式和停止规则都以 GOAL.md 为准。
+模型、训练方式和实验计划都以 GOAL.md 为准。计划里的实验和训练全部跑完，不因为中间结果不好就停。程序出错就修好重跑。
 
 ## 2. 每次实验都写进 docs/experiment
 
-每个实验一个文件，命名为 `docs/experiment/YYYY-MM-DD-简短名称.md`，并在 [docs/experiment/README.md](docs/experiment/README.md) 的表里加一行。实验做完、中途停止或失败，都要在当天写。没达标的结果照实写，不能省略。
+每个实验一个文件，命名为 `docs/experiment/YYYY-MM-DD-简短名称.md`，并在 [docs/experiment/README.md](docs/experiment/README.md) 的表里加一行。实验做完或出错中断，都要在当天写。结果不好也照实写，不能省略。
 
 每份记录按这个顺序写：
 
