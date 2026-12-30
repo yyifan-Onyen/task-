@@ -58,7 +58,7 @@ def build(browser, task, old, extra=False):
         menu.extend(e for e in caps if e not in menu)
     accepted = [{a for a in ranks if supports(a, [e])} for e in menu]
     trials = []
-    for n in (1, 2):
+    for n in ((1,) if extra else (1, 2)):
         for ids in itertools.combinations(range(len(menu)), n):
             if extra and max(ids) < previous:
                 continue
