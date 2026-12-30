@@ -23,11 +23,11 @@ def search(browser, task, order_fn=order):
     return routes
 
 
-def offers(task, routes, limit=6):
+def offers(task, routes, limit=6, order_fn=order):
     raw = defaultdict(dict)
     for asin in routes:
         p = product(asin)
-        o = order(p, {})
+        o = order_fn(p, {})
         cents = o["cents"]
         if cents < task["below"] - 1:
             raw["max_cents"][cents] = dict(field="max_cents", value=cents)

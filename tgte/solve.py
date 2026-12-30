@@ -171,7 +171,13 @@ def rollout(model, browser, jobs):
             rows[i]["frames"].extend(f)
     for r in rows:
         last = r["frames"][-1]
-        r["ok"] = passes(r["task"], outcome(last), r["edit"])
+        if isinstance(r["edit"], list):
+            from tgte.linked import listed_order
+
+            purchase = listed_order(product(last["asin"]), last["options"]) if last["done"] else None
+        else:
+            purchase = outcome(last)
+        r["ok"] = passes(r["task"], purchase, r["edit"])
         r["native"] = last["native"]
     return rows
 

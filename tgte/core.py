@@ -49,6 +49,8 @@ def order(p, options):
 
 
 def meets(o, edit):
+    if isinstance(edit, list):
+        return all(meets(o, e) for e in edit)
     field, v = edit["field"], edit["value"]
     if field == "max_cents":
         return o["cents"] <= v
@@ -72,6 +74,8 @@ def passes(task, o, edit=None):
 
 
 def sentence(e):
+    if isinstance(e, list):
+        return " ".join(sentence(item) for item in e)
     if e["field"] == "max_cents":
         return "The listed price must be at most ${:.2f}.".format(e["value"] / 100)
     if e["field"] == "option":
