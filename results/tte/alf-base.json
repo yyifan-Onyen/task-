@@ -1,0 +1,2010 @@
+{
+  "menus": "a38a8d1aa4c0d1c9c506015ffcb9bac190496fb112e0eccc32c5f1c37054b465",
+  "policies": {
+    "q4": {
+      "masks": {
+        "train/pick_and_place_simple-Egg-None-Fridge-7/trial_T20190919_044140_870607/game.tw-pddl": [
+          29
+        ],
+        "train/pick_clean_then_place_in_recep-Apple-None-Fridge-24/trial_T20190907_210711_329362/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124957_148528/game.tw-pddl": [
+          10
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190909_100546_787983/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190906_213559_289639/game.tw-pddl": [
+          16
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22/trial_T20190907_070833_092620/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212652_808906/game.tw-pddl": [
+          255
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-19/trial_T20190907_014028_680948/game.tw-pddl": [
+          255
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112954_869911/game.tw-pddl": [
+          255
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-CounterTop-5/trial_T20190909_123251_802466/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-Fridge-17/trial_T20190909_135724_571540/game.tw-pddl": [
+          64
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_045026_110157/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-27/trial_T20190909_083822_290392/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-GarbageCan-19/trial_T20190908_121503_882955/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012317_645496/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-22/trial_T20190908_000205_582040/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-SinkBasin-11/trial_T20190908_234448_681050/game.tw-pddl": [
+          16
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192746_084663/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Shelf-20/trial_T20190907_155034_140166/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192855_164902/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-12/trial_T20190911_234732_415252/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-30/trial_T20190909_012805_470553/game.tw-pddl": [
+          1
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-CounterTop-14/trial_T20190909_042440_747747/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-GarbageCan-13/trial_T20190906_191037_289101/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-18/trial_T20190909_113701_595505/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234042_793019/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-5/trial_T20190908_005859_323253/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190907_232220_424547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125456_167162/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Shelf-1/trial_T20190908_073555_430020/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SideTable-21/trial_T20190907_153535_965098/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SinkBasin-6/trial_T20190907_125524_243243/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Cabinet-22/trial_T20190907_200807_715947/game.tw-pddl": [
+          95
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Microwave-7/trial_T20190909_130643_778745/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204111_799665/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-18/trial_T20190909_044230_001791/game.tw-pddl": [
+          32
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-Microwave-15/trial_T20190908_154618_326152/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-24/trial_T20190909_052222_333703/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-30/trial_T20190906_210324_409043/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-14/trial_T20190907_024428_916654/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-17/trial_T20190912_065518_499928/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012331_818911/game.tw-pddl": [
+          144
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-27/trial_T20190909_145322_981885/game.tw-pddl": [
+          8
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-14/trial_T20190908_163251_053842/game.tw-pddl": [
+          7
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-30/trial_T20190908_012041_749782/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060258_549114/game.tw-pddl": [
+          32
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085247_914975/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-16/trial_T20190907_203559_481810/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-30/trial_T20190908_114730_041931/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-SideTable-3/trial_T20190907_164050_859748/game.tw-pddl": [
+          65
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-13/trial_T20190908_123952_096976/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-15/trial_T20190908_055452_814733/game.tw-pddl": [
+          183
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Fridge-13/trial_T20190908_070322_791516/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Shelf-7/trial_T20190906_211214_598438/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-SinkBasin-8/trial_T20190909_214540_985021/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-13/trial_T20190907_151855_542663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091415_283977/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-17/trial_T20190909_130811_770610/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-19/trial_T20190908_130410_448245/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-20/trial_T20190907_224538_972488/game.tw-pddl": [
+          2
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-27/trial_T20190908_022126_569971/game.tw-pddl": [
+          2
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220718_809536/game.tw-pddl": [
+          2
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl": [
+          153
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220000_908386/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-12/trial_T20190908_181854_326947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-2/trial_T20190909_101128_479012/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-8/trial_T20190909_120535_899499/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-SideTable-3/trial_T20190906_204416_817121/game.tw-pddl": [
+          16
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-12/trial_T20190909_032940_018377/game.tw-pddl": [
+          247
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-20/trial_T20190908_230154_566315/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_014033_250547/game.tw-pddl": [
+          134
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014747_191766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Shelf-7/trial_T20190907_022345_834766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-28/trial_T20190908_212842_349387/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-3/trial_T20190908_231853_151753/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SinkBasin-17/trial_T20190908_131941_358219/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-Fridge-7/trial_T20190909_082335_735663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-1/trial_T20190908_062334_289743/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-7/trial_T20190908_053229_447871/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-11/trial_T20190909_101318_361403/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011301_653669/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-16/trial_T20190907_211019_691613/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-2/trial_T20190909_030755_987481/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-27/trial_T20190908_143748_027076/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-30/trial_T20190907_193517_118086/game.tw-pddl": [
+          12
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-6/trial_T20190907_125437_559296/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-14/trial_T20190909_114015_210188/game.tw-pddl": [
+          250
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121849_346541/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-SideTable-3/trial_T20190909_050408_729839/game.tw-pddl": [
+          17
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020250_544216/game.tw-pddl": [
+          97
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082354_538323/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SideTable-3/trial_T20190907_140946_092791/game.tw-pddl": [
+          3
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SinkBasin-11/trial_T20190908_070716_813332/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl": [
+          21
+        ],
+        "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": [
+          255
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl": [
+          221
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl": [
+          126
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": [
+          249
+        ]
+      },
+      "cost": {
+        "episodes": 800,
+        "seconds": 739.4680932469782,
+        "wins": 198,
+        "timeouts": 602,
+        "actions": 21523,
+        "input_tokens": 22403096,
+        "output_tokens": 138760,
+        "truncated": 0,
+        "truncated_turns": 0
+      },
+      "devices": {
+        "0": 800
+      },
+      "files": {
+        "0000.json.gz": "2f14a79e5295f5a0dc381098a64420b95ed84609fd1c8b0edf21f6644f9af681",
+        "0015.json.gz": "7cf4bde70f17202f4d46e7c9c86782163cc6548e1eb2cb08a3796c050b0d3234",
+        "0030.json.gz": "18565797b7ab9872a78635fb421f31831aa5a7ca16796ac4269c46313d54a02d",
+        "0045.json.gz": "58960cae068f1db459cdd6cc2cff1a891e2b6eaf47081a92a891ab4ab059d1bf",
+        "0060.json.gz": "2694814f5ead7d14e96e46ffe9d5812cf2e566beee3ba0eab509705f2d075dd4",
+        "0075.json.gz": "7f207575b0bd08c415cf8b70aa5b6f2f1462a7ee3c4b3b86e5f97fad3478d83c",
+        "0090.json.gz": "39bd86f225382c4c39a4768c6730c477b3bb5644e3a9a09541ef95bc959fc883"
+      }
+    },
+    "q8": {
+      "masks": {
+        "train/pick_and_place_simple-Egg-None-Fridge-7/trial_T20190919_044140_870607/game.tw-pddl": [
+          94
+        ],
+        "train/pick_clean_then_place_in_recep-Apple-None-Fridge-24/trial_T20190907_210711_329362/game.tw-pddl": [
+          254
+        ],
+        "train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124957_148528/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190909_100546_787983/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190906_213559_289639/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22/trial_T20190907_070833_092620/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212652_808906/game.tw-pddl": [
+          8
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-19/trial_T20190907_014028_680948/game.tw-pddl": [
+          163
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112954_869911/game.tw-pddl": [
+          255
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-CounterTop-5/trial_T20190909_123251_802466/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-Fridge-17/trial_T20190909_135724_571540/game.tw-pddl": [
+          187
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_045026_110157/game.tw-pddl": [
+          2
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-27/trial_T20190909_083822_290392/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-GarbageCan-19/trial_T20190908_121503_882955/game.tw-pddl": [
+          4
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012317_645496/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-22/trial_T20190908_000205_582040/game.tw-pddl": [
+          1
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-SinkBasin-11/trial_T20190908_234448_681050/game.tw-pddl": [
+          158
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192746_084663/game.tw-pddl": [
+          38
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Shelf-20/trial_T20190907_155034_140166/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192855_164902/game.tw-pddl": [
+          8
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-12/trial_T20190911_234732_415252/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-30/trial_T20190909_012805_470553/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-CounterTop-14/trial_T20190909_042440_747747/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-GarbageCan-13/trial_T20190906_191037_289101/game.tw-pddl": [
+          16
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-18/trial_T20190909_113701_595505/game.tw-pddl": [
+          135
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234042_793019/game.tw-pddl": [
+          121
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-5/trial_T20190908_005859_323253/game.tw-pddl": [
+          222
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190907_232220_424547/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125456_167162/game.tw-pddl": [
+          191
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Shelf-1/trial_T20190908_073555_430020/game.tw-pddl": [
+          69
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SideTable-21/trial_T20190907_153535_965098/game.tw-pddl": [
+          205
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SinkBasin-6/trial_T20190907_125524_243243/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Cabinet-22/trial_T20190907_200807_715947/game.tw-pddl": [
+          32
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Microwave-7/trial_T20190909_130643_778745/game.tw-pddl": [
+          223
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204111_799665/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-18/trial_T20190909_044230_001791/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-Microwave-15/trial_T20190908_154618_326152/game.tw-pddl": [
+          4
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-24/trial_T20190909_052222_333703/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-30/trial_T20190906_210324_409043/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-14/trial_T20190907_024428_916654/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-17/trial_T20190912_065518_499928/game.tw-pddl": [
+          251
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012331_818911/game.tw-pddl": [
+          255
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-27/trial_T20190909_145322_981885/game.tw-pddl": [
+          2
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-14/trial_T20190908_163251_053842/game.tw-pddl": [
+          8
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-30/trial_T20190908_012041_749782/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060258_549114/game.tw-pddl": [
+          36
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085247_914975/game.tw-pddl": [
+          149
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-16/trial_T20190907_203559_481810/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-30/trial_T20190908_114730_041931/game.tw-pddl": [
+          78
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-SideTable-3/trial_T20190907_164050_859748/game.tw-pddl": [
+          1
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-13/trial_T20190908_123952_096976/game.tw-pddl": [
+          57
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-15/trial_T20190908_055452_814733/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Fridge-13/trial_T20190908_070322_791516/game.tw-pddl": [
+          197
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Shelf-7/trial_T20190906_211214_598438/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-SinkBasin-8/trial_T20190909_214540_985021/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-13/trial_T20190907_151855_542663/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091415_283977/game.tw-pddl": [
+          178
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-17/trial_T20190909_130811_770610/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-19/trial_T20190908_130410_448245/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-20/trial_T20190907_224538_972488/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-27/trial_T20190908_022126_569971/game.tw-pddl": [
+          210
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220718_809536/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl": [
+          140
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220000_908386/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-12/trial_T20190908_181854_326947/game.tw-pddl": [
+          158
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-2/trial_T20190909_101128_479012/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-8/trial_T20190909_120535_899499/game.tw-pddl": [
+          230
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-SideTable-3/trial_T20190906_204416_817121/game.tw-pddl": [
+          34
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-12/trial_T20190909_032940_018377/game.tw-pddl": [
+          74
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-20/trial_T20190908_230154_566315/game.tw-pddl": [
+          16
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_014033_250547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014747_191766/game.tw-pddl": [
+          16
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Shelf-7/trial_T20190907_022345_834766/game.tw-pddl": [
+          9
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-28/trial_T20190908_212842_349387/game.tw-pddl": [
+          132
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-3/trial_T20190908_231853_151753/game.tw-pddl": [
+          72
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SinkBasin-17/trial_T20190908_131941_358219/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-Fridge-7/trial_T20190909_082335_735663/game.tw-pddl": [
+          9
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-1/trial_T20190908_062334_289743/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-7/trial_T20190908_053229_447871/game.tw-pddl": [
+          135
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-11/trial_T20190909_101318_361403/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011301_653669/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-16/trial_T20190907_211019_691613/game.tw-pddl": [
+          251
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-2/trial_T20190909_030755_987481/game.tw-pddl": [
+          142
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-27/trial_T20190908_143748_027076/game.tw-pddl": [
+          155
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-30/trial_T20190907_193517_118086/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-6/trial_T20190907_125437_559296/game.tw-pddl": [
+          124
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-14/trial_T20190909_114015_210188/game.tw-pddl": [
+          4
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121849_346541/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-SideTable-3/trial_T20190909_050408_729839/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020250_544216/game.tw-pddl": [
+          192
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082354_538323/game.tw-pddl": [
+          255
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SideTable-3/trial_T20190907_140946_092791/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SinkBasin-11/trial_T20190908_070716_813332/game.tw-pddl": [
+          136
+        ],
+        "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl": [
+          6
+        ],
+        "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": [
+          165
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl": [
+          255
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl": [
+          9
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": [
+          57
+        ]
+      },
+      "cost": {
+        "episodes": 800,
+        "seconds": 728.8254640949308,
+        "wins": 325,
+        "timeouts": 475,
+        "actions": 18344,
+        "input_tokens": 18970059,
+        "output_tokens": 136935,
+        "truncated": 0,
+        "truncated_turns": 0
+      },
+      "devices": {
+        "1": 800
+      },
+      "files": {
+        "0000.json.gz": "5ac357b26850ca893eaefd16f3cb355d126d6c913dc0add63a17f86ba93f33ab",
+        "0015.json.gz": "dc48615576d91f9a31555097f976bfda520d8a50a60a3cee4e7c4e0e0ba9ce3c",
+        "0030.json.gz": "779b9b4aeb1513cc13a157df5a8741a1eb41947930134dd1c17adc4bb1eeee46",
+        "0045.json.gz": "a662d4851457f1d697f8444eda768c61408de5031c5d69a1cfdaf56641bc26f9",
+        "0060.json.gz": "12419d69833ae76f6e53cba322268e213dd77667cd4031de31d060be88db1616",
+        "0075.json.gz": "1890590f7bf67099582b0e09e66d5f729a8510bfc1f49a79b4d2e8f33980af44",
+        "0090.json.gz": "ca370ee2017695335d05fbfdc829aa8d58d3efa5d11e6145195096ccbde5f855"
+      }
+    },
+    "l3": {
+      "masks": {
+        "train/pick_and_place_simple-Egg-None-Fridge-7/trial_T20190919_044140_870607/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Apple-None-Fridge-24/trial_T20190907_210711_329362/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124957_148528/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190909_100546_787983/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190906_213559_289639/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22/trial_T20190907_070833_092620/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212652_808906/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-19/trial_T20190907_014028_680948/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112954_869911/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-CounterTop-5/trial_T20190909_123251_802466/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-Fridge-17/trial_T20190909_135724_571540/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_045026_110157/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-27/trial_T20190909_083822_290392/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-GarbageCan-19/trial_T20190908_121503_882955/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012317_645496/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-22/trial_T20190908_000205_582040/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-SinkBasin-11/trial_T20190908_234448_681050/game.tw-pddl": [
+          2
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192746_084663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Shelf-20/trial_T20190907_155034_140166/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192855_164902/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-12/trial_T20190911_234732_415252/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-30/trial_T20190909_012805_470553/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-CounterTop-14/trial_T20190909_042440_747747/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-GarbageCan-13/trial_T20190906_191037_289101/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-18/trial_T20190909_113701_595505/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234042_793019/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-5/trial_T20190908_005859_323253/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190907_232220_424547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125456_167162/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Shelf-1/trial_T20190908_073555_430020/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SideTable-21/trial_T20190907_153535_965098/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SinkBasin-6/trial_T20190907_125524_243243/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Cabinet-22/trial_T20190907_200807_715947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Microwave-7/trial_T20190909_130643_778745/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204111_799665/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-18/trial_T20190909_044230_001791/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-Microwave-15/trial_T20190908_154618_326152/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-24/trial_T20190909_052222_333703/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-30/trial_T20190906_210324_409043/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-14/trial_T20190907_024428_916654/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-17/trial_T20190912_065518_499928/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012331_818911/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-27/trial_T20190909_145322_981885/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-14/trial_T20190908_163251_053842/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-30/trial_T20190908_012041_749782/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060258_549114/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085247_914975/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-16/trial_T20190907_203559_481810/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-30/trial_T20190908_114730_041931/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-SideTable-3/trial_T20190907_164050_859748/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-13/trial_T20190908_123952_096976/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-15/trial_T20190908_055452_814733/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Fridge-13/trial_T20190908_070322_791516/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Shelf-7/trial_T20190906_211214_598438/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-SinkBasin-8/trial_T20190909_214540_985021/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-13/trial_T20190907_151855_542663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091415_283977/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-17/trial_T20190909_130811_770610/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-19/trial_T20190908_130410_448245/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-20/trial_T20190907_224538_972488/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-27/trial_T20190908_022126_569971/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220718_809536/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220000_908386/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-12/trial_T20190908_181854_326947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-2/trial_T20190909_101128_479012/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-8/trial_T20190909_120535_899499/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-SideTable-3/trial_T20190906_204416_817121/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-12/trial_T20190909_032940_018377/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-20/trial_T20190908_230154_566315/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_014033_250547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014747_191766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Shelf-7/trial_T20190907_022345_834766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-28/trial_T20190908_212842_349387/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-3/trial_T20190908_231853_151753/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SinkBasin-17/trial_T20190908_131941_358219/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-Fridge-7/trial_T20190909_082335_735663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-1/trial_T20190908_062334_289743/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-7/trial_T20190908_053229_447871/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-11/trial_T20190909_101318_361403/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011301_653669/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-16/trial_T20190907_211019_691613/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-2/trial_T20190909_030755_987481/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-27/trial_T20190908_143748_027076/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-30/trial_T20190907_193517_118086/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-6/trial_T20190907_125437_559296/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-14/trial_T20190909_114015_210188/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121849_346541/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-SideTable-3/trial_T20190909_050408_729839/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020250_544216/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082354_538323/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SideTable-3/trial_T20190907_140946_092791/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SinkBasin-11/trial_T20190908_070716_813332/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": [
+          0
+        ]
+      },
+      "cost": {
+        "episodes": 800,
+        "seconds": 775.5808801620733,
+        "wins": 1,
+        "timeouts": 799,
+        "actions": 23980,
+        "input_tokens": 23973715,
+        "output_tokens": 146251,
+        "truncated": 0,
+        "truncated_turns": 0
+      },
+      "devices": {
+        "2": 800
+      },
+      "files": {
+        "0000.json.gz": "4480b563d310e8205c280b76eccfcef163c9a3c7a04e9f8ba0fef24e7ee80da7",
+        "0015.json.gz": "2468e85dff3c224cf1045a97bdbaaa3c668970b001e6fa95a902f704e75280b2",
+        "0030.json.gz": "5de6911995c42bd720ecef66adc4a967e1baa620c1ca6b9967d1e39fee9c0b27",
+        "0045.json.gz": "6c1112f555945cd3b57cbea02236a35e9222fc285e97d29bfc5f85d930d7b76d",
+        "0060.json.gz": "51ff11ef8a085454bce100ccdedb7056761e5b231bb9d38a500ab79707aebc7a",
+        "0075.json.gz": "90e6ff05a43a1baab8c0fc79cbc4e88dbc93a52b79ab89518cfbef0f5d9ff69d",
+        "0090.json.gz": "d47faafab2f177589d153c569e769991aa75ef7b96804840cee3d10c7e389d58"
+      }
+    },
+    "l8": {
+      "masks": {
+        "train/pick_and_place_simple-Egg-None-Fridge-7/trial_T20190919_044140_870607/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Apple-None-Fridge-24/trial_T20190907_210711_329362/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124957_148528/game.tw-pddl": [
+          16
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190909_100546_787983/game.tw-pddl": [
+          32
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190906_213559_289639/game.tw-pddl": [
+          186
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22/trial_T20190907_070833_092620/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212652_808906/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-19/trial_T20190907_014028_680948/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112954_869911/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-CounterTop-5/trial_T20190909_123251_802466/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-Fridge-17/trial_T20190909_135724_571540/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_045026_110157/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-27/trial_T20190909_083822_290392/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-GarbageCan-19/trial_T20190908_121503_882955/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012317_645496/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-22/trial_T20190908_000205_582040/game.tw-pddl": [
+          34
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-SinkBasin-11/trial_T20190908_234448_681050/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192746_084663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Shelf-20/trial_T20190907_155034_140166/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192855_164902/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-12/trial_T20190911_234732_415252/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-30/trial_T20190909_012805_470553/game.tw-pddl": [
+          48
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-CounterTop-14/trial_T20190909_042440_747747/game.tw-pddl": [
+          32
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-GarbageCan-13/trial_T20190906_191037_289101/game.tw-pddl": [
+          16
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-18/trial_T20190909_113701_595505/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234042_793019/game.tw-pddl": [
+          132
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-5/trial_T20190908_005859_323253/game.tw-pddl": [
+          1
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl": [
+          128
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190907_232220_424547/game.tw-pddl": [
+          16
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125456_167162/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Shelf-1/trial_T20190908_073555_430020/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SideTable-21/trial_T20190907_153535_965098/game.tw-pddl": [
+          2
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SinkBasin-6/trial_T20190907_125524_243243/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Cabinet-22/trial_T20190907_200807_715947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Microwave-7/trial_T20190909_130643_778745/game.tw-pddl": [
+          32
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204111_799665/game.tw-pddl": [
+          32
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-18/trial_T20190909_044230_001791/game.tw-pddl": [
+          13
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-Microwave-15/trial_T20190908_154618_326152/game.tw-pddl": [
+          96
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-24/trial_T20190909_052222_333703/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-30/trial_T20190906_210324_409043/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-14/trial_T20190907_024428_916654/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-17/trial_T20190912_065518_499928/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012331_818911/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-27/trial_T20190909_145322_981885/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-14/trial_T20190908_163251_053842/game.tw-pddl": [
+          128
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-30/trial_T20190908_012041_749782/game.tw-pddl": [
+          4
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060258_549114/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085247_914975/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-16/trial_T20190907_203559_481810/game.tw-pddl": [
+          32
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-30/trial_T20190908_114730_041931/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-SideTable-3/trial_T20190907_164050_859748/game.tw-pddl": [
+          10
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-13/trial_T20190908_123952_096976/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-15/trial_T20190908_055452_814733/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Fridge-13/trial_T20190908_070322_791516/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Shelf-7/trial_T20190906_211214_598438/game.tw-pddl": [
+          96
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-SinkBasin-8/trial_T20190909_214540_985021/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-13/trial_T20190907_151855_542663/game.tw-pddl": [
+          12
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091415_283977/game.tw-pddl": [
+          192
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-17/trial_T20190909_130811_770610/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-19/trial_T20190908_130410_448245/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-20/trial_T20190907_224538_972488/game.tw-pddl": [
+          8
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-27/trial_T20190908_022126_569971/game.tw-pddl": [
+          64
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220718_809536/game.tw-pddl": [
+          17
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl": [
+          2
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220000_908386/game.tw-pddl": [
+          68
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-12/trial_T20190908_181854_326947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-2/trial_T20190909_101128_479012/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-8/trial_T20190909_120535_899499/game.tw-pddl": [
+          137
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-SideTable-3/trial_T20190906_204416_817121/game.tw-pddl": [
+          10
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-12/trial_T20190909_032940_018377/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-20/trial_T20190908_230154_566315/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_014033_250547/game.tw-pddl": [
+          65
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014747_191766/game.tw-pddl": [
+          112
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl": [
+          8
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Shelf-7/trial_T20190907_022345_834766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-28/trial_T20190908_212842_349387/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-3/trial_T20190908_231853_151753/game.tw-pddl": [
+          192
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SinkBasin-17/trial_T20190908_131941_358219/game.tw-pddl": [
+          20
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-Fridge-7/trial_T20190909_082335_735663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-1/trial_T20190908_062334_289743/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-7/trial_T20190908_053229_447871/game.tw-pddl": [
+          101
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-11/trial_T20190909_101318_361403/game.tw-pddl": [
+          4
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011301_653669/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-16/trial_T20190907_211019_691613/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-2/trial_T20190909_030755_987481/game.tw-pddl": [
+          32
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-27/trial_T20190908_143748_027076/game.tw-pddl": [
+          226
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-30/trial_T20190907_193517_118086/game.tw-pddl": [
+          169
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-6/trial_T20190907_125437_559296/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-14/trial_T20190909_114015_210188/game.tw-pddl": [
+          2
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121849_346541/game.tw-pddl": [
+          48
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-SideTable-3/trial_T20190909_050408_729839/game.tw-pddl": [
+          23
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020250_544216/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082354_538323/game.tw-pddl": [
+          18
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SideTable-3/trial_T20190907_140946_092791/game.tw-pddl": [
+          98
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SinkBasin-11/trial_T20190908_070716_813332/game.tw-pddl": [
+          5
+        ],
+        "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl": [
+          1
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": [
+          32
+        ]
+      },
+      "cost": {
+        "episodes": 800,
+        "seconds": 813.8369994169334,
+        "wins": 89,
+        "timeouts": 711,
+        "actions": 22752,
+        "input_tokens": 22870555,
+        "output_tokens": 160637,
+        "truncated": 0,
+        "truncated_turns": 0
+      },
+      "devices": {
+        "2": 680,
+        "1": 120
+      },
+      "files": {
+        "0000.json.gz": "f63ae54e30d71e3e3a653163a24ca2224940fda32f2dead7c50bfe845738445d",
+        "0015.json.gz": "c5e48135afe2c441322640998c22f75d66fe502f5847b44379e0434a09ce881b",
+        "0030.json.gz": "2f8a98f3e0063bdebc5f9ef240ea2ba520b1b8c49444db44c12c2437eda3de95",
+        "0045.json.gz": "35838ad84710a70becd63f0400ba3dd5460e6843fc133edea248c50aca3f4d59",
+        "0060.json.gz": "a389c9ea20d851593ca495cd3d721e5ea7d53e3a5becd912a3b36c0bf72c90d8",
+        "0075.json.gz": "69fd19ad37cc2c2157501293dc1a0d64542405cb6f1f9a0221f43aba2344ee04",
+        "0090.json.gz": "ab7e62ba8b9a6c56c07e0a7066b85a3408a9fdfe6ca63e3716685253cc8e5fc5"
+      }
+    },
+    "g4": {
+      "masks": {
+        "train/pick_and_place_simple-Egg-None-Fridge-7/trial_T20190919_044140_870607/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Apple-None-Fridge-24/trial_T20190907_210711_329362/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124957_148528/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190909_100546_787983/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190906_213559_289639/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22/trial_T20190907_070833_092620/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212652_808906/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-19/trial_T20190907_014028_680948/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112954_869911/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-CounterTop-5/trial_T20190909_123251_802466/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-Fridge-17/trial_T20190909_135724_571540/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_045026_110157/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-27/trial_T20190909_083822_290392/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-GarbageCan-19/trial_T20190908_121503_882955/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012317_645496/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-22/trial_T20190908_000205_582040/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-SinkBasin-11/trial_T20190908_234448_681050/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192746_084663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Shelf-20/trial_T20190907_155034_140166/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192855_164902/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-12/trial_T20190911_234732_415252/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-30/trial_T20190909_012805_470553/game.tw-pddl": [
+          194
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-CounterTop-14/trial_T20190909_042440_747747/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-GarbageCan-13/trial_T20190906_191037_289101/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-18/trial_T20190909_113701_595505/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234042_793019/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-5/trial_T20190908_005859_323253/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190907_232220_424547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125456_167162/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Shelf-1/trial_T20190908_073555_430020/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SideTable-21/trial_T20190907_153535_965098/game.tw-pddl": [
+          2
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SinkBasin-6/trial_T20190907_125524_243243/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Cabinet-22/trial_T20190907_200807_715947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Microwave-7/trial_T20190909_130643_778745/game.tw-pddl": [
+          2
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204111_799665/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-18/trial_T20190909_044230_001791/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-Microwave-15/trial_T20190908_154618_326152/game.tw-pddl": [
+          125
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-24/trial_T20190909_052222_333703/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-30/trial_T20190906_210324_409043/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-14/trial_T20190907_024428_916654/game.tw-pddl": [
+          4
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-17/trial_T20190912_065518_499928/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012331_818911/game.tw-pddl": [
+          128
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-27/trial_T20190909_145322_981885/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-14/trial_T20190908_163251_053842/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-30/trial_T20190908_012041_749782/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060258_549114/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085247_914975/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-16/trial_T20190907_203559_481810/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-30/trial_T20190908_114730_041931/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-SideTable-3/trial_T20190907_164050_859748/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-13/trial_T20190908_123952_096976/game.tw-pddl": [
+          128
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-15/trial_T20190908_055452_814733/game.tw-pddl": [
+          130
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Fridge-13/trial_T20190908_070322_791516/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Shelf-7/trial_T20190906_211214_598438/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-SinkBasin-8/trial_T20190909_214540_985021/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-13/trial_T20190907_151855_542663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091415_283977/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-17/trial_T20190909_130811_770610/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-19/trial_T20190908_130410_448245/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-20/trial_T20190907_224538_972488/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-27/trial_T20190908_022126_569971/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220718_809536/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220000_908386/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-12/trial_T20190908_181854_326947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-2/trial_T20190909_101128_479012/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-8/trial_T20190909_120535_899499/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-SideTable-3/trial_T20190906_204416_817121/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-12/trial_T20190909_032940_018377/game.tw-pddl": [
+          4
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-20/trial_T20190908_230154_566315/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_014033_250547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014747_191766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Shelf-7/trial_T20190907_022345_834766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-28/trial_T20190908_212842_349387/game.tw-pddl": [
+          64
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-3/trial_T20190908_231853_151753/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SinkBasin-17/trial_T20190908_131941_358219/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-Fridge-7/trial_T20190909_082335_735663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-1/trial_T20190908_062334_289743/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-7/trial_T20190908_053229_447871/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-11/trial_T20190909_101318_361403/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011301_653669/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-16/trial_T20190907_211019_691613/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-2/trial_T20190909_030755_987481/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-27/trial_T20190908_143748_027076/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-30/trial_T20190907_193517_118086/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-6/trial_T20190907_125437_559296/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-14/trial_T20190909_114015_210188/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121849_346541/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-SideTable-3/trial_T20190909_050408_729839/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020250_544216/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082354_538323/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SideTable-3/trial_T20190907_140946_092791/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SinkBasin-11/trial_T20190908_070716_813332/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": [
+          14
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": [
+          0
+        ]
+      },
+      "cost": {
+        "episodes": 800,
+        "seconds": 868.6127226430108,
+        "wins": 21,
+        "timeouts": 779,
+        "actions": 23679,
+        "input_tokens": 24877298,
+        "output_tokens": 168834,
+        "truncated": 0,
+        "truncated_turns": 0
+      },
+      "devices": {
+        "3": 800
+      },
+      "files": {
+        "0000.json.gz": "3eb267b2b314769a2fa4ce60f155d1588f7108d1a1eaa1e37bf36b09d6f867e6",
+        "0015.json.gz": "c3ac784292b2b9746ca79859d4ac5fba75c8974cffa4d1af0436900dc0d86a70",
+        "0030.json.gz": "8b77d7426d446776e785cf304c0adb7ae5caef31ca3606443f58b10ce8a1e75a",
+        "0045.json.gz": "e9802e10fdca82da47e768260f0a9bd5cd917b56f235285be84e4ae7a23a6ccd",
+        "0060.json.gz": "b1dd200baafaf9da28431332630c55810454a192c3cd6a0c8fae87f311f01992",
+        "0075.json.gz": "df07a9939fd870195d60848cf9869b3c4322bba61fd35500ca8cefe3b5194676",
+        "0090.json.gz": "da30a982fe16046501f12a03b14f08a9563a882ee9ab47b7c2b95faf7d4b7ef8"
+      }
+    },
+    "g12": {
+      "masks": {
+        "train/pick_and_place_simple-Egg-None-Fridge-7/trial_T20190919_044140_870607/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Apple-None-Fridge-24/trial_T20190907_210711_329362/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Egg-None-Microwave-30/trial_T20190909_124957_148528/game.tw-pddl": [
+          2
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190909_100546_787983/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190906_213559_289639/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22/trial_T20190907_070833_092620/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212652_808906/game.tw-pddl": [
+          251
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-19/trial_T20190907_014028_680948/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112954_869911/game.tw-pddl": [
+          4
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-CounterTop-5/trial_T20190909_123251_802466/game.tw-pddl": [
+          0
+        ],
+        "train/pick_clean_then_place_in_recep-Potato-None-Fridge-17/trial_T20190909_135724_571540/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_045026_110157/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-CounterTop-27/trial_T20190909_083822_290392/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-GarbageCan-19/trial_T20190908_121503_882955/game.tw-pddl": [
+          136
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-11/trial_T20190909_012317_645496/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-Microwave-22/trial_T20190908_000205_582040/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Apple-None-SinkBasin-11/trial_T20190908_234448_681050/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192746_084663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-Shelf-20/trial_T20190907_155034_140166/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192855_164902/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-12/trial_T20190911_234732_415252/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Cup-None-SinkBasin-30/trial_T20190909_012805_470553/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-CounterTop-14/trial_T20190909_042440_747747/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-GarbageCan-13/trial_T20190906_191037_289101/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-18/trial_T20190909_113701_595505/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234042_793019/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Egg-None-Microwave-5/trial_T20190908_005859_323253/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_100909_634204/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190907_232220_424547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Microwave-20/trial_T20190908_125456_167162/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-Shelf-1/trial_T20190908_073555_430020/game.tw-pddl": [
+          17
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SideTable-21/trial_T20190907_153535_965098/game.tw-pddl": [
+          197
+        ],
+        "train/pick_cool_then_place_in_recep-Mug-None-SinkBasin-6/trial_T20190907_125524_243243/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Cabinet-22/trial_T20190907_200807_715947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Plate-None-Microwave-7/trial_T20190909_130643_778745/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-17/trial_T20190908_204111_799665/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-GarbageCan-18/trial_T20190909_044230_001791/game.tw-pddl": [
+          16
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-Microwave-15/trial_T20190908_154618_326152/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-24/trial_T20190909_052222_333703/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Potato-None-SinkBasin-30/trial_T20190906_210324_409043/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-14/trial_T20190907_024428_916654/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-17/trial_T20190912_065518_499928/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012331_818911/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-Microwave-27/trial_T20190909_145322_981885/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-14/trial_T20190908_163251_053842/game.tw-pddl": [
+          0
+        ],
+        "train/pick_cool_then_place_in_recep-Tomato-None-SinkBasin-30/trial_T20190908_012041_749782/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060258_549114/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-14/trial_T20190907_085247_914975/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-16/trial_T20190907_203559_481810/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-Fridge-30/trial_T20190908_114730_041931/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Apple-None-SideTable-3/trial_T20190907_164050_859748/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-13/trial_T20190908_123952_096976/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Cabinet-15/trial_T20190908_055452_814733/game.tw-pddl": [
+          6
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Fridge-13/trial_T20190908_070322_791516/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-Shelf-7/trial_T20190906_211214_598438/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Cup-None-SinkBasin-8/trial_T20190909_214540_985021/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-13/trial_T20190907_151855_542663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091415_283977/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-17/trial_T20190909_130811_770610/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-19/trial_T20190908_130410_448245/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-20/trial_T20190907_224538_972488/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-27/trial_T20190908_022126_569971/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220718_809536/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-1/trial_T20190908_132828_295041/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220000_908386/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-12/trial_T20190908_181854_326947/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-2/trial_T20190909_101128_479012/game.tw-pddl": [
+          1
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-8/trial_T20190909_120535_899499/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Egg-None-SideTable-3/trial_T20190906_204416_817121/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-12/trial_T20190909_032940_018377/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-20/trial_T20190908_230154_566315/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_014033_250547/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014747_191766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-7/trial_T20190908_105411_917940/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-Shelf-7/trial_T20190907_022345_834766/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-28/trial_T20190908_212842_349387/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SideTable-3/trial_T20190908_231853_151753/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Mug-None-SinkBasin-17/trial_T20190908_131941_358219/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-Fridge-7/trial_T20190909_082335_735663/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-1/trial_T20190908_062334_289743/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Plate-None-SinkBasin-7/trial_T20190908_053229_447871/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-11/trial_T20190909_101318_361403/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011301_653669/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-16/trial_T20190907_211019_691613/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-2/trial_T20190909_030755_987481/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-27/trial_T20190908_143748_027076/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-30/trial_T20190907_193517_118086/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-Fridge-6/trial_T20190907_125437_559296/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-14/trial_T20190909_114015_210188/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-GarbageCan-3/trial_T20190908_121849_346541/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Potato-None-SideTable-3/trial_T20190909_050408_729839/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020250_544216/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082354_538323/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SideTable-3/trial_T20190907_140946_092791/game.tw-pddl": [
+          0
+        ],
+        "train/pick_heat_then_place_in_recep-Tomato-None-SinkBasin-11/trial_T20190908_070716_813332/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_cool_then_place_in_recep-Tomato-None-Microwave-10/trial_T20190909_102710_795182/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161817_163233/game.tw-pddl": [
+          0
+        ],
+        "valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225359_617900/game.tw-pddl": [
+          0
+        ]
+      },
+      "cost": {
+        "episodes": 800,
+        "seconds": 1836.300797400996,
+        "wins": 21,
+        "timeouts": 779,
+        "actions": 23578,
+        "input_tokens": 25039492,
+        "output_tokens": 143542,
+        "truncated": 0,
+        "truncated_turns": 0
+      },
+      "devices": {
+        "1": 240,
+        "0": 320,
+        "3": 240
+      },
+      "files": {
+        "0000.json.gz": "f1834cc53f12875cc30f77ff19457e2e013c6fc3862481a9dabbc40bb3ee8cb5",
+        "0015.json.gz": "dcffffadc604685065c115e935a66f5c745540b8f5c7a7920d1d8c337731b25c",
+        "0030.json.gz": "e2ab47762d05c7e5e96d89c0b8bac4f504974990e27fecf866047ae20311b0f2",
+        "0045.json.gz": "5c97ea73cfe8add633a229af9dd0f7f7711277bfb72cbf53789afbfd74bc9910",
+        "0060.json.gz": "e8bd4a5e9c09ba4356153587de29f920c522803afafe4bc64a6d69f7757b74e0",
+        "0075.json.gz": "b33c71b7b46b8f43a392901b791a92648c4263667e5b71587c4778b55d8596c7",
+        "0090.json.gz": "aa080340ad9d382310174efea23851905825891b46d3b35a17c73723c1ff77ec"
+      }
+    }
+  },
+  "models": {
+    "q4": [
+      "Qwen/Qwen3-4B",
+      "1cfa9a7208912126459214e8b04321603b3df60c"
+    ],
+    "q8": [
+      "Qwen/Qwen3-8B",
+      "b968826d9c46dd6066d109eabc6255188de91218"
+    ],
+    "l3": [
+      "unsloth/Llama-3.2-3B-Instruct",
+      "006f5dcd1393c3add266de40994ba96225e9689d"
+    ],
+    "l8": [
+      "unsloth/Llama-3.1-8B-Instruct",
+      "4699cc75b550f9c6f3173fb80f4703b62d946aa5"
+    ],
+    "g4": [
+      "unsloth/gemma-3-4b-it",
+      "bf46152c47f5dd20b896357cb51abc4c03b8ee8c"
+    ],
+    "g12": [
+      "unsloth/gemma-3-12b-it",
+      "9478e665381f42974aa06177b019352fb6291876"
+    ]
+  },
+  "seed_sha256": "4060146782d1e7a182fe803b85003480c529c8f1c909f38990fc1e66a367cb69",
+  "settings": {
+    "temperature": 0.9,
+    "top_k": -1,
+    "top_p": 1.0,
+    "stop": [
+      "\n"
+    ],
+    "seed_bits": 60,
+    "context": 16384,
+    "chat_date": "30 Dec 2026",
+    "thinking": false,
+    "version": 1
+  }
+}
