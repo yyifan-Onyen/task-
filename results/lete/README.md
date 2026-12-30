@@ -9,6 +9,8 @@ source scripts/runtime.sh
 .venv/bin/python -m pytest -q
 .venv/bin/python -m tgte.lete_audit
 .venv/bin/python -m tgte.lete_results all
+.venv/bin/python -m tgte.lete_review sensitivity
+.venv/bin/python -m tgte.lete_budget
 ```
 
 - [事先约定](protocol.md)和 [38 次训练清单](manifest.json)给出选择规则与实验单位。web、alf、solver 分别指购物编辑器、家务编辑器、购物做题模型。lete 和 blind 分别表示可见分数和隐藏分数，末尾 0、1、2 对应三个训练种子。
@@ -29,6 +31,8 @@ bash scripts/lete-complete-table.sh
 .venv/bin/python -m scripts.lete_run all
 .venv/bin/python -m tgte.lete_audit --local
 .venv/bin/python -m tgte.lete_results all
+.venv/bin/python -m tgte.lete_review sensitivity
+.venv/bin/python -m tgte.lete_budget
 ```
 
 四张卡各运行独立进程。训练由本仓库的单卡驱动调用 verl 0.8.0 的 GRPO 组优势、策略损失和优化器。做题训练的在线采样用本仓库原有 Qwen3 推理内核，评测用 vLLM。每次采样后做一轮更新，策略裁剪前的旧概率取更新前的同一模型。适配器存放在 runs/lete/models 下。每轮生成由种子控制，不保证跨 GPU 调度或软件版本逐位相同。
