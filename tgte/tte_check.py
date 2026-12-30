@@ -112,6 +112,13 @@ def main():
         panel = Panel.open(env)
         assert describe(panel) == read(R / f"{env}-inventory.json")
         records = open_frozen(panel)
+        independent = read(R / f"{env}-restricted.json")
+        assert independent["predictions_sha256"] == digest(records)
+        assert independent["max_absolute_error"] <= 1e-10
+        assert (
+            independent["checked_choices"] == len(SPLITS) * len(ALIASES) * len(BUDGETS) * len(panel.ids) * 3
+        )
+        assert independent["checked_scores"] == independent["checked_choices"] * panel.width
         replays = check_seeds(panel, seen)
         exports = check_export(panel, records)
         costs = read(R / f"{env}-results.json")["physical"]

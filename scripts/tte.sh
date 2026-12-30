@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source scripts/runtime.sh
-py=.venv/bin/python
+py=${TTE_PYTHON:-.venv/bin/python}
 mode=${1:-report}
 envs=(web alf)
 if [[ -n ${2:-} ]]; then envs=("$2"); fi
@@ -11,6 +11,7 @@ if [[ -n ${2:-} ]]; then envs=("$2"); fi
 freeze_predictions() {
     "$py" -m tgte.tte_select "$1"
     "$py" -m tgte.tte_robust "$1" --seal
+    "$py" -m tgte.tte_restricted "$1"
     "$py" -m tgte.tte_stats "$1" --initial
 }
 

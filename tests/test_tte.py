@@ -292,3 +292,26 @@ def test_reproduce_screening_without_catalog_and_cross_fold_duplicates():
         w = sample_weights(web, k)
         np.testing.assert_allclose(w.sum(1), 1)
         assert {web.ids[i] for i in np.flatnonzero(w[0])} == members
+
+
+def test_svd_and_augmented_least_squares_agree_with_original_fit():
+    from tgte.tte_restricted import LABELS, learn, training
+
+    rng = np.random.default_rng(42)
+    x = rng.normal(size=(10, 8, 4))
+    source = [training(x, rng.random(10), rng.random((10, 8))) for _ in range(4)]
+    b = rng.random(6)
+    y = rng.random(4)
+    t = rng.normal(size=(6, 8, 4))
+    tx = augment(t, b)
+    which = (np.arange(2, 6), np.arange(4))
+    xx = np.vstack((t[:2].reshape(-1, 4), t[which]))
+    obs = np.r_[np.repeat(b[:2], 8), b[2:]]
+    for m in LABELS:
+        ref = source[0][0][:, 1:] if m == "structural" else np.stack([s[0] for s in source])
+        basis = Basis.learn([s[1][m] for s in source], ref)
+        model = Transfer(*basis.design(t if m == "structural" else tx), m == "absolute")
+        measured = y if m == "absolute" else b[2:] - y
+        expected, _ = model.predict(which, measured, np.arange(2), b[:2])
+        restricted = learn(source, m)(xx, obs, y, 16)
+        np.testing.assert_allclose(restricted, expected.ravel(), atol=1e-12)
