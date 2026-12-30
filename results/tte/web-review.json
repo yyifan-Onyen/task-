@@ -1,0 +1,429 @@
+{
+  "sample": [
+    {
+      "parent": "6089",
+      "j": 0,
+      "witness": "B08L4KDZSD",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10518",
+      "j": 15,
+      "witness": "B09PFR8998",
+      "rating": "conflict",
+      "reason": "原题指定 S22，保护膜适配 S22 Plus。"
+    },
+    {
+      "parent": "3040",
+      "j": 6,
+      "witness": "B003DQXTLK",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "8261",
+      "j": 11,
+      "witness": "B07HSTKDH9",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "1174",
+      "j": 0,
+      "witness": "B099MR9XTQ",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "8279",
+      "j": 5,
+      "witness": "B08P5Y1TVK",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "4680",
+      "j": 8,
+      "witness": "B088ND6W5P",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "6370",
+      "j": 15,
+      "witness": "B0789QMNR8",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10422",
+      "j": 10,
+      "witness": "B08GLJSWJ9",
+      "rating": "unclear",
+      "reason": "题面要降噪耳机，主要证据是麦克风降噪，未区分收听和通话。"
+    },
+    {
+      "parent": "11271",
+      "j": 10,
+      "witness": "B002FJYCN0",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "1351",
+      "j": 4,
+      "witness": "B0741DNRQC",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "3735",
+      "j": 5,
+      "witness": "B09MLN7NPD",
+      "rating": "unclear",
+      "reason": "要求柔软的床，商品为床架，柔软证据指向床头软包。"
+    },
+    {
+      "parent": "8124",
+      "j": 10,
+      "witness": "B07ZDM81LG",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "5223",
+      "j": 12,
+      "witness": "B091BQ6PYH",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "1629",
+      "j": 8,
+      "witness": "B016JZ9Y1U",
+      "rating": "conflict",
+      "reason": "原题同时要求无谷物和无麸质，标题明确为全谷物薯片。"
+    },
+    {
+      "parent": "1187",
+      "j": 14,
+      "witness": "B098DRSBZW",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "11999",
+      "j": 14,
+      "witness": "B07Y4JR7SR",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10177",
+      "j": 18,
+      "witness": "B0892MQCMR",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "9592",
+      "j": 2,
+      "witness": "B09RZZD6V6",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "11695",
+      "j": 0,
+      "witness": "B08PXLHG6V",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "7433",
+      "j": 16,
+      "witness": "B09QCMFT2X",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "6707",
+      "j": 4,
+      "witness": "B092YXY7Q8",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "11666",
+      "j": 10,
+      "witness": "B0947Z1TW5",
+      "rating": "unclear",
+      "reason": "订单可点击白色，标题却注明发光蓝，模拟器不能确认实际交付颜色。"
+    },
+    {
+      "parent": "6208",
+      "j": 8,
+      "witness": "B08ZYS6G42",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "2218",
+      "j": 0,
+      "witness": "B0882JHZTV",
+      "rating": "unclear",
+      "reason": "单耳耳机标注麦克风降噪，是否满足题面降噪意图存疑。"
+    },
+    {
+      "parent": "6151",
+      "j": 8,
+      "witness": "B09CKZ41XP",
+      "rating": "conflict",
+      "reason": "要求野外相机，见证是可读取野外相机存储卡的读卡器。"
+    },
+    {
+      "parent": "11857",
+      "j": 2,
+      "witness": "B08YY4BQH2",
+      "rating": "conflict",
+      "reason": "要求 USB 网卡。该商品是 Lightning 转以太网，另带 USB 相机外设口。"
+    },
+    {
+      "parent": "6776",
+      "j": 18,
+      "witness": "B09H2XV3XQ",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "2658",
+      "j": 2,
+      "witness": "B07S31QFMN",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "12041",
+      "j": 19,
+      "witness": "B09KH6SS25",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "4910",
+      "j": 7,
+      "witness": "B07PBSCTJK",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "932",
+      "j": 13,
+      "witness": "B08G17PZCW",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "5568",
+      "j": 3,
+      "witness": "B08DKCNVC8",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "864",
+      "j": 16,
+      "witness": "B09L5S2DDQ",
+      "rating": "unclear",
+      "reason": "餐边柜可放洗漱用品，题面意指卫生间收纳柜，实际场景适配不清。"
+    },
+    {
+      "parent": "6729",
+      "j": 15,
+      "witness": "B08755V8FY",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "3560",
+      "j": 7,
+      "witness": "B0836GP2MZ",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "5824",
+      "j": 13,
+      "witness": "B09LVHX4R3",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "7216",
+      "j": 7,
+      "witness": "B09DL9GZJW",
+      "rating": "unclear",
+      "reason": "body scrub 可能指磨砂膏或搓澡用品，见证是沐浴海绵。"
+    },
+    {
+      "parent": "8210",
+      "j": 19,
+      "witness": "B09KCR46RV",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10105",
+      "j": 17,
+      "witness": "B08K2MW719",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "731",
+      "j": 15,
+      "witness": "B085TNSTJD",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10638",
+      "j": 13,
+      "witness": "B000U5PPIW",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "11457",
+      "j": 16,
+      "witness": "B00MEBSRS0",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "7891",
+      "j": 14,
+      "witness": "B09JFZWHM9",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "5377",
+      "j": 18,
+      "witness": "B002IVVDHI",
+      "rating": "unclear",
+      "reason": "题面要求高光学变焦，high 出现在画质描述，且可选蓝色但标题为红色。"
+    },
+    {
+      "parent": "10405",
+      "j": 6,
+      "witness": "B097NMV9LS",
+      "rating": "conflict",
+      "reason": "要求保湿产品。商品是洁面乳，描述推荐搭配另一款保湿产品。"
+    },
+    {
+      "parent": "9519",
+      "j": 14,
+      "witness": "B08Y7VHJNC",
+      "rating": "unclear",
+      "reason": "说明只确认 F 型延长转接头，是否满足音频适配器意图不清。"
+    },
+    {
+      "parent": "11643",
+      "j": 18,
+      "witness": "B08R3G9HVD",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "1650",
+      "j": 17,
+      "witness": "B08GCW6LPD",
+      "rating": "conflict",
+      "reason": "要求柔软的硅胶面膜。商品是涂面膜用的硅胶刷。"
+    },
+    {
+      "parent": "10554",
+      "j": 9,
+      "witness": "B09SQ69GXS",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "1412",
+      "j": 0,
+      "witness": "B09681NL6Z",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10346",
+      "j": 6,
+      "witness": "B09DY7SGGB",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "10270",
+      "j": 4,
+      "witness": "B08HWW823Q",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "6417",
+      "j": 7,
+      "witness": "B00HV067UY",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "5832",
+      "j": 6,
+      "witness": "B09HQKQ6HJ",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "2083",
+      "j": 17,
+      "witness": "B0009JR4I8",
+      "rating": "unclear",
+      "reason": "一端为 DVI，另一端为 HDMI。用户未说明是否两端都要 HDMI。"
+    },
+    {
+      "parent": "11183",
+      "j": 8,
+      "witness": "B08SLB7PZ6",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "2763",
+      "j": 18,
+      "witness": "B092358ZFR",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "12071",
+      "j": 10,
+      "witness": "B07L4VMFTM",
+      "rating": "consistent",
+      "reason": ""
+    },
+    {
+      "parent": "1452",
+      "j": 19,
+      "witness": "B0999PTFWB",
+      "rating": "consistent",
+      "reason": ""
+    }
+  ],
+  "counts": {
+    "consistent": 45,
+    "conflict": 6,
+    "unclear": 9
+  }
+}

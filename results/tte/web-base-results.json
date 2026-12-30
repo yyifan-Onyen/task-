@@ -1,0 +1,86 @@
+{
+  "q4": {
+    "success": {
+      "point": 0.6075000000000003,
+      "ci95": [
+        0.5431250000000001,
+        0.6706250000000001
+      ]
+    },
+    "all_wrong": 60,
+    "all_correct": 103,
+    "timeouts": 49,
+    "other_failures": 579,
+    "mean_actions": 6.73875
+  },
+  "q8": {
+    "success": {
+      "point": 0.49187500000000023,
+      "ci95": [
+        0.43185937500000005,
+        0.5518750000000001
+      ]
+    },
+    "all_wrong": 64,
+    "all_correct": 64,
+    "timeouts": 522,
+    "other_failures": 291,
+    "mean_actions": 7.170625
+  },
+  "l3": {
+    "success": {
+      "point": 0.16437500000000005,
+      "ci95": [
+        0.14,
+        0.18937500000000004
+      ]
+    },
+    "all_wrong": 80,
+    "all_correct": 0,
+    "timeouts": 1005,
+    "other_failures": 332,
+    "mean_actions": 9.95625
+  },
+  "l8": {
+    "success": {
+      "point": 0.42250000000000015,
+      "ci95": [
+        0.3812500000000001,
+        0.46562500000000007
+      ]
+    },
+    "all_wrong": 38,
+    "all_correct": 8,
+    "timeouts": 450,
+    "other_failures": 474,
+    "mean_actions": 7.77875
+  },
+  "g4": {
+    "success": {
+      "point": 0.49000000000000016,
+      "ci95": [
+        0.4250000000000001,
+        0.556875
+      ]
+    },
+    "all_wrong": 86,
+    "all_correct": 81,
+    "timeouts": 30,
+    "other_failures": 786,
+    "mean_actions": 3.3375
+  },
+  "g12": {
+    "success": {
+      "point": 0.5962500000000002,
+      "ci95": [
+        0.5331250000000001,
+        0.6593906249999999
+      ]
+    },
+    "all_wrong": 63,
+    "all_correct": 99,
+    "timeouts": 2,
+    "other_failures": 644,
+    "mean_actions": 3.478125
+  }
+}

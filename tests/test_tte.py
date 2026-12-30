@@ -148,3 +148,59 @@ def test_inductive_selection_ignores_all_test_edit_scores():
             if m not in PROBES:
                 assert a["decisions"][m] == b["decisions"][m]
     assert out["budgets"]["0"]["decisions"]["tte"] == out["budgets"]["32"]["decisions"]["shared"]
+
+
+def test_repeated_parent_intervals_and_rank_identity():
+    from tgte.tte_stats import bootstrap, corr, interval, within
+
+    p = np.array([[0.25], [0.5], [1], [0.0]])
+    q = np.array([[0.5], [0], [0.75], [0.875]])
+    x = np.array([[0.5, 0.25, 0.5], [0.5, 0.5, 0.5], [0.125, 0.75, 0.875], [0, 0, 0.5]])
+    y = np.array([[0.75, 0.5, 0.875], [0, 0.25, 0], [0.125, 0.75, 0.875], [0, 0, 0.25]])
+    r = corr(x, y)
+    assert r[0] == pytest.approx(np.corrcoef(x.ravel(), y.ravel())[0, 1])
+    keep = (x + y) > 0
+    assert corr(x, y, keep)[0] == pytest.approx(np.corrcoef(x[keep], y[keep])[0, 1])
+    assert interval(corr(x, np.ones_like(y))) is None
+    rank, count = within(x, y)
+    assert count == 3
+    np.testing.assert_allclose(rank, within(p - x, q - y)[0], equal_nan=True)
+    np.testing.assert_allclose(bootstrap(len(x)).sum(1), 1)
+    assert interval(rank)["undefined_draws"] > 0
+
+
+def test_deviation_before_averaging_and_moderate_endpoints():
+    from tgte.tte_results import chosen_scores, outcomes
+
+    y = np.array([[[0, 0.5], [0.25, 1.0]], [[0.5, 0.75], [0.125, 0.5]]])
+    selected = np.array([[0, 1], [1, 1]])
+    samples = chosen_scores(y, selected)
+    values = outcomes(samples)
+    assert np.mean(values["deviation"][0]) == 0.5
+    assert np.mean(samples[0]) == 0.5
+    assert values["moderate"].sum() == 2
+    assert outcomes(np.array([1, 2, 6, 7]) / 8)["moderate"].tolist() == [0, 1, 1, 0]
+
+
+def test_house_folds_are_exclusive_and_goals_distinct():
+    from tgte.tte_panel import floor
+
+    panel = Panel.open("alf")
+    assert len(panel.ids) == 100
+    assert matrix(panel).shape[:2] == (100, 10)
+    for f in range(5):
+        sets = [{floor(panel.ids[i]) for i in idx} for idx in panel.partition(f)]
+        assert all(not (a & b) for j, a in enumerate(sets) for b in sets[j + 1 :])
+        assert len(set(panel.calibration(f)[:32, 0])) == 20
+    for i, menu in panel.menus.items():
+        dest = unpack_edit(i, [])[1]
+        assert sum(unpack_edit(i, c["edit"])[1] != dest for c in menu["choices"]) == 5
+        assert all(c["negatives"] >= 1 for c in menu["choices"])
+
+
+def test_published_review_only_uses_task_information():
+    from tgte.tte_review import sample
+
+    selected = list(sample())
+    assert len(selected) == len({row[0] for row in selected}) == 60
+    assert all(c["witness"] in c["eligible"] for _, _, _, c in selected)

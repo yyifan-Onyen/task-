@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "features": 1547,
+    "constraints": 6012,
+    "valid_in_search": 14210,
+    "single_item": 2043,
+    "two_constraints": 2012,
+    "first_page": 1803,
+    "original_first_valid": 847,
+    "description": 1324,
+    "title": 1389,
+    "max_cents": 1181,
+    "parents": 200,
+    "edits": 4000,
+    "actions": 23091,
+    "option": 571
+  },
+  "menus": "1f91d6e05464a24816c1791475ddfc02e939856c5dbaeb96c943f254ef854bf4"
+}
