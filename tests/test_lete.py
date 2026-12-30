@@ -56,3 +56,81 @@ def test_verl_signal():
     loss = trainer.loss(torch.nn.functional.logsigmoid(m(x)), adv[:, None])
     loss.backward()
     assert trainer.step() > 0 and m.weight.item() == pytest.approx(0.0001)
+
+
+def test_trial_and_final_kept_separate(tmp_path, monkeypatch):
+    from tgte import lete_eval as ev
+    from tgte.core import write
+
+    m = dict(
+        task=dict(id="1"),
+        choices=[dict(ids=[0], edit=["a"]), dict(ids=[1], edit=["b"]), dict(ids=[0, 1], edit=["a", "b"])],
+    )
+    monkeypatch.setattr(ev, "R", tmp_path)
+    monkeypatch.setattr(ev, "data", lambda env: ({"1": m}, dict(test=["1"])))
+    assert ev.rule(m, 0, 8) == 2
+    assert ev.rule(m, 0, 0) == 1
+    assert ev.stage("web", 0) != ev.stage("web", 1) == ev.stage("web", 2)
+    for s in ev.SIZES:
+        for t in (1, 2, 3):
+            hist = ev.history("web", s, t - 1)
+            for run in ev.active("web", s, t):
+                if run not in ("random", "rule"):
+                    write(
+                        ev.root("web", s) / f"proposals-{t}" / (run + ".json"), dict(actions={"1": t - 1})
+                    )
+            keys = ev.trial_keys("web", s, t)
+            assert all(("1", j) not in keys for j in range(t - 1))
+            for run, js in ev.proposals("web", s, t).items():
+                hist[run]["1"].append([js["1"], 2 * t])
+            write(ev.root("web", s) / f"history-{t}.json", hist)
+    ev.freeze_choices("web")
+    a = read(tmp_path / "evaluation/web/locked.json")["8b"]
+    assert a["once"]["1"] == a["tau25"]["1"] == 0
+    assert a["cross-lete0"]["1"] == a["lete0"]["1"] == 1
+    assert a["original"]["1"] is None
+    assert len(ev.trial_keys("web", "8b", 0)) >= 3
+
+
+def test_online_mask_and_order():
+    from tgte.lete_value import schedule, spans
+
+    ids = read(R / "split.json")["train"]
+    pairs = schedule(123, ids)
+    assert len(pairs) == 52 and len(set(sum(pairs, ()))) == 102
+    assert pairs == schedule(123, ids)
+    steps = [
+        dict(context=[1, 2], ids=[3, 4]),
+        dict(context=[1, 2, 3, 4, 5], ids=[6]),
+        dict(context=[7], ids=[8]),
+    ]
+    assert list(spans(steps)) == [([1, 2, 3, 4, 5, 6], [1, 2, 4]), ([7, 8], [0])]
+
+
+def test_online_backprop():
+    from types import SimpleNamespace
+
+    from transformers import Qwen3Config, Qwen3ForCausalLM
+
+    from tgte.lete_grpo import GRPO, lora
+    from tgte.lete_value import update
+
+    model = lora(
+        Qwen3ForCausalLM(
+            Qwen3Config(
+                vocab_size=128,
+                hidden_size=32,
+                intermediate_size=32,
+                num_attention_heads=2,
+                num_key_value_heads=1,
+                head_dim=16,
+                num_hidden_layers=1,
+            )
+        )
+    )
+    rows = [
+        dict(ok=j == 0, steps=[dict(context=[1, 2], ids=[3 + j, 4], input_tokens=2, output_tokens=2)])
+        for j in range(8)
+    ]
+    stats = update(model, SimpleNamespace(pad_token_id=0), GRPO(model, 1e-4), rows)
+    assert stats["grad"] > 0 and stats["reward"] == 0.125 and stats["informative"] == 1
