@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="226" viewBox="0 0 760 226">
+<g font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif">
+<text x="0" y="20" text-anchor="start" font-weight="bold" font-size="15" fill="#17364b">模型</text>
+<text x="650" y="20" text-anchor="middle" font-weight="bold" font-size="15" fill="#17364b">ΔR² 与 95% 区间</text>
+<rect x="0" y="144" width="758" height="46" fill="#edf5f4"/>
+<line x1="112.0" y1="32" x2="112.0" y2="191" stroke="#d4e0e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="112.0" y="215" text-anchor="middle" font-weight="normal" font-size="13" fill="#536b79">-0.025</text>
+<line x1="214.0" y1="32" x2="214.0" y2="191" stroke="#536b79" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="214.0" y="215" text-anchor="middle" font-weight="normal" font-size="13" fill="#536b79">0.000</text>
+<line x1="316.0" y1="32" x2="316.0" y2="191" stroke="#d4e0e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="316.0" y="215" text-anchor="middle" font-weight="normal" font-size="13" fill="#536b79">0.025</text>
+<line x1="418.0" y1="32" x2="418.0" y2="191" stroke="#d4e0e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="418.0" y="215" text-anchor="middle" font-weight="normal" font-size="13" fill="#536b79">0.050</text>
+<line x1="520.0" y1="32" x2="520.0" y2="191" stroke="#d4e0e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="520.0" y="215" text-anchor="middle" font-weight="normal" font-size="13" fill="#536b79">0.075</text>
+<line x1="418.0" y1="31" x2="418.0" y2="191" stroke="#b64b23" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="418.0" y="20" text-anchor="middle" font-weight="bold" font-size="14" fill="#b64b23">门槛 0.05</text>
+<text x="3" y="60" text-anchor="start" font-weight="bold" font-size="15" fill="#17364b">4B</text>
+<line x1="174.46188577673294" y1="55" x2="222.1821812681755" y2="55" stroke="#17364b" stroke-width="3" stroke-dasharray="none"/>
+<line x1="174.46188577673294" y1="49" x2="174.46188577673294" y2="61" stroke="#17364b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="222.1821812681755" y1="49" x2="222.1821812681755" y2="61" stroke="#17364b" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="197.83602864841765" cy="55" r="6.2" fill="#17364b" stroke="white" stroke-width="1.5"/>
+<text x="753" y="60" text-anchor="end" font-weight="normal" font-size="15" fill="#17364b">-0.004  [-0.010, +0.002]</text>
+<text x="3" y="116" text-anchor="start" font-weight="bold" font-size="15" fill="#17364b">8B</text>
+<line x1="155.68288816316038" y1="111" x2="252.69683145258267" y2="111" stroke="#17364b" stroke-width="3" stroke-dasharray="none"/>
+<line x1="155.68288816316038" y1="105" x2="155.68288816316038" y2="117" stroke="#17364b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="252.69683145258267" y1="105" x2="252.69683145258267" y2="117" stroke="#17364b" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="203.16752553192975" cy="111" r="6.2" fill="#17364b" stroke="white" stroke-width="1.5"/>
+<text x="753" y="116" text-anchor="end" font-weight="normal" font-size="15" fill="#17364b">-0.003  [-0.014, +0.009]</text>
+<text x="3" y="172" text-anchor="start" font-weight="bold" font-size="15" fill="#11786c">平均</text>
+<line x1="172.58542790474993" y1="167" x2="229.56687624386464" y2="167" stroke="#11786c" stroke-width="3" stroke-dasharray="none"/>
+<line x1="172.58542790474993" y1="161" x2="172.58542790474993" y2="173" stroke="#11786c" stroke-width="2" stroke-dasharray="none"/>
+<line x1="229.56687624386464" y1="161" x2="229.56687624386464" y2="173" stroke="#11786c" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="200.50177709017368" cy="167" r="6.2" fill="#11786c" stroke="white" stroke-width="1.5"/>
+<text x="753" y="172" text-anchor="end" font-weight="bold" font-size="15" fill="#11786c">-0.003  [-0.010, +0.004]</text>
+</g></svg>
