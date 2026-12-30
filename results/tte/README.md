@@ -1,0 +1,107 @@
+# TTE 实验与复现指南
+
+[研究问题](../../GOAL.md) · [实验约定与补充时间](protocol.md) · [实验记录](../../docs/experiment/README.md) · [六模型与采样设置](manifest.json)
+
+TTE 在一组已验证可执行的改法中选择一项。给定一道购物题，可以收紧价格，要求标题中出现词组，或者指定选项。目标是让相应模型在独立复测中有约一半的成功机会。研究单位为原题，原题下的改法、重复作答和模型共享同一抽样单位。
+
+## 先看哪份文件
+
+下表中 `ENV` 取 `web` 或 `alf`。所有编号从零开始。模型代号 `q4 / q8` 是 Qwen3 4B 和 8B，`l3 / l8` 是 Llama 3.2 3B 和 3.1 8B，`g4 / g12` 是 Gemma 3 4B 和 12B。主实验的推理模型冻结，不用 LoRA。先导 `pilot.json` 单列以前的两模型 LoRA 数据。
+
+| 文件 | 用途 |
+|---|---|
+| `ENV-inventory.json`、`ENV-screen.json` | 题库构成和筛选流水。筛选值为空表示未通过，有值为完整候选记录的摘要 |
+| `ENV-menus.json.gz`、`ENV-split.json` | 以原题标识为键的菜单、参考路径、可解性检查摘要及五个原题块 |
+| `ENV-verification.json`、`web-review.json` | 参考路径和违规反例复核，以及 60 道购物题的见证商品语义抽查 |
+| `ENV-base.json`、`ENV-table.json` | 选题前原题和改题作答。矩阵按模型、原题、菜单下标排列 |
+| `ENV-predictions.json.gz`、`ENV-lock.json` | 各折预测、排序、选题、模型表示和逐项成本，以及首轮面板和选择的摘要 |
+| `ENV-stress-lock.json.gz`、`ENV-restricted.json` | 另 20 个校准顺序、完整菜单试做选择，以及限购数据独立拟合校验 |
+| `ENV-rebase.json`、`ENV-retest.json` | 选择后独立种子重测的原题和改题。四个阶段各有同名前缀的 `-replay.json` |
+| `ENV-base-results.json`、`ENV-transfer.json` | 原题能力、15 对相关、同题改法秩次、无方差数量、全错比例、分半与复测可靠性 |
+| `ENV-effects.json` | 拆分同题内可重复差异与测量噪声，比较保留或抹平改法预测的误差，分编辑类型分析 |
+| `ENV-results.json` | 各方法、模型和预算的主指标、辅助指标、预测误差、配对差值、区间和成本 |
+| `ENV-robust.json` | 替代校准顺序、均匀随机期望、完整菜单试做、题目与商品重合、语义筛查和楼层图重采样 |
+| `ENV-choices.csv` | 每个留出方式、目标、原题、校准预算及方法的改法下标、复测成功次数、偏差和适中标志 |
+| `ENV-tasks.jsonl.gz` | 32 对校准时 TTE 选出的任务。含指令、改法、首轮预测及独立复测成绩。相同任务可被不同模型或留出方式选中 |
+| `audit.json` | 全部作答、唯一种子、运行设备、输入输出 token、动作数、独立回放和导出结果交叉核对 |
+
+### 还原单条作答
+
+每个分数为一个 0 到 255 的整数，最低位对应第 0 次作答。原题长度为 1，改题长度等于菜单宽度。下面的例子使用 Python 3.11 标准库，在仓库顶层可以直接运行。
+
+```python
+import gzip, json
+from pathlib import Path
+
+root = Path("results/tte")
+with gzip.open(root / "web-tasks.jsonl.gz", "rt") as f:
+    task = next(row for row in map(json.loads, f) if row["holdout"] == "family")
+panel = json.loads((root / "web-retest.json").read_text())
+masks = panel["policies"][task["agent"]]["masks"]
+mask = masks[task["parent"]][task["j"]]
+answers = [(mask >> i) & 1 for i in range(8)]
+assert sum(answers) == task["wins"]
+print(task["instruction"], task["predicted"], answers)
+```
+
+`results.json` 一类文件中的 `agent` 表示逐个留出，`family` 表示整族留出。`budgets → 32 → macro → tte → deviation` 是按原题配对、六模型等权平均的主估计。`macro` 可换为任意模型代号。`point` 为点估计，`ci95` 为百分位区间。每行的 `tte_minus` 为 TTE 减该行，`structural_minus` 为只用原题和改法结构学增量的版本减该行。偏差与预测误差的负差值有利于被减数，适中比例的正差值有利于被减数。
+
+## 分组、信息和成本
+
+每个测试块只出现一次，循环使用下一个块校准，其余三块训练源模型。购物每折为 120、40、40 道，家务为 60、20、20 道。家务中的楼层图不跨块。留出与目标同族的两个模型时，四个外族模型进入源池。逐个留出时，另五个模型进入源池。每个源函数只接收自己的训练题标签。目标校准只见到当前前缀的改题和相应原题。下一折重新拟合，不能跨折继承参数。
+
+| 方法标识 | 输入和选择方式 |
+|---|---|
+| `tte` | 以结构和本模型原题成功率拟合增量。固定源均值与两个差异方向，用校准对估两个坐标 |
+| `structural` | 共享函数与差异方向只接收原题和改法的结构，目标原题成绩用于校准残差及最终相减 |
+| `shared`、`structural_shared` | 相应增量模型的坐标固定为零 |
+| `unshared`、`structural_unshared` | 相应增量模型的共享项固定为零，重新估计目标坐标 |
+| `absolute` | 原题信息、树容量、表示维数、校准对与 TTE 一致，用改题成功率作标签 |
+| `irt` | 带特征的 Rasch 项目反应模型。源成绩估计题目难度函数，目标校准估计标量能力 |
+| `target`、`target_delta` | 仅用目标校准数据做岭回归，拟合改后成功率或增量。零校准沿用原题成功率 |
+| `random`、`parent` | 固定均匀散列次序随机选，或把同一题的所有改法预测为原题分数。两者在同样的平局规则下选题相同 |
+| `single_fit`、`mean_fit` | 在训练题上拟合改后成功率后外推。使用固定优先源或所有可用源的平均 |
+| `direct`、`source_mean`、`delta_mean` | 额外购买测试题的源成绩，分别搬用一个源的选择、平均源成功率、以目标原题成功率减平均源增量 |
+| `probe_random`、`probe_direct`、`probe_mean`、`probe_shared` | 以随机、单源实测、多源实测或共享项排序，再用同一目标开销选取若干候选试做，取试做成功率最接近一半的改法 |
+
+一次作答指从重置环境到停止的一整条轨迹。TTE 每个目标每折的作答数为 8 ×（测试原题数 + 校准改题数 + 校准所覆盖的不同原题数）。在 0、8、16、32、64 对时，购物依次为 320、448、576、832、1,152 次，家务为 160、288、416、576、832 次。独立评测另需 320 或 160 次。源训练按源模型数 × 训练原题数 ×（1 + 每题改法数）× 8 计算。源测试题另计。
+
+`cost_per_fold` 衡量一个模型在一折单独执行该方法的成本。不同方法的固定预算是上限，未花完的部分不记账。试做对照花完同一目标开销。将各个方法或折的成本相加会重复计算同一作答。实际采集包括两轮整张表和原题，见 `physical`。主指标只用第二轮被选改法。完整重测其余版本是为了估计预测误差与采样噪声。设备时长是批次墙钟求和，包括等待环境运行的时间，未计加载模型和另一次 CPU 回放。
+
+## 不用 GPU 的复核
+
+在仓库顶层建立 Python 3.11 环境。下面命令只用已发布的小文件，不需要下载六个模型、购物目录或房间文件。将 `.venv-tte/bin/python` 换成本机等价路径也可以。
+
+```bash
+python3.11 -m venv .venv-tte
+.venv-tte/bin/python -m pip install -r requirements/tte-offline.txt pytest
+source scripts/runtime.sh
+export TTE_PYTHON=.venv-tte/bin/python
+"$TTE_PYTHON" -m pytest -q tests/test_tte.py
+"$TTE_PYTHON" -m tgte.tte_pilot
+"$TTE_PYTHON" -m tgte.tte_check
+bash scripts/tte.sh report
+"$TTE_PYTHON" -m scripts.tte_dashboard
+```
+
+`report` 用锁定预测和逐题位掩码重新生成统计、任务及逐题选择。需要重训所有预测函数时，另运行 `bash scripts/tte.sh refit`。同一软件和数值环境下要求压缩前内容一致，发现差异即停止。硬件或线性代数库可能引入末位差异。也可运行 `"$TTE_PYTHON" -m tgte.tte_restricted web` 和对应的 `alf`，仅构造计费过的输入，以另一种线性代数算法比对增量、只用结构的增量和直接预测成功率三项。绝对容差为 10⁻¹⁰，另记下标因数值平局变化的次数。
+
+## 从模拟器重新采集
+
+使用单独的工作副本保存新轨迹和新统计。已发布结果与原始轨迹摘要绑定，不能把新作答混入已锁定的表。主进程用 Python 3.11 和 [推理依赖](../../requirements/tte.txt)。模拟器分别运行在 `/venv/webshop`、`/venv/alfworld`，也可设 `ENV_PREFIX` 指向放置这两个子目录的路径。详见 [WebShop 环境](../../requirements/webshop.txt)、[ALFWorld 环境](../../requirements/alfworld.txt) 和 [解释器入口](../../scripts/env_python.sh)。
+
+* WebShop 使用指定版本的[文本模拟器](https://github.com/princeton-nlp/WebShop/tree/64fa2a5c15c7daa698b9ac93f5bb5437b634c9bd)，源码放在 `data/webshop_src`，依赖放在模拟器环境或 `data/ws_packages`。执行 `.venv/bin/python -m scripts.download webshop` 和 `bash scripts/webshop_index.sh` 准备目录、只读商品表和全文索引。
+* ALFWorld 使用 `$ALFWORLD_DATA/json_2.1.1` 下的 `train` 和 `valid_unseen`。默认根目录为 `~/.cache/alfworld`。使用 TextWorld PDDL，不需要图像渲染。
+* 在线准备好权重缓存后再切换离线设置。执行 `HF_HOME=/workspace/.hf_home HF_HUB_OFFLINE=0 .venv/bin/python -m scripts.tte_models` 获取固定版本。可将 `HF_HOME` 统一换为其他本机目录。模型使用遵循相应授权。核对分片、分词器与版本用 `.venv/bin/python -m scripts.tte_manifest`。
+
+新采集副本的 `results/tte/` 初始只需两份菜单、两份划分、两份筛选清单以及购物侧的 `web-instructions.json`、`web-review.json` 和 `web-ratings.json`。保留 `results/lete/split.json` 用于题号重合核验。不要执行会删除原工作副本数据的清理命令。完整重建菜单时，以下命令从指令和模拟器开始，已存在的菜单必须一致。
+
+```bash
+source scripts/runtime.sh
+bash scripts/tte.sh menus
+bash scripts/tte.sh all
+.venv/bin/python -m tgte.tte_check
+.venv/bin/python -m scripts.tte_dashboard
+```
+
+也可以按环境执行。例如先运行 `bash scripts/tte-four.sh web base`，再依次用 `.venv/bin/python -m tgte.tte_audit web base` 和 `.venv/bin/python -m tgte.tte_stats web --base` 检查原题。用 `bash scripts/tte-four.sh web table` 采集首轮改题后，`bash scripts/tte.sh freeze web` 生成预测和选择锁。锁定后才运行 `bash scripts/tte-four.sh web rebase retest`。随后 `bash scripts/tte.sh final web` 和 `bash scripts/tte.sh replay web` 汇总与逐步回放。家务用 `alf`。同一台机器支持四个设备共享队列、按完整批次恢复。原始轨迹与日志留在 `runs/tte/`。
