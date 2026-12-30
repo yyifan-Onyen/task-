@@ -108,13 +108,13 @@ class Model:
         ]
 
 
-def prompt(row, system=SYSTEM, limit=K):
+def prompt(row, system=SYSTEM, limit=K, chat_tokenizer=None):
     if row.get("task", {}).get("navigation") == "verify-v1":
         system += NAVIGATION
     guided = row.get("task", {}).get("navigation") == "verify-v2"
     if guided:
         system += BROWSING
-    text = "<|im_start|>system\n" + system + "<|im_end|>\n"
+    messages = [dict(role="system", content=system)]
     seen = {}
     for i, state in enumerate(row["frames"]):
         obs = state["obs"]
@@ -132,12 +132,18 @@ def prompt(row, system=SYSTEM, limit=K):
         )
         if guided and detail:
             obs += "\nThe Buy Now button is absent. Use click[< Prev] to return to the product page."
-        text += (
-            f"<|im_start|>user\nStep {i} ({limit - i} actions left)\n{obs}"
-            "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
-        )
+        messages.append(dict(role="user", content=f"Step {i} ({limit - i} actions left)\n{obs}"))
         if i < len(row["steps"]):
-            text += row["steps"][i]["raw"] + "<|im_end|>\n"
+            messages.append(dict(role="assistant", content=row["steps"][i]["raw"]))
+    if chat_tokenizer is not None:
+        return chat_tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+    text = ""
+    for message in messages:
+        if message["role"] != "assistant":
+            text += "<|im_start|>" + message["role"] + "\n"
+        text += message["content"] + "<|im_end|>\n"
+        if message["role"] == "user":
+            text += "<|im_start|>assistant\n<think>\n\n</think>\n\n"
     return text
 
 

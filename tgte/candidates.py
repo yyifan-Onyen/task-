@@ -10,7 +10,7 @@ COST = {"max_cents": 0, "title": 0, "option": 1, "features": 2, "description": 2
 DETAIL = ("features", "description")
 
 
-def search(browser, task):
+def search(browser, task, order_fn=order):
     # The menu cannot depend on the sampled traces, even indirectly through query selection.
     query = "search[" + " ".join(task["terms"]) + "]"
     actions = [query] + ["click[next >]"] * 4
@@ -18,7 +18,7 @@ def search(browser, task):
     routes = {}
     for page, f in enumerate(frames[1:], 1):
         for asin in re.findall(r"\[button\] ([0-9A-Z]{10}) \[button_\]", f["obs"]):
-            if passes(task, order(product(asin), {})):
+            if passes(task, order_fn(product(asin), {})):
                 routes[asin] = actions[:page] + [f"click[{asin.lower()}]"]
     return routes
 
