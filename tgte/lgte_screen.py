@@ -1,4 +1,5 @@
 """Reconstitute the 338 original instructions without consulting LoRA outcomes."""
+
 from pathlib import Path
 
 from tgte.core import digest, read, write

@@ -1,0 +1,9 @@
+{
+  "tests": {
+    "multiple_products": 209,
+    "valid_orders": 1368,
+    "empty": 480,
+    "isolated": 720
+  },
+  "implied": []
+}
