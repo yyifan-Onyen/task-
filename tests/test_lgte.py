@@ -107,3 +107,40 @@ def test_final_gate_reconstructable():
         gains.append(out[p]["latent"] - out[p]["simple"])
     assert np.mean(gains) == pytest.approx(out["mean"]["gain"])
     assert decision(out["mean"])["proceed"] == out["proceed"]
+
+
+def test_reconcile_episodes_and_paired_interval():
+    if not (RESULT / "gate.json").exists():
+        pytest.skip("Only after the pilot")
+    import csv
+    from collections import Counter
+
+    from tgte.lgte_screen import POLICIES, SEED
+
+    with (RESULT / "episodes.csv").open() as f:
+        trials = list(csv.DictReader(f))
+    assert len(trials) == 13088
+    assert len({(r["policy"], r["task"], r["variant"], r["repeat"]) for r in trials}) == len(trials)
+    wins = Counter()
+    for r in trials:
+        wins[r["policy"], r["task"], r["variant"]] += int(r["ok"])
+    with (RESULT / "oof.csv").open() as f:
+        pred = list(csv.DictReader(f))
+    stats = read(RESULT / "gate.json")
+    joint = []
+    for p in POLICIES:
+        rows = sorted([r for r in pred if r["policy"] == p], key=lambda r: (r["task"], r["variant"]))
+        for r in rows:
+            assert float(r["observed"]) * 8 == wins[p, r["task"], r["variant"]]
+        a = np.array([[float(r[k]) for k in ("observed", "simple", "latent")] for r in rows]).reshape(
+            120, 4, 3
+        )
+        idx = np.random.default_rng(SEED).integers(120, size=(10000, 120))
+        # As a separate check, gather whole tasks directly and re-center every resample.
+        draws = []
+        for batch in np.array_split(idx, 100):
+            y, simple, latent = a[batch].reshape(len(batch), 480, 3).transpose(2, 0, 1)
+            draws.extend((((y - simple) ** 2 - (y - latent) ** 2).mean(axis=1) / y.var(axis=1)).tolist())
+        np.testing.assert_allclose(np.percentile(draws, [2.5, 97.5]), stats[p]["ci95"])
+        joint.append(draws)
+    np.testing.assert_allclose(np.percentile(np.mean(joint, axis=0), [2.5, 97.5]), stats["mean"]["ci95"])

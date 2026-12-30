@@ -1,0 +1,23 @@
+{
+  "n": 172,
+  "rate": 0.44040697674418605,
+  "hist": [
+    75,
+    10,
+    5,
+    6,
+    2,
+    5,
+    5,
+    7,
+    57
+  ],
+  "zero": 75,
+  "partial": 40,
+  "all": 57,
+  "middle": 23,
+  "mean_absolute_gap": 0.4433139534883721,
+  "policy": "Qwen3-8B",
+  "source": "tgte.latent_check.cases",
+  "parents": 40
+}
