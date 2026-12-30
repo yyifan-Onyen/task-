@@ -1,0 +1,599 @@
+{
+  "config": {
+    "env": "alf",
+    "size": "4b",
+    "run": "lete0",
+    "seed": 20261228,
+    "feedback": true,
+    "tau": 0.5,
+    "tries": 2,
+    "n": 48
+  },
+  "verl": "0.8.0",
+  "rank": 16,
+  "base": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "lr": 5e-05,
+  "trainable": 11796480,
+  "curve": [
+    {
+      "grad": 8.871058464050293,
+      "reward": 0.03515625,
+      "informative": 2,
+      "entropy": 0.12681017816066742,
+      "input_tokens": 1100,
+      "output_tokens": 64,
+      "seconds": 1.2598584290244617
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.0625,
+      "informative": 0,
+      "entropy": 0.0652519017457962,
+      "input_tokens": 1114,
+      "output_tokens": 64,
+      "seconds": 0.3043078350019641
+    },
+    {
+      "grad": 7.72427225112915,
+      "reward": 0.04296875,
+      "informative": 1,
+      "entropy": 0.23024532198905945,
+      "input_tokens": 1153,
+      "output_tokens": 64,
+      "seconds": 0.3055109929991886
+    },
+    {
+      "grad": 9.007145881652832,
+      "reward": 0.11328125,
+      "informative": 1,
+      "entropy": 0.154934823513031,
+      "input_tokens": 1108,
+      "output_tokens": 64,
+      "seconds": 0.3042074569966644
+    },
+    {
+      "grad": 8.190320014953613,
+      "reward": 0.0234375,
+      "informative": 1,
+      "entropy": 0.14877638220787048,
+      "input_tokens": 1150,
+      "output_tokens": 64,
+      "seconds": 0.30666293296962976
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.03125,
+      "informative": 0,
+      "entropy": 0.19080835580825806,
+      "input_tokens": 1168,
+      "output_tokens": 64,
+      "seconds": 0.3053391089779325
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.0633975937962532,
+      "input_tokens": 1100,
+      "output_tokens": 64,
+      "seconds": 0.3041129589546472
+    },
+    {
+      "grad": 7.84800386428833,
+      "reward": 0.00390625,
+      "informative": 1,
+      "entropy": 0.21382124722003937,
+      "input_tokens": 1096,
+      "output_tokens": 64,
+      "seconds": 0.3062922550016083
+    },
+    {
+      "grad": 5.925258636474609,
+      "reward": 0.12109375,
+      "informative": 1,
+      "entropy": 0.2572307586669922,
+      "input_tokens": 1140,
+      "output_tokens": 64,
+      "seconds": 0.3066387480357662
+    },
+    {
+      "grad": 8.79270076751709,
+      "reward": 0.01953125,
+      "informative": 1,
+      "entropy": 0.19328317046165466,
+      "input_tokens": 1136,
+      "output_tokens": 64,
+      "seconds": 0.3059433180023916
+    },
+    {
+      "grad": 8.016958236694336,
+      "reward": 0.08984375,
+      "informative": 1,
+      "entropy": 0.09618395566940308,
+      "input_tokens": 1114,
+      "output_tokens": 64,
+      "seconds": 0.30465662403730676
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.0,
+      "informative": 0,
+      "entropy": 0.04645534232258797,
+      "input_tokens": 1121,
+      "output_tokens": 64,
+      "seconds": 0.3053159370319918
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.0,
+      "informative": 0,
+      "entropy": 0.20922869443893433,
+      "input_tokens": 1084,
+      "output_tokens": 64,
+      "seconds": 0.30528661102289334
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.0625,
+      "informative": 0,
+      "entropy": 0.15039905905723572,
+      "input_tokens": 1099,
+      "output_tokens": 64,
+      "seconds": 0.29956307099200785
+    },
+    {
+      "grad": 24.7297420501709,
+      "reward": 0.1015625,
+      "informative": 2,
+      "entropy": 0.129843607544899,
+      "input_tokens": 1139,
+      "output_tokens": 64,
+      "seconds": 0.30846266500884667
+    },
+    {
+      "grad": 17.79069709777832,
+      "reward": 0.015625,
+      "informative": 1,
+      "entropy": 0.10578766465187073,
+      "input_tokens": 1112,
+      "output_tokens": 64,
+      "seconds": 0.676977866969537
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.1875,
+      "informative": 0,
+      "entropy": 0.09752154350280762,
+      "input_tokens": 1140,
+      "output_tokens": 64,
+      "seconds": 0.30664588301442564
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.0625,
+      "informative": 0,
+      "entropy": 0.17511558532714844,
+      "input_tokens": 1132,
+      "output_tokens": 64,
+      "seconds": 0.304706150025595
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.03125,
+      "informative": 0,
+      "entropy": 0.09052283316850662,
+      "input_tokens": 1104,
+      "output_tokens": 64,
+      "seconds": 0.3108875839971006
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.03125,
+      "informative": 0,
+      "entropy": 0.07293090224266052,
+      "input_tokens": 1123,
+      "output_tokens": 64,
+      "seconds": 0.3051491040387191
+    },
+    {
+      "grad": 17.61701202392578,
+      "reward": 0.109375,
+      "informative": 2,
+      "entropy": 0.30030882358551025,
+      "input_tokens": 1126,
+      "output_tokens": 64,
+      "seconds": 0.3085086240316741
+    },
+    {
+      "grad": 29.64080047607422,
+      "reward": 0.11328125,
+      "informative": 1,
+      "entropy": 0.10982295870780945,
+      "input_tokens": 1138,
+      "output_tokens": 64,
+      "seconds": 0.30640656396280974
+    },
+    {
+      "grad": 14.334555625915527,
+      "reward": 0.2578125,
+      "informative": 1,
+      "entropy": 0.1629732847213745,
+      "input_tokens": 1163,
+      "output_tokens": 64,
+      "seconds": 0.30769105296349153
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.09783227741718292,
+      "input_tokens": 1116,
+      "output_tokens": 64,
+      "seconds": 0.3050530839827843
+    },
+    {
+      "grad": 21.98775863647461,
+      "reward": 0.0546875,
+      "informative": 1,
+      "entropy": 0.0687786191701889,
+      "input_tokens": 1135,
+      "output_tokens": 64,
+      "seconds": 0.3076886389753781
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.125,
+      "informative": 0,
+      "entropy": 0.025907235220074654,
+      "input_tokens": 1140,
+      "output_tokens": 64,
+      "seconds": 0.30583207204472274
+    },
+    {
+      "grad": 19.5461368560791,
+      "reward": 0.1796875,
+      "informative": 1,
+      "entropy": 0.004327910020947456,
+      "input_tokens": 1118,
+      "output_tokens": 64,
+      "seconds": 0.30553291901014745
+    },
+    {
+      "grad": 25.639049530029297,
+      "reward": 0.2265625,
+      "informative": 1,
+      "entropy": 0.05998482555150986,
+      "input_tokens": 1140,
+      "output_tokens": 64,
+      "seconds": 0.31697177700698376
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.125,
+      "informative": 0,
+      "entropy": 0.08887805789709091,
+      "input_tokens": 1099,
+      "output_tokens": 64,
+      "seconds": 0.30556759500177577
+    },
+    {
+      "grad": 16.52400779724121,
+      "reward": 0.3203125,
+      "informative": 1,
+      "entropy": 0.0026836202014237642,
+      "input_tokens": 1129,
+      "output_tokens": 64,
+      "seconds": 0.30614526401041076
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 0.0036834992934018373,
+      "input_tokens": 1088,
+      "output_tokens": 64,
+      "seconds": 0.2979939279612154
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 0.0020227590575814247,
+      "input_tokens": 1124,
+      "output_tokens": 64,
+      "seconds": 0.30527542502386495
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.09375,
+      "informative": 0,
+      "entropy": 0.04566679894924164,
+      "input_tokens": 1119,
+      "output_tokens": 64,
+      "seconds": 0.30706962500698864
+    },
+    {
+      "grad": 28.08085823059082,
+      "reward": 0.39453125,
+      "informative": 2,
+      "entropy": 0.07894521951675415,
+      "input_tokens": 1142,
+      "output_tokens": 64,
+      "seconds": 0.3084148489870131
+    },
+    {
+      "grad": 16.989173889160156,
+      "reward": 0.1015625,
+      "informative": 1,
+      "entropy": 0.01683097518980503,
+      "input_tokens": 1126,
+      "output_tokens": 64,
+      "seconds": 0.30689727095887065
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.09375,
+      "informative": 0,
+      "entropy": 0.07310391962528229,
+      "input_tokens": 1154,
+      "output_tokens": 64,
+      "seconds": 0.31033224100247025
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.0005365867400541902,
+      "input_tokens": 1103,
+      "output_tokens": 64,
+      "seconds": 0.3047153410152532
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 0.00036647406523115933,
+      "input_tokens": 1141,
+      "output_tokens": 64,
+      "seconds": 0.30623851995915174
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 0.10700513422489166,
+      "input_tokens": 1148,
+      "output_tokens": 64,
+      "seconds": 0.30652446002932265
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.125,
+      "informative": 0,
+      "entropy": 0.013919060118496418,
+      "input_tokens": 1105,
+      "output_tokens": 64,
+      "seconds": 0.6831706339726225
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.34375,
+      "informative": 0,
+      "entropy": 0.07279042899608612,
+      "input_tokens": 1136,
+      "output_tokens": 64,
+      "seconds": 0.30555474397260696
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.25,
+      "informative": 0,
+      "entropy": 0.0863238126039505,
+      "input_tokens": 1140,
+      "output_tokens": 64,
+      "seconds": 0.3055850710370578
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.25,
+      "informative": 0,
+      "entropy": 0.004569609183818102,
+      "input_tokens": 1153,
+      "output_tokens": 64,
+      "seconds": 0.3046489270054735
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.007939166389405727,
+      "input_tokens": 1104,
+      "output_tokens": 64,
+      "seconds": 0.30550707498332486
+    },
+    {
+      "grad": 14.551114082336426,
+      "reward": 0.3359375,
+      "informative": 1,
+      "entropy": 0.04343567043542862,
+      "input_tokens": 1137,
+      "output_tokens": 64,
+      "seconds": 0.3093545929878019
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.28125,
+      "informative": 0,
+      "entropy": 0.00011216167331440374,
+      "input_tokens": 1150,
+      "output_tokens": 64,
+      "seconds": 0.306922540999949
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.09375,
+      "informative": 0,
+      "entropy": 0.0040429458022117615,
+      "input_tokens": 1133,
+      "output_tokens": 64,
+      "seconds": 0.30439741403097287
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.0010722167789936066,
+      "input_tokens": 1127,
+      "output_tokens": 64,
+      "seconds": 0.3063317080377601
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.09375,
+      "informative": 0,
+      "entropy": 0.0042809052392840385,
+      "input_tokens": 1096,
+      "output_tokens": 64,
+      "seconds": 0.30659661802928895
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.09375,
+      "informative": 0,
+      "entropy": 0.012389902025461197,
+      "input_tokens": 1115,
+      "output_tokens": 64,
+      "seconds": 0.3068655040115118
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.25,
+      "informative": 0,
+      "entropy": 0.013930450193583965,
+      "input_tokens": 1121,
+      "output_tokens": 64,
+      "seconds": 0.3069915719679557
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.34375,
+      "informative": 0,
+      "entropy": 0.045705243945121765,
+      "input_tokens": 1146,
+      "output_tokens": 64,
+      "seconds": 0.3072192210238427
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.09375,
+      "informative": 0,
+      "entropy": 0.00013323496386874467,
+      "input_tokens": 1120,
+      "output_tokens": 64,
+      "seconds": 0.3065792449633591
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 1.065132315680728e-09,
+      "input_tokens": 1110,
+      "output_tokens": 64,
+      "seconds": 0.3066211349796504
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.34375,
+      "informative": 0,
+      "entropy": 0.00012317454093135893,
+      "input_tokens": 1129,
+      "output_tokens": 64,
+      "seconds": 0.3054639759939164
+    },
+    {
+      "grad": 36.969669342041016,
+      "reward": 0.359375,
+      "informative": 1,
+      "entropy": 0.12021034210920334,
+      "input_tokens": 1133,
+      "output_tokens": 64,
+      "seconds": 0.305367071996443
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.0012431276263669133,
+      "input_tokens": 1115,
+      "output_tokens": 64,
+      "seconds": 0.30340378504479304
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 0.014637340791523457,
+      "input_tokens": 1108,
+      "output_tokens": 64,
+      "seconds": 0.304851331980899
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.25,
+      "informative": 0,
+      "entropy": 0.04568665102124214,
+      "input_tokens": 1142,
+      "output_tokens": 64,
+      "seconds": 0.30603120499290526
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.25,
+      "informative": 0,
+      "entropy": 0.014535317197442055,
+      "input_tokens": 1103,
+      "output_tokens": 64,
+      "seconds": 0.3148099919781089
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.15625,
+      "informative": 0,
+      "entropy": 0.034299395978450775,
+      "input_tokens": 1113,
+      "output_tokens": 64,
+      "seconds": 0.3048763000406325
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.125,
+      "informative": 0,
+      "entropy": 0.0033106771297752857,
+      "input_tokens": 1143,
+      "output_tokens": 64,
+      "seconds": 0.66242417198373
+    },
+    {
+      "grad": 14.95468521118164,
+      "reward": 0.2109375,
+      "informative": 1,
+      "entropy": 0.06637809425592422,
+      "input_tokens": 1147,
+      "output_tokens": 64,
+      "seconds": 0.3086106950067915
+    },
+    {
+      "grad": 0.0,
+      "reward": 0.21875,
+      "informative": 0,
+      "entropy": 0.0021640132181346416,
+      "input_tokens": 1122,
+      "output_tokens": 64,
+      "seconds": 0.3052701819688082
+    }
+  ],
+  "curve_sha256": "a3e1423a4b80e34ed801a2440191e1666adb4a8c46241339045c48b93af8fb8c",
+  "gpu": "3",
+  "seconds": 21.960621722973883,
+  "adapter_sha256": "c0c1fe472bd26eb541dd0c06e000c2763e791e7c6ccbe31f99790e72b200b021"
+}

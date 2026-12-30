@@ -1,0 +1,12 @@
+[
+  {
+    "input_tokens": 37915,
+    "output_tokens": 47,
+    "seconds": 3.967352400009986
+  },
+  {
+    "input_tokens": 38197,
+    "output_tokens": 47,
+    "seconds": 3.2901804429711774
+  }
+]
