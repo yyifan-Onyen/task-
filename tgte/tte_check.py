@@ -10,10 +10,10 @@ import numpy as np
 from tgte.core import N, digest, instruction, read, write
 from tgte.tte_inventory import describe
 from tgte.tte_panel import ALIASES, BUDGETS, SPLITS, Panel
-from tgte.tte_pool import R
+from tgte.tte_pool import SEED, R, W
 from tgte.tte_results import open_frozen
 from tgte.tte_run import blocks, selection_hash
-from tgte.tte_select import METHODS
+from tgte.tte_select import METHODS, PROBES
 
 
 def check_seeds(panel, seen):
@@ -25,10 +25,11 @@ def check_seeds(panel, seen):
         if stage in ("rebase", "retest"):
             assert data["selection_hash"] == selection_hash(env)
         panel.trials(stage)
-        expected = []
+        expected, paths = [], set()
         for alias in ALIASES:
             for path, jobs, _ in blocks(env, alias, stage):
                 assert path.name in data["policies"][alias]["files"]
+                paths.add(str(path.relative_to(W)))
                 expected.extend(row["seed"] for row in jobs)
         assert data["seed_sha256"] == digest(expected)
         assert not seen.intersection(expected)
@@ -38,9 +39,79 @@ def check_seeds(panel, seen):
         assert replay["every"] == 1
         assert replay["totals"]["episodes"] == len(expected)
         assert replay["totals"]["actions"] == sum(x["cost"]["actions"] for x in data["policies"].values())
-        assert len(set(replay["files"])) == sum(len(v["files"]) for v in data["policies"].values())
+        assert replay["blocks"] == len(replay["files"]) == len(paths)
+        assert set(replay["files"]) == paths
+        assert len(paths) == sum(len(v["files"]) for v in data["policies"].values())
         out[stage] = replay["totals"]
     return out
+
+
+def paired_estimates(values, counts):
+    """Rebuild intervals directly from parent score differences, before resampling."""
+    data = np.stack(list(values.values()))
+    assert data.shape[1] == counts.shape[1]
+    samples = (data @ counts.T) / data.shape[1]
+    centre = data.mean(1)
+    stats = []
+    for ref in (None, "tte", "structural"):
+        if ref:
+            order = {key: i for i, key in enumerate(values)}
+            col = [order[(ref, metric)] for _, metric in values]
+            raw = data[col] - data
+            observed = raw.mean(1)
+            draws = (raw @ counts.T) / data.shape[1]
+        else:
+            observed, draws = centre, samples
+        stats.append(np.column_stack((observed, np.percentile(draws, (2.5, 97.5), axis=1).T)))
+    return dict(zip(values, np.stack(stats, axis=1), strict=True))
+
+
+def check_summary(panel, records, track, truth, summary):
+    """Verify every numerical entry of the long table, including paired intervals and actual costs."""
+    n = len(panel.ids)
+    ids = np.random.default_rng(SEED).integers(n, size=(10000, n))
+    counts = np.zeros_like(ids, dtype=np.float64)
+    np.add.at(counts, (np.arange(len(ids))[:, None], ids), 1)
+    table = {}
+    with (R / f"{panel.env}-summary.csv").open(newline="") as f:
+        for r in csv.DictReader(f):
+            key = tuple(r[x] for x in ("holdout", "k", "model", "method", "metric"))
+            assert key not in table
+            table[key] = r
+    size = len(table)
+    for s in SPLITS:
+        for budget in BUDGETS:
+            k = str(budget)
+            scores = {}
+            for m in METHODS:
+                w = np.array([track[s, k, a, m] for a in ALIASES])
+                scores[m, "success"] = w / N
+                scores[m, "deviation"] = np.abs(w - N / 2) / N
+                scores[m, "zero"] = (w == 0).astype(float)
+                scores[m, "moderate"] = np.isin(w, [2, 3, 4, 5, 6]).astype(float)
+                if m not in PROBES:
+                    pred = np.empty_like(truth, dtype=float)
+                    for j, a in enumerate(ALIASES):
+                        for fold in records[s][a]:
+                            source = fold if m in fold["predicted"] else fold["budgets"][k]
+                            pred[j, fold["test"]] = source["predicted"][m]
+                    residual = pred - truth / N
+                    scores[m, "prediction_mae"] = np.abs(residual).mean(-1)
+                    scores[m, "prediction_mse"] = (residual**2).mean(-1)
+            for ai, a in enumerate([*ALIASES, "macro"]):
+                by_parent = {k_: v.mean(0) if a == "macro" else v[ai] for k_, v in scores.items()}
+                for (m, metric), expected in paired_estimates(by_parent, counts).items():
+                    row = table.pop((s, k, a, m, metric))
+                    stats = summary[s]["budgets"][k][a][m]
+                    for field, amount in stats["cost_per_fold"].items():
+                        assert int(row[field]) == amount
+                    for j, key in enumerate(("", "tte_minus", "structural_minus")):
+                        z = stats[key][metric] if key else stats[metric]
+                        assert np.max(np.abs(expected[j] - [z["point"], *z["ci95"]])) < 1e-12
+                        fields = ("point", "lo", "hi") if not key else (key, key + "_lo", key + "_hi")
+                        assert np.max(np.abs(expected[j] - [float(row[x]) for x in fields])) < 5.1e-11
+    assert not table
+    return size
 
 
 def check_export(panel, records):
@@ -66,23 +137,8 @@ def check_export(panel, records):
             group.append(w)
     assert len(track) == len(SPLITS) * len(BUDGETS) * len(ALIASES) * len(METHODS)
     summary = read(R / f"{env}-results.json")
-    for s in SPLITS:
-        for budget in BUDGETS:
-            k = str(budget)
-            for m in METHODS:
-                vals = np.array([track[s, k, a, m] for a in ALIASES])
-                assert vals.shape == (len(ALIASES), ns)
-                for ai, a in enumerate([*ALIASES, "macro"]):
-                    y = vals if a == "macro" else vals[ai]
-                    stats = summary[s]["budgets"][k][a][m]
-                    metrics = {
-                        "deviation": np.abs(y / N - 0.5),
-                        "success": y / N,
-                        "zero": y == 0,
-                        "moderate": (y >= 2) & (y <= 6),
-                    }
-                    for name, v in metrics.items():
-                        assert abs(stats[name]["point"] - float(v.mean())) < 1e-10
+    assert all(len(v) == ns for v in track.values())
+    checked = check_summary(panel, records, track, arr, summary)
     unique = set()
     with gzip.open(R / f"{env}-tasks.jsonl.gz", "rt") as f:
         for line in f:
@@ -100,7 +156,9 @@ def check_export(panel, records):
             assert (s, a, i) not in unique
             unique.add((s, a, i))
     assert len(unique) == ns * len(SPLITS) * len(ALIASES)
-    return dict(decisions=len(track) * ns, generated_tasks=len(unique), conditions=len(track))
+    return dict(
+        decisions=len(track) * ns, generated_tasks=len(unique), conditions=len(track), summary_rows=checked
+    )
 
 
 def main():

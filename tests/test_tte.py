@@ -475,3 +475,20 @@ def test_decision_switches_count_identical_better_worse_and_tied_separately():
     assert v["deviation_difference"]["point"] == -2 / 32
     with pytest.raises(AssertionError):
         paired(a, b, x, y + 1)
+
+
+def test_independent_summary_check_resamples_aligned_parent_differences():
+    from tgte.tte_check import paired_estimates
+
+    values = {
+        ("tte", "dev"): [0.25, 0.5, 0],
+        ("control", "dev"): [0, 0.25, 0.25],
+        ("structural", "dev"): [0.5, 0.5, 0],
+    }
+    draws = np.array([[3, 0, 0], [0, 3, 0], [0, 0, 3], [1, 1, 1]])
+    x = paired_estimates(values, draws)
+    v = x["control", "dev"]
+    assert v.shape == (3, 3) and np.allclose(v[:, 0], [1 / 6, 1 / 12, 1 / 6])
+    assert np.allclose(v[1, 1:], np.percentile([0.25, 0.25, -0.25, 1 / 12], [2.5, 97.5]))
+    assert np.allclose(x["tte", "dev"][1], 0)
+    assert np.allclose(x["structural", "dev"][2], 0)
