@@ -121,6 +121,7 @@ footer{border-top:1px solid var(--line);padding-top:15px;display:grid;gap:5px}
     <p>目标开销合计校准原题、校准改题、测试原题与候选试做。相同原题只计算一次八次作答。独立复测另列。各行是单个目标模型在一折中单独运行时所需的次数，跨预算和方法会复用已采集的记录。</p>
     <p>直接搬用、源实测平均及其试做版本额外访问源模型在测试题上的候选成绩。它们和只使用训练题的拟合方法所需的源数据不同。随机和不做个性化校准的方法可能没有用满目标预算。名称含“试做”的方法先排序，再用剩余预算实测排在前面的候选。</p>
     <p>“直接预测成功率”和 TTE 使用相同的任务特征、原题分数及校准样本。“仅结构特征的增量”将原题得分移出共享函数和方向函数，使用它构造标签、校准残差及最终成功率。</p>
+    <p>“仅目标成功率”和“仅目标非负增量”只用目标模型的校准数据。后者把预测增量限制在 0 到 1 之间，因此改题得分的预测值不会超过原题得分。零校准时两者都沿用原题分数。</p>
     <div class="scroller"><table aria-label="作答成本拆分"><thead><tr><th>方法</th><th>校准原题</th><th>校准改题</th><th>测试原题</th><th>候选试做</th><th>目标合计</th><th>独立评测</th><th>源训练题</th><th>源测试题</th></tr></thead><tbody id="costs"></tbody></table></div>
   </details>
 </section>
@@ -237,7 +238,9 @@ function table(){
   el("methods").innerHTML=body.join("");
   el("costs").innerHTML=cost.join("");
   const text=["","偏差越低越好。","适中指八次中成功二至六次，含端点。比例越高越好。","MAE 为全部改法成功率预测的平均绝对误差。","MSE 为全部改法成功率预测的均方误差，对较大误差更敏感。"][m]+(m>=3?"预测误差越低越好。试做策略未预测完整菜单，另列在开销表。":"");
-  el("methodNote").textContent=text+"差值为 TTE 减该行方法。绿色和红色分别表示区间全在有利或不利于 TTE 的一侧。源作答合计训练和测试题开销。";
+  const ref=D[value("env")].zero[value("model")];
+  const note=m>=3?"事后核对发现，"+integer(ref.total)+" 个模型与改法组合中，"+integer(ref.zeros)+" 个在复测时八次全错（"+pct(ref.zeros/ref.total)+"）。恒报零分的 "+(m===3?"MAE 为 "+decimal(ref.mae):"MSE 为 "+decimal(ref.mse))+"，但它无法区分同一道题的改法。":"";
+  el("methodNote").textContent=text+note+"差值为 TTE 减该行方法。绿色和红色分别表示区间全在有利或不利于 TTE 的一侧。源作答合计训练和测试题开销。";
 }
 function correlations(){
   const chosen=value("model");

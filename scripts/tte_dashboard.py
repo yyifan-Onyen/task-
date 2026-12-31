@@ -30,8 +30,8 @@ NAMES = {
     "unshared": "去掉共享项",
     "shared": "去掉个性化项",
     "irt": "解释性 IRT",
-    "target": "仅用目标数据",
-    "target_delta": "仅用目标数据学增量",
+    "target": "仅目标成功率",
+    "target_delta": "仅目标非负增量",
     "random": "均匀随机",
     "parent": "沿用原题分数",
     "single_fit": "单源拟合外推",
@@ -82,6 +82,24 @@ def switching(rows):
     return stats
 
 
+def zero_reference(reference):
+    """The all-zero diagnostic uses only retest scores, independent of the split and budget."""
+    data = {}
+    for model in ["macro", *ALIASES]:
+        row = reference["family"][model]
+        zero = row["forecasts"]["zero"]
+        other = reference["agent"][model]
+        assert row["cells"] == other["cells"] and row["zero_cells"] == other["zero_cells"]
+        assert all(zero[m] == other["forecasts"]["zero"][m] for m in ("mae", "mse"))
+        data[model] = dict(
+            zeros=row["zero_cells"],
+            total=row["cells"],
+            mae=zero["mae"]["point"],
+            mse=zero["mse"]["point"],
+        )
+    return data
+
+
 def environment(env):
     raw = read(R / f"{env}-results.json")
     assert set(NAMES) == set(METHODS)
@@ -94,6 +112,7 @@ def environment(env):
     }
     transfer = read(R / f"{env}-transfer.json")
     coverage = read(R / f"{env}-coverage.json")
+    data["zero"] = zero_reference(read(R / f"{env}-reference.json"))
     menus = {"macro": coverage["menus"]["all"], **coverage["models"]}
     data["unavailable"] = {
         a: [round(d["statistics"]["retest_no_moderate"]["point"] * d["pairs"]), d["pairs"]]

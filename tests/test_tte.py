@@ -340,6 +340,21 @@ def test_dashboard_has_an_explicit_label_and_independent_cost_for_every_method()
     assert row[3] is None
 
 
+def test_zero_diagnostic_uses_the_same_retest_for_both_splits():
+    from copy import deepcopy
+
+    from scripts.tte_dashboard import zero_reference
+    from tgte.tte_panel import ALIASES
+
+    score = {"mae": {"point": 0.125}, "mse": {"point": 0.0625}}
+    row = {"cells": 4, "zero_cells": 3, "forecasts": {"zero": score}}
+    raw = {s: {k: deepcopy(row) for k in ("macro", *ALIASES)} for s in ("agent", "family")}
+    assert zero_reference(raw)["q4"] == dict(zeros=3, total=4, mae=0.125, mse=0.0625)
+    raw["agent"]["q4"]["forecasts"]["zero"]["mae"]["point"] += 0.1
+    with pytest.raises(AssertionError):
+        zero_reference(raw)
+
+
 def test_saturation_is_descriptive_and_stratification_uses_originals():
     from tgte.tte_coverage import availability, pooled, strata
 
