@@ -1,0 +1,38 @@
+{
+  "predictions": "14d778c298488203c624a90652905d95ffcfacf856734ad2caefd2f227d7aecd",
+  "menus": "a38a8d1aa4c0d1c9c506015ffcb9bac190496fb112e0eccc32c5f1c37054b465",
+  "split": "8e7c4de2f59dbe49e56aef37781a48aad93218467fc3cc990d87ba3a16a6e51f",
+  "base": "a14f0b65f422483d10d2d2f54dcb619a554059344cf0bdb0a9475f556425aeb8",
+  "table": "eebade48538b7f190ebafb0365b84e5103e485c17637de446ebe38226f5d72be",
+  "budgets": [
+    0,
+    8,
+    16,
+    32,
+    64
+  ],
+  "methods": [
+    "tte",
+    "unshared",
+    "absolute",
+    "irt",
+    "target",
+    "target_delta",
+    "structural",
+    "structural_unshared",
+    "random",
+    "parent",
+    "single_fit",
+    "mean_fit",
+    "shared",
+    "structural_shared",
+    "direct",
+    "source_mean",
+    "delta_mean",
+    "probe_random",
+    "probe_direct",
+    "probe_mean",
+    "probe_shared"
+  ],
+  "seed": 20261230
+}
