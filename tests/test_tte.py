@@ -506,6 +506,8 @@ def test_portable_package_includes_native_implementations_and_records_permission
         build(out, environment="web")
     with pytest.raises(ValueError):
         build(out, raw=True, environment="../escape")
+    with pytest.raises(ValueError):
+        build(out, raw=True, tasks=True)
     assert not out.exists()
     with ZipFile(out, "w") as archive:
         add(archive, Path("scripts/tte.sh"), b"test")
@@ -514,6 +516,53 @@ def test_portable_package_includes_native_implementations_and_records_permission
     with ZipFile(out) as archive:
         assert archive.read("TTE/scripts/tte.sh") == b"test"
         assert archive.getinfo("TTE/scripts/tte.sh").external_attr >> 16 & 0o111 == 0o111
+
+
+@pytest.mark.parametrize("env", ["web", "alf"])
+def test_score_free_tasks_keep_reset_data_without_answers_or_witnesses(env):
+    from scripts.tte_tasks import goal
+    from tgte.core import instruction
+
+    panel = Panel.open(env)
+    m = panel.menus[panel.ids[0]]
+    j = panel.width - 1
+    c = m["choices"][j]
+    original = m["task"]
+    m["task"] = dict(original, hidden_answer="never include")
+    c.update(predicted=0.999, retest_wins=8)
+    row = goal(env, m, j)
+    assert set(row) == {"env", "parent", "j", "task", "edit", "instruction"}
+    assert row["task"] == original and row["parent"] == original["id"]
+    assert row["edit"] == c["edit"]
+    expected = instruction(original, c["edit"]) if env == "web" else c["instruction"]
+    assert row["instruction"] == expected
+
+
+def test_score_free_assignments_check_alignment_and_reject_negative_indices(monkeypatch):
+    from types import SimpleNamespace
+
+    from scripts import tte_tasks
+
+    monkeypatch.setattr(tte_tasks, "ALIASES", ["q4"])
+    monkeypatch.setattr(tte_tasks, "BUDGETS", [32])
+    monkeypatch.setattr(tte_tasks, "SPLITS", ["family"])
+    monkeypatch.setattr(tte_tasks, "METHODS", ["structural"])
+    panel = SimpleNamespace(ids=["a", "b"], groups=[["a", "b"]], width=2)
+    choices = {"structural": [1, 0]}
+    fold = dict(fold=0, target="q4", test=[0, 1], budgets={"32": dict(decisions=choices)})
+    frozen = {"family": {"q4": [fold]}}
+    assert list(tte_tasks.assignments(panel, frozen)) == [
+        ("family", "q4", 0, 32, "structural", "a", 1),
+        ("family", "q4", 0, 32, "structural", "b", 0),
+    ]
+    for bad in ([-1, 0], [1, 2], [1, False], [1], [1, 0, 1]):
+        choices["structural"] = bad
+        with pytest.raises(ValueError):
+            list(tte_tasks.assignments(panel, frozen))
+    choices["structural"] = [1, 0]
+    fold["test"].reverse()
+    with pytest.raises(AssertionError):
+        list(tte_tasks.assignments(panel, frozen))
 
 
 def test_budget_frontier_keeps_failures_and_selects_lowest_actual_cost():

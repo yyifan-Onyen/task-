@@ -31,6 +31,10 @@ To run individual steps, use `source scripts/runtime.sh` and set `export TTE_PYT
 
 For a separate RQ1 check, run `.venv-tte/bin/python -I scripts/tte_verify_transfer.py`. This [NumPy-only verifier](../../scripts/tte_verify_transfer.py) derives tied ranks from pairwise signs and covariance from all pairwise edit differences. It checks all 15 agent pairs, split halves, repeated measurements, pooled scores, undefined cases and the within-task decomposition. The checks cover 1,594 shopping and 1,356 household estimates with their intervals. Many of these estimates use the same observations.
 
+### Sharing instructions without outcomes
+
+Run `.venv-tte/bin/python -m scripts.tte_pack TTE-tasks.zip --tasks` to build the [score-free task archive](TASKS.md). It contains all 5,000 edits, the 378,000 assignments and ready-to-use instructions for the original structural specification, the main TTE model and shared ranking with trials at the 32-pair budget. The exporter only reads the menus, splits and sealed prediction and decision files. The archive excludes forecasts, scores and reference paths. Extract it separately for blind use.
+
 ### Starting with the optional raw logs
 
 Extract both archives to the same parent directory, so the two `TTE/` directories merge. From that directory, use the CPU environment above and run `bash scripts/tte-reproduce.sh --trajectories` in place of the last command. This verifies 3,408 compressed batches, checks the action strings, seeds, instructions, terminal flags and scores, and reconstructs the eight panels before refitting.

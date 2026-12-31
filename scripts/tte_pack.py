@@ -1,4 +1,4 @@
-"""Package the TTE paper and offline analysis, or raw trajectories separately."""
+"""Package the TTE paper and analysis, raw trajectories, or score-free tasks."""
 
 import argparse
 import ast
@@ -103,7 +103,7 @@ def documents():
     yield Path("docs/experiment/README.md"), ("\n".join(index) + "\n").encode()
     guide = """# 跨 Agent 迁移任务编辑经验
 
-[中文论文](paper/TTE.pdf) · [可编辑稿](paper/TTE.docx) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
+[中文论文](paper/TTE.pdf) · [可编辑稿](paper/TTE.docx) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md) · [无成绩任务包](results/tte/TASKS.md) · [原设计](GOAL.md)
 
 中文稿的源文是 [tte.md](paper/tte.md)。[英文稿](paper/tte_acl/main.tex) 可用 pdfLaTeX 和 BibTeX 编译。每道题的主方法输出在 `results/tte/web-tasks.jsonl.gz` 和 `results/tte/alf-tasks.jsonl.gz`。原题与各个改法的逐次成绩、选择和成本均单列保存。
 
@@ -118,6 +118,8 @@ source scripts/runtime.sh
 .venv-tte/bin/python -m pytest -q tests/test_tte.py
 bash scripts/tte-reproduce.sh
 ```
+
+用 `.venv-tte/bin/python -m scripts.tte_pack TTE-tasks.zip --tasks` 单独导出不含成绩、预测和参考路径的指令与选题记录。按原设计公式生成的任务在其中的 `tasks/web/structural-32.jsonl` 和 `tasks/alf/structural-32.jsonl`。
 
 完整轨迹单独打包。可使用合并包，或使用购物与家务两个分包。将代码和轨迹解压至同一父目录，合并 TTE 文件夹后，改用 `bash scripts/tte-reproduce.sh --trajectories` 可先从动作与观察重算逐次得分。此过程无需下载权重。通过原生模拟器重新执行动作的步骤见复现指南。
 
@@ -168,20 +170,31 @@ def add(z, path, data):
     z.writestr(item, data)
 
 
-def build(out, raw=False, environment=None):
+def build(out, raw=False, environment=None, tasks=False):
+    if not __debug__:
+        raise RuntimeError("Run without -O so validation checks remain active.")
     if out.suffix.lower() != ".zip":
         raise ValueError("Output must be a ZIP archive")
+    if tasks and raw:
+        raise ValueError("Task and trajectory archives are separate")
     if environment is not None and (not raw or environment not in ("web", "alf")):
         raise ValueError("An environment selects a subset of the trajectory archive only")
-    audit = read(R / "audit.json")
-    assert audit["unique_seeds"] == 508800
+    if tasks:
+        from scripts.tte_tasks import task_files
+
+        payload = task_files()
+        checksum = Path("TASKS.sha256")
+    else:
+        audit = read(R / "audit.json")
+        assert audit["unique_seeds"] == 508800
+        payload = trajectories(environment) if raw else documents()
+        suffix = f"-{environment}" if environment else ""
+        checksum = Path(f"TRAJECTORIES{suffix}.sha256" if raw else "SHA256SUMS")
     out.parent.mkdir(parents=True, exist_ok=True)
-    suffix = f"-{environment}" if environment else ""
-    checksum = Path(f"TRAJECTORIES{suffix}.sha256" if raw else "SHA256SUMS")
     tmp = out.with_suffix(".zip.tmp")
     files = {}
     with ZipFile(tmp, "w", compression=ZIP_DEFLATED, compresslevel=7) as z:
-        for path, data in trajectories(environment) if raw else documents():
+        for path, data in payload:
             assert path not in files
             files[path] = hashlib.sha256(data).hexdigest()
             add(z, path, data)
@@ -197,9 +210,11 @@ def build(out, raw=False, environment=None):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("out", type=Path)
-    p.add_argument("--trajectories", action="store_true")
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--trajectories", action="store_true")
+    mode.add_argument("--tasks", action="store_true", help="Export score-free instructions and assignments")
     p.add_argument("--environment", choices=("web", "alf"))
     args = p.parse_args()
     if args.environment and not args.trajectories:
         p.error("Use --environment with --trajectories")
-    build(args.out, args.trajectories, args.environment)
+    build(args.out, args.trajectories, args.environment, tasks=args.tasks)
