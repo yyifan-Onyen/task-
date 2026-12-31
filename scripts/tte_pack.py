@@ -114,6 +114,7 @@ sha256sum --quiet -c SHA256SUMS
 python3.11 -IS scripts/tte_verify.py
 python3.11 -m venv .venv-tte
 .venv-tte/bin/python -m pip install -r requirements/tte-offline.txt pytest
+source scripts/runtime.sh
 .venv-tte/bin/python -m pytest -q tests/test_tte.py
 bash scripts/tte-reproduce.sh
 ```

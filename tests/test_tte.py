@@ -17,6 +17,16 @@ from tgte.tte_panel import ALIASES, BUDGETS, SPLITS, Panel, sources
 from tgte.tte_run import blocks
 
 
+@pytest.fixture(scope="module", autouse=True)
+def limit_fixture_threads():
+    # Hundreds of threads make the tiny tree and linear algebra fixtures slow
+    # when pytest is run directly outside scripts/runtime.sh on a compute host.
+    from threadpoolctl import threadpool_limits
+
+    with threadpool_limits(limits=1):
+        yield
+
+
 def test_source_exclusions_and_prefixes():
     for alias in ALIASES:
         for split in SPLITS:

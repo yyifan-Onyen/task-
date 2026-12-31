@@ -20,11 +20,12 @@ The [standalone checker](../../scripts/tte_verify.py) imports only the standard 
 ```bash
 python3.11 -m venv .venv-tte
 .venv-tte/bin/python -m pip install -r requirements/tte-offline.txt pytest
+source scripts/runtime.sh
 .venv-tte/bin/python -m pytest -q tests/test_tte.py
 bash scripts/tte-reproduce.sh
 ```
 
-Use a fresh extraction. The script runs the archived pilot, training, calibration, selection, the 20 alternative calibration orders, two independent numerical checks, estimates and bootstrap intervals, curve generation, the task export and both sets of manuscript tables. It regenerates the interactive results, then checks the archive manifest again. The exact file checks assume the recorded numeric environment. Other library builds or hardware may change floating-point rounding.
+Use a fresh extraction. The script runs the archived pilot, training, calibration, selection, the 20 alternative calibration orders, independent numerical checks, estimates and bootstrap intervals, curve generation, the task export and both sets of manuscript tables. It regenerates the interactive results, then checks the archive manifest again. The exact file checks assume the recorded numeric environment. Other library builds or hardware may change floating-point rounding.
 
 To run individual steps, use `source scripts/runtime.sh` and set `export TTE_PYTHON=.venv-tte/bin/python`. Then run `bash scripts/tte.sh refit` to fit from round one or `bash scripts/tte.sh report` to analyze the frozen predictions. The [restricted refit](../../tgte/tte_restricted.py) only supplies the charged rows for its three estimators. It uses singular value decomposition and augmented least squares, checking 900,000 predictions and 54,000 choices. Run `"$TTE_PYTHON" -m tgte.tte_check` for the separate [summary check](../../tgte/tte_check.py), which computes parent-level differences before resampling.
 
