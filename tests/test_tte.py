@@ -445,3 +445,33 @@ def test_cost_figure_aligns_actual_interactions_and_rejects_mismatched_compariso
     data["32"]["macro"]["probe_shared"]["cost_per_fold"]["target"] -= 1
     with pytest.raises(AssertionError):
         chart("WebShop", "整族留出", data)
+
+
+def test_corrected_squared_distance_equals_cross_product_and_is_unbiased():
+    from math import comb
+
+    from tgte.tte_decisions import corrected_squared
+
+    for n in (2, 4, 8, 16):
+        w = np.arange(n + 1)
+        risk = corrected_squared(w, n)
+        assert risk[n // 2] < 0
+        for k, risk_k in enumerate(risk):
+            x = (np.arange(n) < k).astype(float) - 0.5
+            assert np.outer(x, x)[~np.eye(n, dtype=bool)].mean() == pytest.approx(risk_k)
+        for p in (0, 0.05, 0.25, 0.5, 0.75, 0.9, 1):
+            weights = np.array([comb(n, k) * (p**k) * (1 - p) ** (n - k) for k in range(n + 1)])
+            assert risk @ weights == pytest.approx((p - 0.5) ** 2, abs=1e-12)
+
+
+def test_decision_switches_count_identical_better_worse_and_tied_separately():
+    from tgte.tte_decisions import paired
+
+    a, b = np.array([[1, 2, 3, 4]]), np.array([[1, 1, 1, 1]])
+    x, y = np.array([[0, 4, 6, 6]]), np.array([[0, 1, 5, 2]])
+    v = paired(a, b, x, y)
+    assert [v[k] for k in ("total", "identical", "closer", "farther", "changed_tied")] == [4, 1, 1, 1, 1]
+    assert v["deviation_reduction"] == 3 / 32 and v["deviation_increase"] == 1 / 32
+    assert v["deviation_difference"]["point"] == -2 / 32
+    with pytest.raises(AssertionError):
+        paired(a, b, x, y + 1)
