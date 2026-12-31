@@ -1,6 +1,6 @@
 # TTE · 任务编辑经验能否跨智能体迁移？
 
-[中文论文](paper/TTE.pdf) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果页](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md)
+[中文论文](paper/TTE.pdf) · [可编辑稿](paper/TTE.docx) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果页](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md)
 
 四张 A100、六个冻结模型在 WebShop 与 ALFWorld 完成 508,800 次作答。300 道原题和 5,000 个改法都做了首轮采样与独立复测。5,909,740 个动作已用模拟器逐步回放。按模型和整族留出两种方式执行迁移分析、未见模型实验、五档预算与消融。
 

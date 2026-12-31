@@ -1,6 +1,6 @@
 # TTE 实验与复现指南
 
-[中文论文](../../paper/TTE.pdf) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](index.html) · [四项实验总结](../../docs/experiment/2026-12-31-tte-summary.md) · [English replication guide](REPLICATION.md)
+[中文论文](../../paper/TTE.pdf) · [可编辑稿](../../paper/TTE.docx) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](index.html) · [四项实验总结](../../docs/experiment/2026-12-31-tte-summary.md) · [English replication guide](REPLICATION.md)
 
 [研究问题](../../GOAL.md) · [实验约定与补充时间](protocol.md) · [实验记录](../../docs/experiment/README.md) · [六模型与采样设置](manifest.json)
 
@@ -135,10 +135,11 @@ python3.11 paper/tte_tables.py --check
 python3.11 paper/tte_zh_tables.py
 .venv-tte-paper/bin/python paper/tte_figures.py
 .venv-tte-paper/bin/python paper/tte_render.py
+.venv-tte-paper/bin/python paper/tte_word.py
 .venv-tte-paper/bin/python paper/tte_build_acl.py --overleaf TTE-ACL-Overleaf.zip
 ```
 
-英文脚本先打包，再从临时目录解压编译，检查引文、表格、页数与行号。中文脚本检查分页、可搜索文字、表格边界及文献链接。更换系统字体和排版库可能改变分页。若更新结果，`python3.11 paper/tte_tables.py` 和 `python3.11 paper/tte_zh_tables.py --refresh` 会分别重建英文和中文表格，正文解读需另外核对。
+英文脚本先打包，再从临时目录解压编译，检查引文、表格、页数与行号。中文脚本检查分页、可搜索文字、表格边界及文献链接。Word 稿由同一份中文源文生成。正文、14 张表和 6 个公式均可编辑。四幅图以高分辨率图片嵌入，矢量图和绘图程序放在 `paper/`。脚本按顺序对照原文，逐格核对表内数据，检查公式数量、图和文献链接。更换系统字体和排版库可能改变分页。若更新结果，`python3.11 paper/tte_tables.py` 和 `python3.11 paper/tte_zh_tables.py --refresh` 会分别重建英文和中文表格，正文解读需另外核对。
 
 ### 生成复算包
 

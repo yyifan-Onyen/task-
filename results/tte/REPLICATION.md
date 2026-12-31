@@ -1,6 +1,6 @@
 # Replicating the TTE study
 
-[Article in ACL format](../../paper/TTE-ACL.pdf) · [LaTeX source](../../paper/tte_acl/main.tex) · [Chinese article](../../paper/TTE.pdf) · [中文复现指南](README.md) · [Results browser](index.html) · [Task browser](cases.html)
+[Article in ACL format](../../paper/TTE-ACL.pdf) · [LaTeX source](../../paper/tte_acl/main.tex) · [Chinese article](../../paper/TTE.pdf) · [Editable Chinese manuscript](../../paper/TTE.docx) · [中文复现指南](README.md) · [Results browser](index.html) · [Task browser](cases.html)
 
 The study asks whether records of task edits transfer across agents and how to spend a new agent’s interactions. It uses six fixed chat models, two text simulators, 300 original tasks, and 5,000 edits. The release includes the full menus, response masks, predictions, decisions, costs and evaluation statistics. The optional trajectories archive contains the episode logs. No model checkpoints are distributed.
 
@@ -84,6 +84,6 @@ python paper/tte_zh_tables.py
 python paper/tte_build_acl.py --overleaf TTE-ACL-Overleaf.zip
 ```
 
-The last command packages 15 files and compiles the exact extracted ZIP. To regenerate all figures and the Chinese manuscript, install DejaVu Sans and Serif, Noto Sans and Serif CJK SC, fontconfig, Pango and HarfBuzz with subsetting support. Then run `python paper/tte_figures.py` and `python paper/tte_render.py`. The paper’s analysis timeline distinguishes the frozen comparisons from later diagnostics.
+The last command packages 15 files and compiles the exact extracted ZIP. To regenerate all figures and the Chinese manuscript, install DejaVu Sans and Serif, Noto Sans and Serif CJK SC, fontconfig, Pango and HarfBuzz with subsetting support. Then run `python paper/tte_figures.py`, `python paper/tte_render.py` and `python paper/tte_word.py`. The Word builder checks reading order and text, every cell in all 14 tables, six editable equations, four plots, internal citations and external links. The four plots are embedded at high resolution. Their vector sources are included alongside the paper. The paper’s analysis timeline distinguishes the frozen comparisons from later diagnostics.
 
 The [manifest](manifest.json) records model revisions, prompt text, decoding settings and library versions. Recollecting trajectories requires independent access to the model weights, catalogs and simulator assets under their respective terms. For collection on four GPUs use a separate working copy as described in the [full guide](README.md). Never mix a new collection with an archived selection lock.

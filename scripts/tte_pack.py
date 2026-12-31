@@ -61,6 +61,7 @@ def documents():
         "scripts/tte_dashboard.html",
         "tests/test_tte.py",
         "paper/TTE.pdf",
+        "paper/TTE.docx",
         "paper/TTE-ACL.pdf",
         "paper/tte.md",
         "requirements/alfworld.txt",
@@ -102,7 +103,7 @@ def documents():
     yield Path("docs/experiment/README.md"), ("\n".join(index) + "\n").encode()
     guide = """# 跨 Agent 迁移任务编辑经验
 
-[中文论文](paper/TTE.pdf) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
+[中文论文](paper/TTE.pdf) · [可编辑稿](paper/TTE.docx) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
 
 中文稿的源文是 [tte.md](paper/tte.md)。[英文稿](paper/tte_acl/main.tex) 可用 pdfLaTeX 和 BibTeX 编译。每道题的主方法输出在 `results/tte/web-tasks.jsonl.gz` 和 `results/tte/alf-tasks.jsonl.gz`。原题与各个改法的逐次成绩、选择和成本均单列保存。
 
@@ -162,7 +163,7 @@ def add(z, path, data):
     item = ZipInfo("TTE/" + str(path), date_time=(2026, 12, 31, 0, 0, 0))
     item.create_system = 3
     item.external_attr = (0o100755 if path.suffix == ".sh" else 0o100644) << 16
-    item.compress_type = ZIP_STORED if path.suffix in {".pdf", ".gz"} else ZIP_DEFLATED
+    item.compress_type = ZIP_STORED if path.suffix in {".pdf", ".docx", ".gz"} else ZIP_DEFLATED
     z.writestr(item, data)
 
 
