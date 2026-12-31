@@ -1,6 +1,6 @@
 # TTE 实验与复现指南
 
-[中文论文](../../paper/TTE.pdf) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](index.html) · [四项实验总结](../../docs/experiment/2026-12-31-tte-summary.md)
+[中文论文](../../paper/TTE.pdf) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](index.html) · [四项实验总结](../../docs/experiment/2026-12-31-tte-summary.md) · [English replication guide](REPLICATION.md)
 
 [研究问题](../../GOAL.md) · [实验约定与补充时间](protocol.md) · [实验记录](../../docs/experiment/README.md) · [六模型与采样设置](manifest.json)
 

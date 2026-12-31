@@ -101,7 +101,7 @@ def documents():
     yield Path("docs/experiment/README.md"), ("\n".join(index) + "\n").encode()
     guide = """# 跨 Agent 迁移任务编辑经验
 
-[中文论文](paper/TTE.pdf) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [复现指南](results/tte/README.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
+[中文论文](paper/TTE.pdf) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
 
 中文稿的源文是 [tte.md](paper/tte.md)。[英文稿](paper/tte_acl/main.tex) 可用 pdfLaTeX 和 BibTeX 编译。每道题的主方法输出在 `results/tte/web-tasks.jsonl.gz` 和 `results/tte/alf-tasks.jsonl.gz`。原题与各个改法的逐次成绩、选择和成本均单列保存。
 
