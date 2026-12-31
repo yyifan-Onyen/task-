@@ -2,11 +2,13 @@
 
 [中文论文](paper/TTE.pdf) · [可编辑稿](paper/TTE.docx) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果页](results/tte/index.html) · [逐题对照](results/tte/cases.html) · [复现指南](results/tte/README.md) · [English replication guide](results/tte/REPLICATION.md) · [逐项记录](docs/experiment/README.md)
 
-四张 A100、六个冻结模型在 WebShop 与 ALFWorld 完成 508,800 次作答。300 道原题和 5,000 个改法都做了首轮采样与独立复测。5,909,740 个动作已用模拟器逐步回放。按模型和整族留出两种方式执行迁移分析、未见模型实验、五档预算与消融。
+四张 A100、六个冻结模型在 WebShop 与 ALFWorld 完成 508,800 次作答。300 道原题和 5,000 个改法都做了首轮采样与独立复测。5,909,740 个动作经两次原生模拟器回放，观察一致。按模型和整族留出两种方式执行迁移分析、未见模型实验、五档预算与消融。
 
-**相同作答次数下，试做共享模型筛出的候选，比用其他题校准新模型更接近一半成功。** 整族留出、32 对校准的预算下，购物的平均偏差由 0.4017 降至 0.3808，家务由 0.4471 降至 0.4327。与把全部次数用于随机试做相比，只有购物的优势明确。两环境均未显示难度增量比直接预测改后成功率更易迁移。
+**按原设计只用题目和改法特征学习编辑效果，选题偏差与仅用目标数据训练的对照接近。** 整族留出、32 对校准时，原设计的结构版在购物和家务中的偏差为 0.4151 和 0.4498。把原题成绩也作为输入后，分别为 0.4017 和 0.4471。预测增量未稳定优于直接预测改后成功率。
 
-按[轻量环境说明](results/tte/README.md)准备好 Python 3.11 后，`bash scripts/tte-reproduce.sh` 可在 CPU 上重建预测、选择、统计与曲线，核对中英文表格。有完整轨迹时加 `--trajectories`。原始轨迹保存在 `runs/tte/`。
+将同样的校准开销用于试做共享模型筛出的候选，购物和家务的平均偏差降至 0.3808 和 0.4327。与把全部次数用于随机试做相比，只有购物的优势明确。
+
+按[轻量环境说明](results/tte/README.md)准备好 Python 3.11 后，`bash scripts/tte-reproduce.sh` 可在 CPU 上重建预测、选择、统计与曲线，核对中英文表格。有完整轨迹时加 `--trajectories`。原始轨迹保存在 `runs/tte/`。[交付复核](docs/experiment/2026-12-31-tte-replication.md)汇总独立重算与回放证据。[无成绩任务包](results/tte/TASKS.md)给出 5,000 个改法和全部冻结选择的导出命令。
 
 ---
 
