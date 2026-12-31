@@ -80,6 +80,7 @@ def summary():
                 ENV_NAMES[env],
                 m["tte"]["cost_per_fold"]["target"],
                 value(m["target"]["deviation"]),
+                value(m["structural"]["deviation"]),
                 value(m["tte"]["deviation"]),
                 value(m["probe_random"]["deviation"]),
                 value(trial["deviation"]),
@@ -87,7 +88,8 @@ def summary():
             ]
         )
     return markdown_table(
-        ["环境", "作答", "仅目标", "TTE", "随机试做", "共享试做", "TTE 减共享试做（95% 区间）"], rows
+        ["环境", "作答", "仅目标", "结构版", "TTE", "随机试做", "共享试做", "TTE 减共享试做（95% 区间）"],
+        rows,
     )
 
 

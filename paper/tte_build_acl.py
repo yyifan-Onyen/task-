@@ -75,6 +75,9 @@ def verify(pdf):
         pages = [p.get_text() for p in doc]
         assert "Limitations" in "".join(pages[:8])
         assert "References" in "".join(pages) and all("??" not in p for p in pages)
+        # Unmapped CMEX glyphs can look correct but copy as control characters or P/X.
+        assert all(not re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffd]", p) for p in pages)
+        assert "".join(pages).count("∑") >= 3
         assert not doc.metadata.get("author")
         assert all(not p.get_images() for p in doc), "Use vector figures"
         assert not any(t[2] == "Type3" for p in doc for t in p.get_fonts())
@@ -84,6 +87,8 @@ def verify(pdf):
                 for line in block.get("lines", []):
                     for span in line["spans"]:
                         s = span["text"].strip()
+                        if span["font"] == "CMEX10":
+                            assert not set(s) - set("∑ ()"), s
                         if re.fullmatch(r"[0-9]{3,4}", s) and re.search(
                             "Helvetica|NimbusSan", span["font"]
                         ):

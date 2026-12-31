@@ -6,6 +6,14 @@
 \usepackage{microtype,booktabs,amsmath,amssymb,graphicx}
 \pdfinfoomitdate=1
 \pdftrailerid{}
+% Preserve the standard Computer Modern delimiters and sums when copying equations.
+\pdfgentounicode=1
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{summationtext}{2211}
+\pdfglyphtounicode{summationdisplay}{2211}
 \hypersetup{pdfauthor={},pdftitle={Do Task Edits Transfer Across Agents? Choosing Between Calibration and Candidate Trials}}
 \newcommand{\clip}{\operatorname{clip}_{[0,1]}}
 \newcommand{\expect}{\mathbb{E}}
@@ -23,7 +31,7 @@
 \maketitle
 
 \begin{abstract}
-A task designer has records of how earlier agents responded to edits. Should a new agent spend its limited interactions calibrating a predictor on separate tasks or trying promising edits of the tasks at hand? We test both allocations on 200 shopping and 100 household tasks with 5,000 executable edits, six frozen agents, and independent eight-episode evaluations. Holding out entire model families, predicting changes from the original score gives no consistent absolute-error advantage over directly predicting edited scores with the same inputs. Personalization improves prediction over a shared model while barely changing average difficulty control. Spending the same target budget on candidates ranked by the shared model reduces mean absolute deviation from 50\% success from 0.402 to 0.381 in shopping and from 0.447 to 0.433 in household tasks. Only in shopping does this strategy clearly outperform spending the full budget on random candidates. In household tasks, 65.5\% of agent--task menus contain no edit with two to six successes in eight fresh episodes.
+Can earlier agents' experience with task edits help a new agent find variants it can solve half the time? We test six frozen agents on 200 shopping and 100 household tasks with 5,000 executable edits and independent eight-episode retests. We hold out entire model families. Our original model learns edit effects from task and edit features alone. Its selections have nearly the same mean absolute deviation from 50\% success as those of a predictor trained only on the new agent's data. Including the agent's score on the original task improves selection in shopping. With matched inputs, predicting changes has no consistent absolute-error advantage over predicting edited scores directly. Personalization lowers prediction error across edits with little change in selection quality. Using the calibration budget to try edits ranked by the shared predictor lowers deviation from 0.402 to 0.381 in shopping and from 0.447 to 0.433 in household tasks. Only in shopping does this clearly outperform random trials with the full budget.
 \end{abstract}
 
 \section{Introduction}
@@ -334,18 +342,18 @@ An AI coding assistant implemented and ran the study from a supplied research de
 \paragraph{Inference.}
 We use BF16 weights with vLLM 0.22.1 \citep{vllm}, PyTorch 2.11.0 and Transformers 5.5.4. The Qwen3 checkpoints come from Qwen. Llama and Gemma use the corresponding Unsloth instruction checkpoints. The replication package records revision identifiers, weight and tokenizer hashes, exact prompts and software versions in \texttt{manifest.json}. All models are frozen without adapters. No test-time search procedure proposes actions on their behalf.
 
-Each step requests one text action. Shopping allows a search query or a click on a visible button. Household agents receive the command grammar with a worked example. Commands include a numbered object and, for taking an object, the source location. The generation cap is 48 tokens for shopping and 24 for household tasks. Decoding stops at a newline or the model's end token. We use top-$p=1$ with no top-$k$ cap. No turn required truncation within the 16,384-token context. An episode seed encodes the task, edit, agent, round and repeat. Each step derives its own seed from that seed and the turn index.
+Each step requests one text action. Shopping allows a search query or a click on a visible button. Household agents receive the command grammar with a worked example. Commands include a numbered object and, for taking an object, the source location. The generation cap is 48 tokens for shopping and 24 for household tasks. Decoding also stops at a newline or end token. We use top-$p=1$ with no top-$k$ cap. No input required truncation within 16,384 tokens. In 8,952 steps the output reached its cap. Seeds encode task, edit, agent, round and repeat, with a separate seed derived for each step.
 
 \paragraph{Compute.}
 The shopping agents took 2,892,721 actions over 403,200 episodes. Household agents took 3,017,019 actions over 105,600 episodes. Four A100 PCIe 40 GB GPUs completed 139,400, 111,520, 117,240 and 140,640 episodes. The sum of elapsed batch times is 58.48 GPU-hours. It includes time waiting for the simulators and excludes model loading and subsequent CPU verification. The agents processed 7,554,396,188 input tokens including repeated context and generated 44,366,124 tokens. We count 199,944 timeouts among the 508,800 episodes. Costs of pilot data are excluded.
 
 \paragraph{Replay and independent checks.}
-We replayed all 5,909,740 logged actions in the native simulators, checking observations and outcomes. We separately reconstructed the menus from the candidate pools. Each episode has a distinct seed. The response files encode the eight outcomes of each cell in eight bits. Bit zero denotes the first trial.
+We replayed all 5,909,740 logged actions in the native simulators, checking observations and outcomes. We separately reconstructed the menus from the candidate pools. Episode seeds are distinct, as are action seeds. The response files encode the eight outcomes of each cell in eight bits. Bit zero denotes the first trial.
 
 For the main, structural and direct estimators, an independent implementation forms only the source and target inputs charged to the current deployment. It uses singular value decomposition and augmented least squares in place of the Gram eigendecomposition and normal equations. Across both environments and holdouts, all 54,000 chosen indices agree. The maximum difference over 900,000 forecasts is below $6\times10^{-15}$. Separate calculations verify 16,520 summary rows including paired contrasts. Using win counts and pairwise edit differences, we also reproduce 2,950 estimates and intervals for transfer and repeatability.
 
 \paragraph{Reproduction.}
-All estimators can be refitted on a CPU from the compressed panels. Run \texttt{scripts/tte-reproduce.sh} for the full analysis. With simulator resources and the raw logs, \texttt{scripts/tte.sh replay} rechecks every action. The results directory includes the protocol, screening logs, score masks, fold assignments, locked decisions and paired intervals. The 3,600 selected task records cover both holdout schemes and all six targets. Different agents can select the same edit.
+All estimators can be refitted on a CPU from the compressed panels. Run \texttt{scripts/tte-reproduce.sh} for the full analysis. With simulator resources and the raw logs, \texttt{scripts/tte.sh replay} rechecks every action. The results directory includes the protocol, screening logs, score masks, fold assignments, locked decisions and paired intervals. At 32 pairs, each of the structural and main models supplies 3,600 assignments across both holdouts. Agents may choose the same edit.
 
 \begin{table*}[t]
 \centering\small
