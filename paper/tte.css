@@ -1,0 +1,121 @@
+/* Print layout for the Chinese paper. The article remains usable as plain Markdown. */
+@page {
+  size: A4;
+  margin: 21mm 21mm 19mm;
+  @top-left {
+    content: "TTE     /     WEBSHOP    +    ALFWORLD";
+    font: bold 8pt "DejaVu Sans";
+    letter-spacing: 1.15pt;
+    color: #006a70;
+    vertical-align: bottom;
+    padding-bottom: 3mm;
+    border-bottom: .65pt solid #aac5c5;
+    margin-bottom: 6mm;
+    width: 63%;
+  }
+  @top-right {
+    content: string(topic, first);
+    font: 8.6pt "DejaVu Sans", "Noto Sans CJK SC";
+    color: #526371;
+    text-align: right;
+    vertical-align: bottom;
+    padding-bottom: 3mm;
+    margin-bottom: 6mm;
+    border-bottom: .65pt solid #aac5c5;
+    width: 37%;
+  }
+  @bottom-left {
+    content: "跨智能体的任务编辑迁移     /     六模型实验";
+    color: #526371;
+    font: 8.4pt "Noto Sans CJK SC";
+    margin-top: 5mm;
+    padding-top: 2.5mm;
+    vertical-align: top;
+    border-top: .55pt solid #d5dfe3;
+    width: 70%;
+  }
+  @bottom-right {
+    content: counter(page, decimal-leading-zero) "    /    " counter(pages);
+    color: #006a70;
+    font: bold 8.5pt "DejaVu Sans";
+    margin-top: 5mm;
+    padding-top: 2.6mm;
+    vertical-align: top;
+    text-align: right;
+    border-top: .55pt solid #d5dfe3;
+    width: 30%;
+  }
+}
+:root {
+  --ink: #162d3f;
+  --muted: #435b69;
+  --teal: #00676b;
+  --secondary: #a4471a;
+  --text: "DejaVu Serif", "Noto Serif CJK SC", serif;
+  --sans: "DejaVu Sans", "Noto Sans CJK SC", sans-serif;
+}
+html,body { margin: 0; padding: 0 }
+body { color: var(--ink); font: 10.4pt/1.69 var(--text); }
+section { string-set: topic attr(data-topic); }
+section + section { break-before: page; }
+h1,h2,h3,b,strong,.subtitle,.byline,.label,.keywords {font-family: var(--sans)}
+h1,h2,h3 {break-after: avoid; color: #102b40}
+h1 {font-size: 24pt; letter-spacing: -.3pt; line-height: 1.35; margin: 2.8mm 0 2mm; bookmark-level:1 }
+.subtitle {color: var(--teal); font-size: 15pt; line-height: 1.5; margin: 0 0 3mm}
+.byline {color: var(--muted); font-size: 9.4pt; line-height: 1.5; margin: 0 0 7mm}
+.keywords {font-size: 9.2pt; color: var(--muted); border-bottom: .6pt solid #aac5c5; padding: 1mm 0 4mm; margin-bottom: 4.8mm }
+h2 {font-size: 17pt; font-weight: bold; letter-spacing: -.25pt; line-height: 1.4; margin: 0 0 4.6mm; bookmark-level: 1}
+h3 {font-size: 11.6pt; color: var(--teal); line-height: 1.5; margin: 4.9mm 0 1.45mm; bookmark-level: 2}
+h2+h3 {margin-top: 0}
+.p1 h2 {font-size: 12.5pt; color: var(--teal); margin: 0 0 1.5mm; bookmark-level: 2}
+p {margin: 0 0 2.65mm; text-align: justify; widows: 2; orphans: 2}
+p:last-child {margin-bottom: 0}
+strong,b {color: #143f51; font-weight: 700}
+p sup,p sub,div.equation sub,div.equation sup {line-height: 0; font-size: 70%}
+.equation {
+  position: relative;
+  color: #134a51;
+  text-align: center;
+  font: 11.5pt/1.5 var(--text);
+  margin: 3.2mm 0;
+  padding: 3mm 0;
+  background: #eef6f5;
+  break-inside: avoid;
+}
+.equation span {position: absolute; top: 3mm; right: 2mm; font: 9pt/1.9 var(--sans); color: var(--teal)}
+.label {margin: 3.1mm 0 1.6mm; font-size: 9.1pt; font-weight: bold; line-height: 1.48; color: #173c50; break-after: avoid}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0 0 3.6mm;
+  font: 9.05pt/1.42 var(--sans);
+  font-variant-numeric: tabular-nums;
+  break-inside: avoid;
+}
+thead {color: #103745; background: #e6f1f0}
+th,td {padding: 1.33mm 1.35mm; border-bottom: .4pt solid #d4dfe3; white-space: nowrap; text-align: left; vertical-align: middle}
+th {border-top: 1.05pt solid #3c767a; border-bottom: .55pt solid #a9c5c6; font-weight: 700}
+tr:last-child td {border-bottom: .7pt solid #91b1b5}
+tbody tr:nth-child(even) {background: #f7f9fa}
+tbody tr.highlight {color: #084f54; background: #e3f2ef; font-weight: 700}
+tr.group td {border-top: .9pt solid #71989e}
+.note,.caption {font: 8.9pt/1.58 var(--sans); color: var(--muted); margin: -1mm 0 3.6mm}
+.caption b {color: var(--teal)}
+img {display: block; width: 100%; margin: 1mm auto 0}
+p.figure {break-after: avoid; margin: .4mm 0 2.7mm;}
+a {text-decoration: none; color: #105869}
+a.cite {font: 7.4pt/1 var(--sans); color: var(--teal); vertical-align: super}
+code {font: 8.7pt "DejaVu Sans Mono"; color: #1d4152}
+.p1 table, .p4 table, .p6 table, .p10 table {font-size: 8.6pt}
+.p11 table, .p12 table, .p15 table, .p16 table {font-size: 8.3pt}
+.p11 td,.p11 th,.p15 td,.p15 th,.p16 td,.p16 th {padding: 1.15mm .8mm}
+.p12 td,.p12 th {padding: 1.1mm 1.1mm}
+.p4, .p6, .p7, .p9, .p12, .p15 {font-size: 10.15pt; line-height: 1.60}
+.p7 table, .p9 table {font-size: 8.7pt;line-height: 1.35;}
+.p7 td,.p7 th,.p9 td,.p9 th {padding: 1mm 1.15mm}
+.p12 td,.p12 th,.p15 td,.p15 th {padding-top: .87mm; padding-bottom: .87mm}
+.p17 {font-size: 9.7pt; line-height: 1.54}
+ol.refs {font: 8.75pt/1.37 var(--sans); padding: 0 0 0 6mm; margin: 0 0 4mm}
+ol.refs li {margin: 0 0 1.05mm; text-align: left; break-inside: avoid}
+ol.refs li::marker {font-weight: bold; color: var(--teal)}
+ol.refs a {color: #144f68}
