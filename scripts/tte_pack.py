@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 
+from paper.tte_build_acl import files as acl_files
 from tgte.core import read
 from tgte.tte_pool import R, W
 
@@ -43,6 +44,7 @@ def documents():
     entries = [
         "AGENT.md",
         "GOAL.md",
+        "configs/excluded-goals.json",
         "pyproject.toml",
         "tgte/__init__.py",
         "tgte/native.py",
@@ -54,9 +56,11 @@ def documents():
         "scripts/runtime.sh",
         "scripts/tte.sh",
         "scripts/tte-four.sh",
+        "scripts/tte-reproduce.sh",
         "scripts/tte_dashboard.html",
         "tests/test_tte.py",
         "paper/TTE.pdf",
+        "paper/TTE-ACL.pdf",
         "paper/tte.md",
         "requirements/alfworld.txt",
         "requirements/webshop.txt",
@@ -68,6 +72,7 @@ def documents():
         "results/lgte/selection.json",
     ]
     files = set(map(Path, entries))
+    files.update(p.relative_to(Path.cwd()) for p in acl_files())
     for pattern in [
         "tgte/tte_*.py",
         "scripts/tte_*.py",
@@ -96,11 +101,23 @@ def documents():
     yield Path("docs/experiment/README.md"), ("\n".join(index) + "\n").encode()
     guide = """# 跨 Agent 迁移任务编辑经验
 
-[论文](paper/TTE.pdf) · [可筛选的离线结果](results/tte/index.html) · [实验与复现](results/tte/README.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
+[中文论文](paper/TTE.pdf) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果](results/tte/index.html) · [复现指南](results/tte/README.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
 
-在本目录运行 `sha256sum -c SHA256SUMS` 核对文件。CPU 复算可从 `results/tte/README.md` 的轻量环境开始。每道题的主方法输出在 `results/tte/web-tasks.jsonl.gz` 和 `results/tte/alf-tasks.jsonl.gz`。原题与各个改法的逐次成绩、选择和成本均单列保存。
+中文稿的源文是 [tte.md](paper/tte.md)。[英文稿](paper/tte_acl/main.tex) 可用 pdfLaTeX 和 BibTeX 编译。每道题的主方法输出在 `results/tte/web-tasks.jsonl.gz` 和 `results/tte/alf-tasks.jsonl.gz`。原题与各个改法的逐次成绩、选择和成本均单列保存。
 
-压缩包包含 TTE 代码及其用到的旧模块和先导输入。沿用历史文件原文的链接可能指向完整仓库中的其他实验。模型权重、原生模拟器、商品库和房间数据需按各自的授权准备。完整轨迹单独打包。
+在解压后的 TTE 目录运行以下命令，从成绩表在 CPU 上重建预测、选题、区间和论文表格。使用 Linux 与 Python 3.11。
+
+```bash
+sha256sum --quiet -c SHA256SUMS
+python3.11 -m venv .venv-tte
+.venv-tte/bin/python -m pip install -r requirements/tte-offline.txt pytest
+.venv-tte/bin/python -m pytest -q tests/test_tte.py
+bash scripts/tte-reproduce.sh
+```
+
+完整轨迹单独打包。将两个包解压至同一父目录，合并 TTE 文件夹后，改用 `bash scripts/tte-reproduce.sh --trajectories` 可先从动作与观察重算逐次得分。此过程无需下载权重。通过原生模拟器重新执行动作的步骤见复现指南。
+
+此包包含 TTE 代码及其用到的旧模块和先导输入。GOAL.md 为研究设计的只读快照，历史文件中的链接可能指向完整仓库中的其他实验。重跑推理时，模型权重、原生模拟器、商品库和房间数据需按各自的授权准备。
 """
     yield Path("README.md"), guide.encode()
 

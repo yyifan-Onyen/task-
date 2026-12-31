@@ -1,10 +1,14 @@
 # TTE 实验与复现指南
 
+[中文论文](../../paper/TTE.pdf) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](index.html) · [四项实验总结](../../docs/experiment/2026-12-31-tte-summary.md)
+
 [研究问题](../../GOAL.md) · [实验约定与补充时间](protocol.md) · [实验记录](../../docs/experiment/README.md) · [六模型与采样设置](manifest.json)
 
 TTE 在一组已验证可执行的改法中选择一项。给定一道购物题，可以收紧价格，要求标题中出现词组，或者指定选项。目标是让相应模型在独立复测中有约一半的成功机会。研究单位为原题，原题下的改法、重复作答和模型共享同一抽样单位。
 
 ## 先看哪份文件
+
+下载 [index.html](index.html) 后用浏览器打开，可按环境、留出方式、目标模型和校准对数查看偏差、适中比例、预测误差、逐项开销与模型相关。所有数值都存在该文件中。要追到某一道题，先用 `ENV-choices.csv` 中的原题标识、模型和改法下标查 `ENV-menus.json.gz` 与复测记录。
 
 下表中 `ENV` 取 `web` 或 `alf`。所有编号从零开始。模型代号 `q4 / q8` 是 Qwen3 4B 和 8B，`l3 / l8` 是 Llama 3.2 3B 和 3.1 8B，`g4 / g12` 是 Gemma 3 4B 和 12B。主实验的推理模型冻结，不用 LoRA。先导 `pilot.json` 单列以前的两模型 LoRA 数据。
 
@@ -14,6 +18,7 @@ TTE 在一组已验证可执行的改法中选择一项。给定一道购物题�
 | `ENV-rebuild.json` | 从空目录重新生成全部候选后逐份核对的计数与筛选清单摘要。对另一份候选目录运行 `tgte.tte_inventory ENV --compare 目录` 可检查 |
 | `ENV-menus.json.gz`、`ENV-split.json` | 以原题标识为键的菜单、参考路径、可解性检查摘要及五个原题块 |
 | `ENV-verification.json`、`web-review.json` | 参考路径和违规反例复核，以及 60 道购物题的见证商品语义抽查 |
+| `web-evidence.json.gz` | 仅用于离线复核实际订单。按原题和商品存最高标价与三个字段中相关词的次序，不包含得分或预测 |
 | `ENV-base.json`、`ENV-table.json` | 选题前原题和改题作答。矩阵按模型、原题、菜单下标排列 |
 | `ENV-predictions.json.gz`、`ENV-lock.json` | 各折预测、排序、选题、模型表示和逐项成本，以及首轮面板和选择的摘要 |
 | `ENV-stress-lock.json.gz`、`ENV-restricted.json` | 另 20 个校准顺序、完整菜单试做选择，以及限购数据独立拟合校验 |
@@ -101,6 +106,36 @@ bash scripts/tte.sh report
 `tte_check` 从逐题选择、锁定预测和复测成绩独立重算两张汇总表。按题先算方法之差再重抽，与主分析先重抽再求差互相核对。每个环境各有 8,260 行，核对点估计、95% 区间、两种配对差及其区间，并检查与主统计文件的成本是否一致。未四舍五入的数值容差为 10⁻¹²，CSV 保留十位小数。
 
 `report` 用锁定预测和逐题位掩码重新生成统计、任务及逐题选择。需要重训所有预测函数时，另运行 `bash scripts/tte.sh refit`。同一软件和数值环境下要求压缩前内容一致，发现差异即停止。硬件或线性代数库可能引入末位差异。也可运行 `"$TTE_PYTHON" -m tgte.tte_restricted web` 和对应的 `alf`，仅构造计费过的输入，以另一种线性代数算法比对增量、只用结构的增量和直接预测成功率三项。绝对容差为 10⁻¹⁰，另记下标因数值平局变化的次数。
+
+完成上面的环境安装后，也可以只运行 `bash scripts/tte-reproduce.sh`。该入口关闭 GPU，依次重做先导、全量拟合、独立计算、全部统计、逐题导出和两篇论文的表格核验。在解压包中，程序开始和结束时都按 `SHA256SUMS` 逐一核对文件。请在新解压的副本上运行，以免个人改动影响校验。
+
+### 从原始轨迹复算
+
+把代码包和轨迹包解压至同一父目录，两个包都有 `TTE/` 这一层。进入目录，安装上面的 CPU 依赖，执行 `bash scripts/tte-reproduce.sh --trajectories`。轨迹包中的文件列表为 `TRAJECTORIES.sha256`。此入口先核对 3,408 个批次的任务、改法、模型版本、种子、停止条件、动作解析、记录的最终状态和逐次得分，再从这八张成绩表开始拟合。可用 `TTE_WORKERS` 指定并行读取进程数。
+
+购物评分读取实际订单中的商品编号和选项。精简表对每道原题及其全部改法生成词表，只保留最高标价和标题、特性、描述中相关词的顺序。无关词之间连续的一段记作一个间隔，避免拼出原来不存在的短语。生成时对 13,631 个原题与已购商品组合，逐一核对每个字段对所有相关词组的匹配结果。可在具备原商品库与轨迹的副本里用 `"$TTE_PYTHON" -m tgte.tte_evidence` 重建并比对。训练和选择不读精简表。家务直接读取最后一个状态的 `won` 标志。
+
+离线复算核对的是已记录的观察和结果。需要从初始状态重新执行每个动作时，准备好下面两个原生环境和数据，再运行 `bash scripts/tte.sh replay`。回放逐步比较全部观察。首轮和复测的原生回放计数分别记录在 `ENV-阶段-replay.json` 中。
+
+### 论文与图表
+
+[中文源文](../../paper/tte.md)与[英文源文](../../paper/tte_acl/main.tex)共用同一批统计。表格核对可直接用 Python 3.11 标准库。排版另建环境，使用 fontconfig、Pango、HarfBuzz 和字体子集库，安装 DejaVu Sans、DejaVu Serif、Noto Sans CJK SC 和 Noto Serif CJK SC。英文编译还需要 TeX Live 的 pdfLaTeX、BibTeX、推荐字体和常用 LaTeX 扩展包。ACL 格式文件随[英文稿](../../paper/tte_acl/README.md)提供。
+
+```bash
+python3.11 -m venv .venv-tte-paper
+.venv-tte-paper/bin/python -m pip install -r requirements/tte-paper.txt
+python3.11 paper/tte_tables.py --check
+python3.11 paper/tte_zh_tables.py
+.venv-tte-paper/bin/python paper/tte_figures.py
+.venv-tte-paper/bin/python paper/tte_render.py
+.venv-tte-paper/bin/python paper/tte_build_acl.py --overleaf TTE-ACL-Overleaf.zip
+```
+
+英文脚本先打包，再从临时目录解压编译，检查引文、表格、页数与行号。中文脚本检查分页、可搜索文字、表格边界及文献链接。更换系统字体和排版库可能改变分页。若更新结果，`python3.11 paper/tte_tables.py` 和 `python3.11 paper/tte_zh_tables.py --refresh` 会分别重建英文和中文表格，正文解读需另外核对。
+
+### 生成复算包
+
+在带完整成果的仓库副本运行 `"$TTE_PYTHON" -m scripts.tte_pack TTE.zip`。同时拥有原始轨迹时，运行 `"$TTE_PYTHON" -m scripts.tte_pack TTE-trajectories.zip --trajectories`。压缩包不包含模型权重、原生模拟器或完整商品库。
 
 ## 从模拟器重新采集
 
