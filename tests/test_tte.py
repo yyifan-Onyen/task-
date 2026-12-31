@@ -511,3 +511,25 @@ def test_dashboard_compares_each_method_with_tte_for_the_same_model_and_task():
     assert z["q8"]["target"] == [0, 0, 1, 0]
     with pytest.raises(AssertionError):
         switching(rows[:-1])
+
+
+def test_zero_forecast_partitions_absolute_loss_without_reweighting_parents():
+    from tgte.tte_reference import decompose
+
+    y = np.array([[[0.0, 0.0], [0.25, 1.0]], [[0.0, 0.25], [0.75, 0.0]]])
+    p = np.full_like(y, 0.25)
+    row = decompose(y, {"tte": p})
+    assert row["cells"] == 8 and row["zero_cells"] == 4
+    assert row["zero_fraction"]["point"] == 0.5
+    main, zero = [row["forecasts"][k] for k in ("tte", "zero")]
+    assert main["mae_zero_part"]["point"] == 1 / 8
+    assert main["mae_positive_part"]["point"] == 1.25 / 8
+    assert main["mae"]["point"] == 2.25 / 8
+    assert zero["mae"]["point"] == y.mean()
+    assert zero["mse"]["point"] == (y**2).mean()
+    assert zero["tte_minus"]["mae"]["point"] == 0
+    assert decompose(y * 0, {"tte": p})["forecasts"]["tte"]["mae_positive_part"]["point"] == 0
+    with pytest.raises(ValueError):
+        decompose(y, {"tte": p[0]})
+    with pytest.raises(ValueError):
+        decompose(y, {"tte": p + 1})
