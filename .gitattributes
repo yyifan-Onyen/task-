@@ -8,3 +8,6 @@
 *.gz binary
 *.pdf binary
 *.pptx binary
+
+# Preserve both upstream trailing spaces in the unmodified ACL BibTeX style.
+paper/tte_acl/acl_natbib.bst whitespace=-blank-at-eol

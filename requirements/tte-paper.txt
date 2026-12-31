@@ -1,0 +1,6 @@
+# Python 3.11 for scientific figures, the Chinese manuscript and PDF checks.
+numpy==1.26.4
+matplotlib==3.10.8
+Markdown==3.11.5
+weasyprint==70.0
+PyMuPDF==2.3
