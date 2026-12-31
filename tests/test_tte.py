@@ -691,3 +691,54 @@ def test_partial_replay_never_replaces_full_audit(cached_replay):
         with pytest.raises(ValueError):
             audit.replay("web", "base", workers=workers, every=every)
     assert summary.read_bytes() == before
+
+
+def test_independent_transfer_audit_resamples_pairs_and_handles_ties():
+    from itertools import permutations, product
+
+    from scipy.stats import spearmanr
+
+    from scripts.tte_verify_transfer import pair, verify_tree
+
+    # Last two draws use one parent twice. The second parent has constant x.
+    rows = np.array([[1, 1], [2, 0], [1, 1], [0, 2]])
+    p, q = np.array([[4], [3]]), np.array([[3], [4]])
+    x, y = np.array([[0, 2, 2], [1, 1, 1]]), np.array([[3, 0, 1], [0, 2, 1]])
+    stats = pair(rows, p, q, x, y, trials=4)
+    assert stats["counts"]["variable"] == stats["counts"]["tied_parents"] == 1
+    assert np.isnan(stats["rank"][-1]) and np.isnan(stats["absolute"][-1])
+    rank = spearmanr(x[0], y[0]).statistic
+    assert verify_tree(dict(point=rank, ci95=[rank, rank], undefined_draws=1), stats["rank"], "rank") == 1
+    with pytest.raises(AssertionError):
+        verify_tree(dict(point=rank, ci95=[rank, rank]), stats["rank"], "rank")
+    for idx, profile in enumerate(rows):
+        if not profile[0]:
+            continue
+        i = np.repeat(np.arange(2), profile)
+        for key, a, b in [("absolute", x[i], y[i]), ("delta", (p - x)[i], (q - y)[i])]:
+            corr = np.corrcoef(a.ravel(), b.ravel())[0, 1]
+            null = [np.corrcoef(a.ravel(), np.ravel(v))[0, 1] for v in product(*map(permutations, b))]
+            assert stats[key][idx] == pytest.approx(corr)
+            assert stats["shuffle_" + key][idx] == pytest.approx(np.mean(null))
+            assert stats["aligned_gain_" + key][idx] == pytest.approx(corr - np.mean(null))
+
+
+def test_independent_variation_check_distinguishes_common_family_and_private_edits():
+    from scripts.tte_verify_transfer import variation
+
+    d = np.array([-1, 1])[None, None, :]
+    rows = np.array([[1, 1], [2, 0], [0, 2]])
+    for name, amplitudes in [
+        ("shared", [1] * 6),
+        ("family", [1, 1, 0, 0, -1, -1]),
+        ("individual", [1, -1, 1, -1, 1, -1]),
+    ]:
+        first = 4 + np.array(amplitudes)[:, None, None] * d * np.array([1, 2])[None, :, None]
+        out = variation(rows, first, first)
+        assert np.allclose(out["fraction"][name], 1)
+        assert np.allclose(out["noise"], 0)
+        assert np.allclose(
+            out["signal"]["total"], np.mean(np.square(amplitudes)) * np.array([2.5, 1, 4]) / 64
+        )
+    same = np.full((6, 2, 3), 4)
+    assert np.isnan(variation(rows, same, same)["fraction"]["shared"]).all()

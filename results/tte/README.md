@@ -103,12 +103,15 @@ export TTE_PYTHON=.venv-tte/bin/python
 "$TTE_PYTHON" -m pytest -q tests/test_tte.py
 "$TTE_PYTHON" -m tgte.tte_pilot
 "$TTE_PYTHON" -m tgte.tte_check
+"$TTE_PYTHON" -I scripts/tte_verify_transfer.py
 bash scripts/tte.sh report
 "$TTE_PYTHON" -m scripts.tte_dashboard
 "$TTE_PYTHON" -m scripts.tte_cases
 ```
 
 `tte_check` 从逐题选择、锁定预测和复测成绩独立重算两张汇总表。按题先算方法之差再重抽，与主分析先重抽再求差互相核对。每个环境各有 8,260 行，核对点估计、95% 区间、两种配对差及其区间，并检查与主统计文件的成本是否一致。未四舍五入的数值容差为 10⁻¹²，CSV 保留十位小数。
+
+`tte_verify_transfer.py` 只依赖 NumPy，直接从八次作答位掩码核对实验一。用整数成功次数重算相关，用每个改法胜过和输给其余改法的次数之差处理并列，用所有改法两两差值的乘积重算可重复的题内变异。核对首轮、复测、合并、分半、同题排序、同分和全错筛查、重测可靠性及变异分解，包含未定义的模型对和重抽结果。购物 1,594 项、家务 1,356 项有定义的点估计与区间均可重算。相同数值可能出现在不同统计项下，项数不表示独立样本量。
 
 `report` 用锁定预测和逐题位掩码重新生成统计、任务及逐题选择。需要重训所有预测函数时，另运行 `bash scripts/tte.sh refit`。同一软件和数值环境下要求压缩前内容一致，发现差异即停止。硬件或线性代数库可能引入末位差异。也可运行 `"$TTE_PYTHON" -m tgte.tte_restricted web` 和对应的 `alf`，仅构造计费过的输入，以另一种线性代数算法比对增量、只用结构的增量和直接预测成功率三项。绝对容差为 10⁻¹⁰，另记下标因数值平局变化的次数。
 

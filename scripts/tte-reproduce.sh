@@ -36,6 +36,7 @@ bash scripts/tte.sh refit
 echo "Recomputing estimates, intervals, cost curves and task exports"
 bash scripts/tte.sh report
 "$TTE_PYTHON" -m tgte.tte_check
+"$TTE_PYTHON" -I scripts/tte_verify_transfer.py
 "$TTE_PYTHON" -m scripts.tte_dashboard
 "$TTE_PYTHON" -m scripts.tte_cases
 "$TTE_PYTHON" paper/tte_tables.py --check

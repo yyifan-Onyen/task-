@@ -28,6 +28,8 @@ Use a fresh extraction. The script runs the archived pilot, training, calibratio
 
 To run individual steps, use `source scripts/runtime.sh` and set `export TTE_PYTHON=.venv-tte/bin/python`. Then run `bash scripts/tte.sh refit` to fit from round one or `bash scripts/tte.sh report` to analyze the frozen predictions. The [restricted refit](../../tgte/tte_restricted.py) only supplies the charged rows for its three estimators. It uses singular value decomposition and augmented least squares, checking 900,000 predictions and 54,000 choices. Run `"$TTE_PYTHON" -m tgte.tte_check` for the separate [summary check](../../tgte/tte_check.py), which computes parent-level differences before resampling.
 
+For a separate RQ1 check, run `.venv-tte/bin/python -I scripts/tte_verify_transfer.py`. This [NumPy-only verifier](../../scripts/tte_verify_transfer.py) derives tied ranks from pairwise signs and covariance from all pairwise edit differences. It checks all 15 agent pairs, split halves, repeated measurements, pooled scores, undefined cases and the within-task decomposition. The checks cover 1,594 shopping and 1,356 household estimates with their intervals. Many of these estimates use the same observations.
+
 ### Starting with the optional raw logs
 
 Extract both archives to the same parent directory, so the two `TTE/` directories merge. From that directory, use the CPU environment above and run `bash scripts/tte-reproduce.sh --trajectories` in place of the last command. This verifies 3,408 compressed batches, checks the action strings, seeds, instructions, terminal flags and scores, and reconstructs the eight panels before refitting.
