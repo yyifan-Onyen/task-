@@ -38,6 +38,8 @@ For a shopping order, `web-evidence.json.gz` provides the displayed upper price 
 
 To execute logged actions afresh in native simulators, follow the simulator installation section of the [full guide](README.md) and run `bash scripts/tte.sh replay` with the raw archive and simulator resources available. This separate operation compares the observations after every action. It needs no model weights. [Audit totals](audit.json) include 5,909,740 logged actions. Shopping uses the specified binary checks on the modified instructions. Household tasks use modified PDDL goals. These scores are specific to those settings.
 
+A rerun in the same directory checks the original log bytes against the recorded digests and skips native execution for batches already verified under `runs/tte/audit/`. Extract to a new directory for a fresh run or to check a different simulator build. To test a sample first, use `"$TTE_PYTHON" -m tgte.tte_audit web table --replay 10`. It checks every tenth batch in a fixed order per model and writes the sample report under `runs/tte/audit/`. Only a full run writes the released replay totals.
+
 ## Trace a result
 
 Open [the task browser](cases.html) locally and choose English. It covers all 300 originals and 5,000 edits at the 32-pair budget cap. It opens the eye cream example in shopping and the apple example in household tasks. Select an edit to inspect all six agents, the per-round counts and the complete instruction. The trial labels identify exactly which round-one scores the chosen comparison strategy used. The browser works offline.

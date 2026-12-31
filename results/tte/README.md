@@ -124,6 +124,8 @@ bash scripts/tte.sh report
 
 离线复算核对的是已记录的观察和结果。需要从初始状态重新执行每个动作时，准备好下面两个原生环境和数据，再运行 `bash scripts/tte.sh replay`。回放逐步比较全部观察。首轮和复测的原生回放计数分别记录在 `ENV-阶段-replay.json` 中。
 
+同一目录下中断再启动时，程序先核对已有批次的原始轨迹摘要和 `runs/tte/audit/` 中的回放凭据，只重新执行尚未核对的批次。若更换模拟器版本或要从零开始复查，请把代码与轨迹解压到新目录。若只想先检查部分批次，可运行 `"$TTE_PYTHON" -m tgte.tte_audit web table --replay 10`，按每个模型的固定散列次序每十批取一批。抽样汇总写入 `runs/tte/audit/web-table-every-10.json`，不会覆盖全量汇总。
+
 ### 论文与图表
 
 [中文源文](../../paper/tte.md)与[英文源文](../../paper/tte_acl/main.tex)共用同一批统计。表格核对可直接用 Python 3.11 标准库。排版另建环境，使用 fontconfig、Pango、HarfBuzz 和字体子集库，安装 DejaVu Sans、DejaVu Serif、Noto Sans CJK SC 和 Noto Serif CJK SC。英文编译还需要 TeX Live 的 pdfLaTeX、BibTeX、推荐字体和常用 LaTeX 扩展包。ACL 格式文件随[英文稿](../../paper/tte_acl/README.md)提供。

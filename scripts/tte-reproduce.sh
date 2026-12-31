@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source scripts/runtime.sh
+export PYTHONOPTIMIZE=0  # Validation uses assertions.
 export TTE_PYTHON=${TTE_PYTHON:-.venv-tte/bin/python}
 export CUDA_VISIBLE_DEVICES=""
 if (( $# > 2 )) || [[ $# -ge 1 && ${1:-} != --trajectories ]] ||

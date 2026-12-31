@@ -114,7 +114,7 @@ def evaluate_functions(models, x):
 
 @dataclass
 class Basis:
-    """Centered source functions h = g + Z v, with Z'Z / A = I."""
+    """Project h onto g + Z v. With full retained rank, Z is centered and Z'Z / A = I."""
 
     models: list
     z: np.ndarray

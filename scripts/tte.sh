@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source scripts/runtime.sh
+export PYTHONOPTIMIZE=0  # Validation uses assertions.
 py=${TTE_PYTHON:-.venv/bin/python}
 mode=${1:-report}
 envs=(web alf)

@@ -630,3 +630,64 @@ def test_zero_forecast_partitions_absolute_loss_without_reweighting_parents():
         decompose(y, {"tte": p[0]})
     with pytest.raises(ValueError):
         decompose(y, {"tte": p + 1})
+
+
+@pytest.fixture
+def cached_replay(tmp_path, monkeypatch):
+    """Two recorded batches with successful native replay markers."""
+    import hashlib
+
+    from tgte import tte_audit
+    from tgte.core import write
+
+    work = tmp_path / "runs"
+    results = tmp_path / "results"
+    monkeypatch.setattr(tte_audit, "W", work)
+    monkeypatch.setattr(tte_audit, "R", results)
+    files = {}
+    for i in range(2):
+        part = f"web/base/q4/{i:04d}.json"
+        data = (work / part).with_suffix(".json.gz")
+        data.parent.mkdir(parents=True, exist_ok=True)
+        data.write_bytes(f"logged batch {i}".encode())
+        files[data.name] = hashlib.sha256(data.read_bytes()).hexdigest()
+        write(work / "audit" / part, dict(sha256=files[data.name], episodes=8, actions=13))
+    policy = dict(files=files, cost=dict(episodes=16, actions=26))
+    write(results / "web-base.json", dict(policies=dict(q4=policy)))
+    tte_audit.replay("web", "base", workers=1, every=1)
+    return tte_audit, data, work / "audit" / part, results / "web-base-replay.json"
+
+
+def test_replay_rechecks_raw_batches_and_markers_when_resuming(cached_replay):
+    from tgte.core import read, write
+
+    audit, log, marker, summary = cached_replay
+    before = summary.read_bytes()
+    archived = log.read_bytes()
+    log.write_bytes(b"changed after replay")
+    with pytest.raises(ValueError, match=log.name):
+        audit.replay("web", "base", workers=1, every=1)
+    log.unlink()
+    with pytest.raises(FileNotFoundError):
+        audit.replay("web", "base", workers=1, every=1)
+    log.write_bytes(archived)
+    write(marker, {**read(marker), "sha256": "0" * 64})
+    with pytest.raises(ValueError, match=marker.name):
+        audit.replay("web", "base", workers=1, every=1)
+    assert summary.read_bytes() == before
+
+
+def test_partial_replay_never_replaces_full_audit(cached_replay):
+    from tgte.core import read
+
+    audit, _, _, summary = cached_replay
+    before = summary.read_bytes()
+    assert read(summary)["totals"] == dict(episodes=16, actions=26)
+    audit.replay("web", "base", workers=1, every=2)
+    sample = read(audit.W / "audit" / "web-base-every-2.json")
+    assert sample["blocks"] == 1 and sample["totals"] == dict(episodes=8, actions=13)
+    assert summary.read_bytes() == before
+    for workers, every in [(0, 1), (1, 0), (1, -1)]:
+        with pytest.raises(ValueError):
+            audit.replay("web", "base", workers=workers, every=every)
+    assert summary.read_bytes() == before

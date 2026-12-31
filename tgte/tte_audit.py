@@ -101,13 +101,27 @@ def collect(env, stage, workers, portable=False):
     write(path, out)
 
 
+def check_trajectory(path, sha):
+    if hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+        raise ValueError(f"{path} does not match the recorded trajectory")
+
+
+def replay_counts(audit, sha):
+    result = read(audit)
+    if result.pop("sha256", None) != sha:
+        raise ValueError(f"{audit} belongs to a different trajectory")
+    if set(result) != {"episodes", "actions"} or not all(type(v) is int and v > 0 for v in result.values()):
+        raise ValueError(f"Invalid native replay counts in {audit}")
+    return result
+
+
 def native_replay(args):
     env, todo = args
     with Browser("webshop" if env == "web" else "lete-alf") as browser:
         for path, audit, sha in todo:
-            assert hashlib.sha256(path.read_bytes()).hexdigest() == sha
+            check_trajectory(path, sha)
             if audit.exists():
-                assert read(audit)["sha256"] == sha
+                replay_counts(audit, sha)
                 continue
             rows = load_gzip(path)["rows"]
             cmds = [
@@ -126,6 +140,8 @@ def native_replay(args):
 
 
 def replay(env, stage, workers, every, ready=False):
+    if every < 1 or workers < 1:
+        raise ValueError("Both worker count and replay stride must be positive")
     tasks = []
     if ready:
         # Only consume complete blocks. Partial runs never publish a final audit.
@@ -146,7 +162,16 @@ def replay(env, stage, workers, every, ready=False):
             path = W / env / stage / alias / file
             audit = W / "audit" / env / stage / alias / file.replace(".gz", "")
             tasks.append((path, audit, sha))
-    outstanding = [t for t in tasks if not t[1].exists()]
+    outstanding = []
+    summary = Counter()
+    for path, audit, sha in tasks:
+        if not audit.exists():
+            outstanding.append((path, audit, sha))
+            continue
+        # A previous pass certifies only the original bytes. Even when all markers
+        # exist we must reject a deleted, replaced or truncated trajectory.
+        check_trajectory(path, sha)
+        summary.update(replay_counts(audit, sha))
     if outstanding:
         with ProcessPoolExecutor(workers) as pool:
             list(
@@ -155,19 +180,19 @@ def replay(env, stage, workers, every, ready=False):
                     [(env, outstanding[j::workers]) for j in range(min(workers, len(outstanding)))],
                 )
             )
-    summary = Counter()
-    for _, audit, sha in tasks:
-        result = read(audit)
-        assert result.pop("sha256") == sha
-        summary.update(result)
+    for _, audit, sha in outstanding:
+        summary.update(replay_counts(audit, sha))
     if ready:
         print("Completed blocks", len(tasks), summary, flush=True)
         return
+    report = R / f"{env}-{stage}-replay.json"
     if every == 1:
         for key in ("episodes", "actions"):
             assert summary[key] == sum(s["cost"][key] for s in inventory.values())
+    else:
+        report = W / "audit" / f"{env}-{stage}-every-{every}.json"
     write(
-        R / f"{env}-{stage}-replay.json",
+        report,
         dict(
             totals=summary,
             every=every,
@@ -178,6 +203,8 @@ def replay(env, stage, workers, every, ready=False):
 
 
 if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Run without -O so validation checks remain active.")
     p = argparse.ArgumentParser()
     p.add_argument("env", choices=["web", "alf"])
     p.add_argument("stage", choices=STAGES)
@@ -188,7 +215,9 @@ if __name__ == "__main__":
         "--ready", action="store_true", help="Replay available blocks without publishing a total"
     )
     a = p.parse_args()
-    if a.replay or a.ready:
+    if a.workers < 1 or (a.replay is not None and a.replay < 1):
+        p.error("Both worker count and replay stride must be positive")
+    if a.replay is not None or a.ready:
         replay(a.env, a.stage, a.workers, a.replay or 1, a.ready)
     else:
         collect(a.env, a.stage, a.workers, a.portable)
