@@ -86,6 +86,43 @@ def test_menu_inputs_and_seeds():
         assert a["instruction"] == b["instruction"] and a["repeat"] == b["repeat"]
 
 
+@pytest.mark.parametrize(("env", "cap"), [("web", 48), ("alf", 24)])
+def test_raw_sampling_check_distinguishes_token_limits_and_checks_receipts(tmp_path, env, cap):
+    import gzip
+    import json
+    from hashlib import sha256
+
+    from scripts.tte_verify_sampling import check_block
+    from tgte.core import digest
+    from tgte.tte_run import SETTINGS
+
+    row = next(blocks(env, "g4", "retest"))[1][0]
+    seed = int(digest([row["seed"], 0])[:15], 16)
+    step = dict(input_tokens=16384 - cap, output_tokens=cap, truncated=0, seed=seed)
+    row["steps"] = [step]
+    block = dict(rows=[row], settings=SETTINGS, env=env, stage="retest", policy="g4", gpu="3")
+    path = tmp_path / "log.json.gz"
+    receipt = tmp_path / "log.json"
+
+    def run(count=1):
+        data = gzip.compress(json.dumps(block).encode())
+        path.write_bytes(data)
+        expected = sha256(data).hexdigest()
+        receipt.write_text(json.dumps(dict(sha256=expected, episodes=1, actions=count)))
+        return check_block(path, expected, env, "g4", "retest", [], [], receipt)
+
+    device, totals, longest = run()
+    assert device == "3" and longest == 16384 - cap
+    assert totals["truncated_turns"] == 0 and totals["output_at_limit"] == 1
+    with pytest.raises(AssertionError):
+        run(count=2)
+    for field in ("input_tokens", "output_tokens", "seed"):
+        step[field] += 1
+        with pytest.raises(AssertionError):
+            run()
+        step[field] -= 1
+
+
 def test_new_destination_is_explicit():
     path = "train/any-Apple-None-SinkBasin-10/game.tw-pddl"
     assert unpack_edit(path, ["heat"]) == ("Apple", "SinkBasin", ["heat"])

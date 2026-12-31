@@ -1,0 +1,168 @@
+{
+  "web": {
+    "blocks": 2520,
+    "episodes": 403200,
+    "actions": 2892721,
+    "input_tokens": 4395023769,
+    "output_tokens": 23504343,
+    "truncated": 0,
+    "truncated_turns": 0,
+    "output_at_limit": 6072,
+    "longest_input": 10255,
+    "output_limit": 48,
+    "by_model": {
+      "q4": {
+        "blocks": 420,
+        "episodes": 67200,
+        "actions": 469455,
+        "input_tokens": 661259151,
+        "output_tokens": 3399861,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 28
+      },
+      "q8": {
+        "blocks": 420,
+        "episodes": 67200,
+        "actions": 569444,
+        "input_tokens": 1156146748,
+        "output_tokens": 4501100,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 4
+      },
+      "l3": {
+        "blocks": 420,
+        "episodes": 67200,
+        "actions": 695290,
+        "input_tokens": 949500570,
+        "output_tokens": 6334686,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 4931
+      },
+      "l8": {
+        "blocks": 420,
+        "episodes": 67200,
+        "actions": 579697,
+        "input_tokens": 968388382,
+        "output_tokens": 4530428,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 1022
+      },
+      "g4": {
+        "blocks": 420,
+        "episodes": 67200,
+        "actions": 267912,
+        "input_tokens": 282203403,
+        "output_tokens": 2266652,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 50
+      },
+      "g12": {
+        "blocks": 420,
+        "episodes": 67200,
+        "actions": 310923,
+        "input_tokens": 377525515,
+        "output_tokens": 2471616,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 37
+      }
+    }
+  },
+  "alf": {
+    "blocks": 888,
+    "episodes": 105600,
+    "actions": 3017019,
+    "input_tokens": 3159372419,
+    "output_tokens": 20861781,
+    "truncated": 0,
+    "truncated_turns": 0,
+    "output_at_limit": 2880,
+    "longest_input": 2842,
+    "output_limit": 24,
+    "by_model": {
+      "q4": {
+        "blocks": 148,
+        "episodes": 17600,
+        "actions": 497012,
+        "input_tokens": 532529021,
+        "output_tokens": 3282088,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 136
+      },
+      "q8": {
+        "blocks": 148,
+        "episodes": 17600,
+        "actions": 433256,
+        "input_tokens": 461543696,
+        "output_tokens": 3346211,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 0
+      },
+      "l3": {
+        "blocks": 148,
+        "episodes": 17600,
+        "actions": 527931,
+        "input_tokens": 522759425,
+        "output_tokens": 3338787,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 252
+      },
+      "l8": {
+        "blocks": 148,
+        "episodes": 17600,
+        "actions": 517766,
+        "input_tokens": 523803334,
+        "output_tokens": 3785035,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 2427
+      },
+      "g4": {
+        "blocks": 148,
+        "episodes": 17600,
+        "actions": 522235,
+        "input_tokens": 566860689,
+        "output_tokens": 3820288,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 65
+      },
+      "g12": {
+        "blocks": 148,
+        "episodes": 17600,
+        "actions": 518819,
+        "input_tokens": 551876254,
+        "output_tokens": 3289372,
+        "truncated": 0,
+        "truncated_turns": 0,
+        "output_at_limit": 0
+      }
+    }
+  },
+  "total": {
+    "blocks": 3408,
+    "episodes": 508800,
+    "actions": 5909740,
+    "input_tokens": 7554396188,
+    "output_tokens": 44366124,
+    "truncated": 0,
+    "truncated_turns": 0,
+    "output_at_limit": 8952,
+    "unique_episode_seeds": 508800,
+    "unique_action_seeds": 5909740
+  },
+  "devices": {
+    "0": 139400,
+    "1": 111520,
+    "2": 117240,
+    "3": 140640
+  }
+}
