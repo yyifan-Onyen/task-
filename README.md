@@ -1,3 +1,15 @@
+# TTE · 任务编辑经验能否跨智能体迁移？
+
+[中文论文](paper/TTE.pdf) · [英文论文](paper/TTE-ACL.pdf) · [实验总结](docs/experiment/2026-12-31-tte-summary.md) · [离线结果页](results/tte/index.html) · [复现指南](results/tte/README.md) · [逐项记录](docs/experiment/README.md)
+
+四张 A100、六个冻结模型在 WebShop 与 ALFWorld 完成 508,800 次作答。300 道原题和 5,000 个改法都做了首轮采样与独立复测。5,909,740 个动作已用模拟器逐步回放。按模型和整族留出两种方式执行迁移分析、未见模型实验、五档预算与消融。
+
+**相同作答次数下，试做共享模型筛出的候选，比用其他题校准新模型更接近一半成功。** 整族留出、32 对校准的预算下，购物的平均偏差由 0.4017 降至 0.3808，家务由 0.4471 降至 0.4327。与把全部次数用于随机试做相比，只有购物的优势明确。两环境均未显示难度增量比直接预测改后成功率更易迁移。
+
+按[轻量环境说明](results/tte/README.md)准备好 Python 3.11 后，`bash scripts/tte-reproduce.sh` 可在 CPU 上重建预测、选择、统计与曲线，核对中英文表格。有完整轨迹时加 `--trajectories`。原始轨迹保存在 `runs/tte/`。
+
+---
+
 # LETE · WebShop 与 ALFWorld
 
 [论文 PDF](paper/LETE.pdf) · [论文源文](paper/lete.md) · [完整结论](docs/experiment/2026-12-30-lete-summary.md) · [逐项记录](docs/experiment/README.md) · [结果与复算](results/lete/README.md)
