@@ -492,3 +492,22 @@ def test_independent_summary_check_resamples_aligned_parent_differences():
     assert np.allclose(v[1, 1:], np.percentile([0.25, 0.25, -0.25, 1 / 12], [2.5, 97.5]))
     assert np.allclose(x["tte", "dev"][1], 0)
     assert np.allclose(x["structural", "dev"][2], 0)
+
+
+def test_dashboard_compares_each_method_with_tte_for_the_same_model_and_task():
+    from scripts.tte_dashboard import switching
+
+    def obs(a, p, m, j, d):
+        return dict(holdout="family", k="32", model=a, parent=p, method=m, j=j, deviation=d)
+
+    rows = [
+        obs("q4", "1", "tte", 1, 0.125),
+        obs("q8", "1", "tte", 2, 0.5),
+        obs("q8", "1", "target", 1, 0.125),
+        obs("q4", "1", "target", 2, 0.25),
+    ]
+    z = switching(rows)["family"]["32"]
+    assert z["macro"]["target"] == [0, 1, 1, 0]
+    assert z["q8"]["target"] == [0, 0, 1, 0]
+    with pytest.raises(AssertionError):
+        switching(rows[:-1])

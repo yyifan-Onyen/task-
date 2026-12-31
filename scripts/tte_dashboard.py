@@ -1,6 +1,8 @@
 """Generate a portable Chinese results browser from audited TTE statistics only."""
 
+import csv
 import json
+from collections import defaultdict
 from pathlib import Path
 
 from tgte.core import read
@@ -8,7 +10,7 @@ from tgte.tte_panel import ALIASES, BUDGETS, SPLITS
 from tgte.tte_pool import R
 from tgte.tte_select import METHODS
 
-METRICS = ("deviation", "moderate", "prediction_mae")
+METRICS = ("deviation", "moderate", "prediction_mae", "prediction_mse")
 COSTS = (
     "target",
     "evaluation",
@@ -55,6 +57,31 @@ def reduce_row(row):
     ]
 
 
+def switching(rows):
+    """Count changed edits and changes in distance, comparing the same test parent."""
+    by_method = defaultdict(dict)
+    for r in rows:
+        group = (r["holdout"], r["k"], r["method"])
+        key = r["model"], r["parent"]
+        assert key not in by_method[group]
+        by_method[group][key] = (int(r["j"]), float(r["deviation"]))
+    stats = {}
+    for (s, k, m), cases in by_method.items():
+        if m == "tte":
+            continue
+        ref = by_method[s, k, "tte"]
+        assert ref.keys() == cases.keys()
+        stage = stats.setdefault(s, {}).setdefault(k, {})
+        for key, (j, d) in cases.items():
+            idx, dev = ref[key]
+            assert j != idx or dev == d
+            bucket = 0 if j == idx else 1 if dev < d else 2 if dev > d else 3
+            for name in (key[0], "macro"):
+                counts = stage.setdefault(name, {}).setdefault(m, [0, 0, 0, 0])
+                counts[bucket] += 1
+    return stats
+
+
 def environment(env):
     raw = read(R / f"{env}-results.json")
     assert set(NAMES) == set(METHODS)
@@ -66,15 +93,40 @@ def environment(env):
         for s in SPLITS
     }
     transfer = read(R / f"{env}-transfer.json")
+    coverage = read(R / f"{env}-coverage.json")
+    menus = {"macro": coverage["menus"]["all"], **coverage["models"]}
+    data["unavailable"] = {
+        a: [round(d["statistics"]["retest_no_moderate"]["point"] * d["pairs"]), d["pairs"]]
+        for a, d in menus.items()
+    }
+    with (R / f"{env}-choices.csv").open(newline="") as f:
+        data["switches"] = switching(csv.DictReader(f))
+    for s, stages in read(R / f"{env}-decisions.json").items():
+        for k, models in stages.items():
+            for a, record in models.items():
+                for key, counts in record["contrasts"].items():
+                    if key.startswith("tte_minus_"):
+                        assert data["switches"][s][k][a][key.removeprefix("tte_minus_")] == [
+                            counts[x] for x in ("identical", "closer", "farther", "changed_tied")
+                        ]
     fields = ["absolute", "delta", "gap", "rank", "both_zero"]
     data["transfer"] = {}
     for mode in ["first", "second", "sixteen"]:
         group = transfer[mode]
         rows = {**group["average"], **group["pairs"]}
         data["transfer"][mode] = {
-            k: [*[triple(v[m]) for m in fields], v.get("counts", {}).get("variable")]
+            k: [
+                *[triple(v[m]) for m in fields],
+                v.get("counts", {}).get(
+                    "variable", coverage["correlations"][mode].get(k, {}).get("variable")
+                ),
+            ]
             for k, v in rows.items()
         }
+    data["defined"] = {
+        mode: {k: x["defined"]["gap"] for k, x in row.items()}
+        for mode, row in coverage["correlations"].items()
+    }
     return data
 
 

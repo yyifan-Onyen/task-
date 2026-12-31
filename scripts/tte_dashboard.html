@@ -103,6 +103,7 @@ footer{border-top:1px solid var(--line);padding-top:15px;display:grid;gap:5px}
     </div>
     <div id="focus" aria-live="polite"></div>
   </div>
+  <p class="datum note" id="changes" aria-live="polite"></p>
 </section>
 <section>
   <div class="heading">
@@ -111,13 +112,14 @@ footer{border-top:1px solid var(--line);padding-top:15px;display:grid;gap:5px}
       <option value="1">平均绝对偏差 ↓</option>
       <option value="2">适中比例 ↑</option>
       <option value="3">全部改法预测 MAE ↓</option>
+      <option value="4">全部改法预测 MSE ↓</option>
     </select></label>
   </div>
   <div class="scroller"><table aria-label="逐方法分数和配对差值"><thead id="methodHead"></thead><tbody id="methods"></tbody></table></div>
   <p class="note" id="methodNote"></p>
   <details><summary>各项开销和数据来源</summary>
     <p>目标开销合计校准原题、校准改题、测试原题与候选试做。相同原题只计算一次八次作答。独立复测另列。各行是单个目标模型在一折中单独运行时所需的次数，跨预算和方法会复用已采集的记录。</p>
-    <p>直接搬用、源实测平均及其试做版本额外访问源模型在测试题上的候选成绩。它们和只使用训练题的拟合方法所需的源数据不同。随机和不做个性化校准的方法可能没有用满目标预算。名称含“试做”的方法用剩余预算给候选排序。</p>
+    <p>直接搬用、源实测平均及其试做版本额外访问源模型在测试题上的候选成绩。它们和只使用训练题的拟合方法所需的源数据不同。随机和不做个性化校准的方法可能没有用满目标预算。名称含“试做”的方法先排序，再用剩余预算实测排在前面的候选。</p>
     <p>“直接预测成功率”和 TTE 使用相同的任务特征、原题分数及校准样本。“仅结构特征的增量”将原题得分移出共享函数和方向函数，使用它构造标签、校准残差及最终成功率。</p>
     <div class="scroller"><table aria-label="作答成本拆分"><thead><tr><th>方法</th><th>校准原题</th><th>校准改题</th><th>测试原题</th><th>候选试做</th><th>目标合计</th><th>独立评测</th><th>源训练题</th><th>源测试题</th></tr></thead><tbody id="costs"></tbody></table></div>
   </details>
@@ -129,7 +131,7 @@ footer{border-top:1px solid var(--line);padding-top:15px;display:grid;gap:5px}
   </div>
   <p class="small" id="pairNote" style="margin-bottom:10px"></p>
   <div class="scroller"><table aria-label="模型对之间的相关系数"><thead><tr><th>模型对</th><th>改后相关</th><th>增量相关</th><th>增量减改后</th><th>差值 95% 区间</th><th>同题秩相关</th><th>可算秩相关的题数</th><th>共同全错</th></tr></thead><tbody id="pairs"></tbody></table></div>
-  <p class="note">改后成功率与难度增量用 Pearson 相关，增量等于原题成功率减去改题成功率。同一道题中的改法排序用 Spearman 相关，任一侧无差异时跳过。共同全错是两个模型对同一改法都没有成功的比例。合并轮次只用于可靠性检查。</p>
+  <p class="note">改后成功率与难度增量用 Pearson 相关，增量等于原题成功率减去改题成功率。同一道题中的改法排序用 Spearman 相关，任一侧无差异时跳过。前三行的题数按模型对与原题的组合累计。共同全错指两个模型对同一改法都没有成功，在所有模型对上计算。合并轮次只用于可靠性检查。</p>
 </section>
 </main>
 <footer class="small">
@@ -152,7 +154,7 @@ const names = D.names;
 let selected=32;
 for(const [id,title] of Object.entries(models)) el("model").add(new Option(title,id));
 for(const [id,title] of Object.entries(names)) if(id!=="tte") el("baseline").add(new Option(title,id));
-el("baseline").value="absolute";
+el("baseline").value="probe_shared";
 el("total").textContent="6 个模型  ·  "+integer(D.episodes)+" 次作答  ·  "+integer(D.actions)+" 个动作";
 for(const k of budgets){
   const btn=document.createElement("button");
@@ -215,7 +217,7 @@ function table(){
   const format=n=>isRate?pct(n):decimal(n);
   const diff=n=>isRate?signed(100*n,2):signed(n);
   const ci=(lo,hi)=>isRate?range(100*lo,100*hi,2):range(lo,hi);
-  const name=["","偏差","适中比例","预测 MAE"][m];
+  const name=["","偏差","适中比例","预测 MAE","预测 MSE"][m];
   const choice=value("baseline");
   el("methodHeading").textContent=selected+" 对校准预算下的"+name;
   el("methodHead").innerHTML="<tr><th>方法</th><th>"+name+"</th><th>95% 区间"+(isRate?"（%）":"")+"</th><th>TTE 减对照"+(isRate?"（百分点）":"")+"</th><th>差值 95% 区间</th><th>目标作答</th><th>源作答</th></tr>";
@@ -234,12 +236,13 @@ function table(){
   }
   el("methods").innerHTML=body.join("");
   el("costs").innerHTML=cost.join("");
-  const text=["","偏差越低越好。","适中指八次中成功二至六次，含端点。比例越高越好。","MAE 衡量所有测试改法上的成功率预测误差，越低越好。试做策略不预测完整菜单，故另列在开销表。"][m];
+  const text=["","偏差越低越好。","适中指八次中成功二至六次，含端点。比例越高越好。","MAE 为全部改法成功率预测的平均绝对误差。","MSE 为全部改法成功率预测的均方误差，对较大误差更敏感。"][m]+(m>=3?"预测误差越低越好。试做策略未预测完整菜单，另列在开销表。":"");
   el("methodNote").textContent=text+"差值为 TTE 减该行方法。绿色和红色分别表示区间全在有利或不利于 TTE 的一侧。源作答合计训练和测试题开销。";
 }
 function correlations(){
   const chosen=value("model");
-  const totals={all:"全部 15 对",across:"跨族 12 对",family:"同族 3 对"};
+  const n=D[value("env")].defined[value("mode")];
+  const totals={all:"全部 "+n.all+"/15 对",across:"跨族 "+n.across+"/12 对",family:"同族 "+n.family+"/3 对"};
   const results=D[value("env")].transfer[value("mode")];
   const html=[];
   for(const [id,v] of Object.entries(results)){
@@ -251,11 +254,15 @@ function correlations(){
     html.push('<tr class="'+(id==="all"?"hilite":"")+'"><td>'+title+"</td><td>"+val(0)+"</td><td>"+val(1)+"</td><td>"+(v[2]?signed(v[2][0],3):"—")+'</td><td class="ci">'+ci+"</td><td>"+val(3)+"</td><td>"+(v[5]??"—")+"</td><td>"+pct(v[4]?.[0])+"</td></tr>");
   }
   el("pairs").innerHTML=html.join("");
-  el("pairNote").textContent="前三行始终汇总六模型。"+(chosen==="macro"?"下方列出全部模型对。":"下方只列包含 "+models[chosen]+" 的模型对。")+"相关分析按环境和作答轮次计算，与留出方式和校准预算无关。";
+  el("pairNote").textContent="前三行标出能计算相关差的模型对数。"+(n.all<15?"本轮 Llama 3.2 3B 的成绩没有变化，涉及它的相关系数无定义。":"")+(chosen==="macro"?"下方列出全部模型对。":"下方只列包含 "+models[chosen]+" 的模型对。")+"相关分析与留出方式和校准预算无关。";
 }
 function render(){
   for(const b of el("budget").children) b.setAttribute("aria-pressed",Number(b.value)===selected);
   const rows=current()[selected],base=value("baseline"),v=rows[base][1],ref=rows.tte[1];
+  const context=D[value("env")];
+  const [unavailable,total]=context.unavailable[value("model")];
+  const [same,better,worse,tie]=context.switches[value("split")][selected][value("model")][base];
+  el("changes").textContent="共 "+integer(total)+" 组模型与原题，TTE 与对照选中相同改法 "+integer(same)+" 组。选择不同时，TTE 更接近 50% 的有 "+integer(better)+" 组，更远的有 "+integer(worse)+" 组，等距的有 "+integer(tie)+" 组。全部菜单中，有 "+integer(unavailable)+" 组在复测时没有任何改法成功 2 至 6 次。";
   el("other").textContent="□  "+names[base];
   el("focus").innerHTML='<div><p class="small">TTE 平均绝对偏差 · '+selected+' 对校准</p><strong class="teal">'+decimal(ref[0])+'</strong><p class="small">95% 区间 '+range(ref[1],ref[2])+'</p></div>'+
     '<div class="item"><span>'+names[base]+'</span><b class="orange">'+decimal(v[0])+'</b></div>'+

@@ -1,0 +1,73 @@
+{
+  "web": {
+    "parents": 200,
+    "edits": 4000,
+    "replays": {
+      "base": {
+        "episodes": 9600,
+        "actions": 61536
+      },
+      "table": {
+        "episodes": 192000,
+        "actions": 1385550
+      },
+      "rebase": {
+        "episodes": 9600,
+        "actions": 61840
+      },
+      "retest": {
+        "episodes": 192000,
+        "actions": 1383795
+      }
+    },
+    "decisions": 252000,
+    "generated_tasks": 2400,
+    "conditions": 1260,
+    "summary_rows": 8260
+  },
+  "alf": {
+    "parents": 100,
+    "edits": 1000,
+    "replays": {
+      "base": {
+        "episodes": 4800,
+        "actions": 133856
+      },
+      "table": {
+        "episodes": 48000,
+        "actions": 1375346
+      },
+      "rebase": {
+        "episodes": 4800,
+        "actions": 133207
+      },
+      "retest": {
+        "episodes": 48000,
+        "actions": 1374610
+      }
+    },
+    "decisions": 126000,
+    "generated_tasks": 1200,
+    "conditions": 1260,
+    "summary_rows": 8260
+  },
+  "unique_seeds": 508800,
+  "devices": {
+    "0": 139400,
+    "1": 111520,
+    "2": 117240,
+    "3": 140640
+  },
+  "totals": {
+    "episodes": 508800,
+    "seconds": 210530.8443361392,
+    "wins": 76599,
+    "timeouts": 199944,
+    "actions": 5909740,
+    "input_tokens": 7554396188,
+    "output_tokens": 44366124,
+    "truncated": 0,
+    "truncated_turns": 0
+  },
+  "gpu_hours": 58.480790093372
+}
