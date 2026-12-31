@@ -11,6 +11,7 @@ if (( $# > 1 )) || [[ -n ${1:-} && $1 != --trajectories ]]; then
 fi
 
 if [[ -f SHA256SUMS ]]; then sha256sum --quiet -c SHA256SUMS; fi
+"$TTE_PYTHON" -IS scripts/tte_verify.py
 if [[ ${1:-} == --trajectories ]]; then
     if [[ -f TRAJECTORIES.sha256 ]]; then sha256sum --quiet -c TRAJECTORIES.sha256; fi
     for env in web alf; do

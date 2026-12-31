@@ -261,6 +261,35 @@ def test_budget_probes_are_counted_and_actually_compared():
         assert np.array_equal(result, counts > 0)
 
 
+def test_standalone_audit_recovers_all_schedules_from_actual_prefixes():
+    from scripts.tte_verify import METHODS as EXPECTED
+    from scripts.tte_verify import accounting
+    from tgte.tte_select import METHODS, allocate, cost
+
+    assert EXPECTED == set(METHODS)
+    for n, width in [(40, 20), (20, 10)]:
+        pairs = [(i % n, i // n) for i in range(64)]
+        for ns in [4, 5]:
+            for k in BUDGETS:
+                for m in METHODS:
+                    bill, slots = accounting(m, width, n, pairs[:k], ns)
+                    assert bill == cost(m, k, n, n, 3 * n, width, ns)
+                    assert slots == allocate(bill["candidates"] // 8, n).tolist()
+
+
+def test_standalone_ranking_never_accesses_an_unpaid_trial():
+    from scripts.tte_verify import select
+
+    order, scores = [2, 0, 3, 1], [0.0, 0.125, 0.375, 0.625]
+    read = {2: 0.75, 3: 0.25}
+    assert select(scores, order, 0, None) == 2
+    assert select(scores, order, 2, read.__getitem__) == 2
+    read[3] = 0.5
+    assert select(scores, order, 2, read.__getitem__) == 3
+    with pytest.raises(KeyError):
+        select(scores, order, 3, read.__getitem__)
+
+
 def test_group_sensitivity_weights_preserve_design():
     from tgte.tte_robust import sample_weights
 
