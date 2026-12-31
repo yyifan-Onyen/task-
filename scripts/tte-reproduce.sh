@@ -5,8 +5,9 @@ cd "$(dirname "$0")/.."
 source scripts/runtime.sh
 export TTE_PYTHON=${TTE_PYTHON:-.venv-tte/bin/python}
 export CUDA_VISIBLE_DEVICES=""
-if (( $# > 1 )) || [[ -n ${1:-} && $1 != --trajectories ]]; then
-    echo "Usage: bash scripts/tte-reproduce.sh [--trajectories]" >&2
+if (( $# > 2 )) || [[ $# -ge 1 && ${1:-} != --trajectories ]] ||
+   [[ $# -eq 2 && $2 != web && $2 != alf ]]; then
+    echo "Usage: bash scripts/tte-reproduce.sh [--trajectories [web|alf]]" >&2
     exit 2
 fi
 
@@ -14,7 +15,10 @@ if [[ -f SHA256SUMS ]]; then sha256sum --quiet -c SHA256SUMS; fi
 "$TTE_PYTHON" -IS scripts/tte_verify.py
 if [[ ${1:-} == --trajectories ]]; then
     if [[ -f TRAJECTORIES.sha256 ]]; then sha256sum --quiet -c TRAJECTORIES.sha256; fi
-    for env in web alf; do
+    envs=(web alf)
+    if [[ -n ${2:-} ]]; then envs=("$2"); fi
+    for env in "${envs[@]}"; do
+        if [[ -f TRAJECTORIES-$env.sha256 ]]; then sha256sum --quiet -c "TRAJECTORIES-$env.sha256"; fi
         for stage in base table rebase retest; do
             echo "Reconstructing $env $stage from its logs"
             "$TTE_PYTHON" -m tgte.tte_audit "$env" "$stage" --portable --workers "${TTE_WORKERS:-5}"

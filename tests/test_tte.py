@@ -487,11 +487,16 @@ def test_portable_package_includes_native_implementations_and_records_permission
     from pathlib import Path
     from zipfile import ZipFile
 
-    from scripts.tte_pack import add, dependencies
+    from scripts.tte_pack import add, build, dependencies
 
     files = dependencies([Path("tgte/native.py"), Path("tgte/tte_run.py")])
     assert {Path("scripts/download.py"), Path("tgte/lete_house.py"), Path("tgte/house.py")} <= files
     out = tmp_path / "test.zip"
+    with pytest.raises(ValueError):
+        build(out, environment="web")
+    with pytest.raises(ValueError):
+        build(out, raw=True, environment="../escape")
+    assert not out.exists()
     with ZipFile(out, "w") as archive:
         add(archive, Path("scripts/tte.sh"), b"test")
         with pytest.raises(AssertionError):

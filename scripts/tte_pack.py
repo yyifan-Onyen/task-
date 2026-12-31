@@ -117,16 +117,18 @@ python3.11 -m venv .venv-tte
 bash scripts/tte-reproduce.sh
 ```
 
-完整轨迹单独打包。将两个包解压至同一父目录，合并 TTE 文件夹后，改用 `bash scripts/tte-reproduce.sh --trajectories` 可先从动作与观察重算逐次得分。此过程无需下载权重。通过原生模拟器重新执行动作的步骤见复现指南。
+完整轨迹单独打包。可使用合并包，或使用购物与家务两个分包。将代码和轨迹解压至同一父目录，合并 TTE 文件夹后，改用 `bash scripts/tte-reproduce.sh --trajectories` 可先从动作与观察重算逐次得分。此过程无需下载权重。通过原生模拟器重新执行动作的步骤见复现指南。
 
 此包包含 TTE 代码及其用到的旧模块和先导输入。GOAL.md 为研究设计的只读快照，历史文件中的链接可能指向完整仓库中的其他实验。重跑推理时，模型权重、原生模拟器、商品库和房间数据需按各自的授权准备。
 """
     yield Path("README.md"), guide.encode()
 
 
-def trajectories():
+def trajectories(environment=None):
+    sizes = {"web": 2520, "alf": 888}
+    envs = list(sizes) if environment is None else [environment]
     n = 0
-    for env in ["web", "alf"]:
+    for env in envs:
         for stage in ["base", "table", "rebase", "retest"]:
             d = read(R / f"{env}-{stage}.json")
             for alias, policy in d["policies"].items():
@@ -136,7 +138,16 @@ def trajectories():
                     assert hashlib.sha256(data).hexdigest() == expected, p
                     yield p, data
                     n += 1
-    assert n == 2 * (60 + 1200 + 42 + 402)
+    assert n == sum(sizes[env] for env in envs)
+    if environment:
+        guide = f"""# TTE · {"WebShop" if environment == "web" else "ALFWorld"}
+
+本包为 {n:,} 个原始批次。与代码包解压至同一父目录后，在 TTE 目录运行 `sha256sum --quiet -c TRAJECTORIES-{environment}.sha256`。准备好轻量环境后，`bash scripts/tte-reproduce.sh --trajectories {environment}` 从本包重算该环境的成绩，另一环境直接用已发布的成绩表，再复现两环境分析。合并两个环境分包后，使用 `bash scripts/tte-reproduce.sh --trajectories` 复查全部轨迹。
+
+Extract this archive and the code archive to the same parent directory. Use the instructions in `results/tte/REPLICATION.md` to verify the logs. The combined archive and the pair of environment archives contain identical episode batches.
+"""
+        yield Path(f"TRAJECTORIES-{environment}.md"), guide.encode()
+        return
     yield (
         Path("TRAJECTORIES.md"),
         """# 原始轨迹
@@ -155,17 +166,20 @@ def add(z, path, data):
     z.writestr(item, data)
 
 
-def build(out, raw=False):
+def build(out, raw=False, environment=None):
     if out.suffix.lower() != ".zip":
         raise ValueError("Output must be a ZIP archive")
+    if environment is not None and (not raw or environment not in ("web", "alf")):
+        raise ValueError("An environment selects a subset of the trajectory archive only")
     audit = read(R / "audit.json")
     assert audit["unique_seeds"] == 508800
     out.parent.mkdir(parents=True, exist_ok=True)
-    checksum = Path("TRAJECTORIES.sha256" if raw else "SHA256SUMS")
+    suffix = f"-{environment}" if environment else ""
+    checksum = Path(f"TRAJECTORIES{suffix}.sha256" if raw else "SHA256SUMS")
     tmp = out.with_suffix(".zip.tmp")
     files = {}
     with ZipFile(tmp, "w", compression=ZIP_DEFLATED, compresslevel=7) as z:
-        for path, data in trajectories() if raw else documents():
+        for path, data in trajectories(environment) if raw else documents():
             assert path not in files
             files[path] = hashlib.sha256(data).hexdigest()
             add(z, path, data)
@@ -182,5 +196,8 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("out", type=Path)
     p.add_argument("--trajectories", action="store_true")
+    p.add_argument("--environment", choices=("web", "alf"))
     args = p.parse_args()
-    build(args.out, args.trajectories)
+    if args.environment and not args.trajectories:
+        p.error("Use --environment with --trajectories")
+    build(args.out, args.trajectories, args.environment)

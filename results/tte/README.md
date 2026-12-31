@@ -118,6 +118,8 @@ bash scripts/tte.sh report
 
 把代码包和轨迹包解压至同一父目录，两个包都有 `TTE/` 这一层。进入目录，安装上面的 CPU 依赖，执行 `bash scripts/tte-reproduce.sh --trajectories`。轨迹包中的文件列表为 `TRAJECTORIES.sha256`。此入口先核对 3,408 个批次的任务、改法、模型版本、种子、停止条件、动作解析、记录的最终状态和逐次得分，再从这八张成绩表开始拟合。可用 `TTE_WORKERS` 指定并行读取进程数。
 
+轨迹也可以按环境下载。购物分包有 2,520 个批次，家务分包有 888 个批次，合起来与完整包的批次逐字节相同。只解压一个分包时，用 `bash scripts/tte-reproduce.sh --trajectories web` 或 `bash scripts/tte-reproduce.sh --trajectories alf` 指定从哪个环境的日志重算。另一环境从成绩表开始。两个分包都解压后可省略环境名。
+
 购物评分读取实际订单中的商品编号和选项。精简表对每道原题及其全部改法生成词表，只保留最高标价和标题、特性、描述中相关词的顺序。无关词之间连续的一段记作一个间隔，避免拼出原来不存在的短语。生成时对 13,631 个原题与已购商品组合，逐一核对每个字段对所有相关词组的匹配结果。可在具备原商品库与轨迹的副本里用 `"$TTE_PYTHON" -m tgte.tte_evidence` 重建并比对。训练和选择不读精简表。家务直接读取最后一个状态的 `won` 标志。
 
 离线复算核对的是已记录的观察和结果。需要从初始状态重新执行每个动作时，准备好下面两个原生环境和数据，再运行 `bash scripts/tte.sh replay`。回放逐步比较全部观察。首轮和复测的原生回放计数分别记录在 `ENV-阶段-replay.json` 中。
@@ -140,7 +142,7 @@ python3.11 paper/tte_zh_tables.py
 
 ### 生成复算包
 
-在带完整成果的仓库副本运行 `"$TTE_PYTHON" -m scripts.tte_pack TTE.zip`。同时拥有原始轨迹时，运行 `"$TTE_PYTHON" -m scripts.tte_pack TTE-trajectories.zip --trajectories`。压缩包不包含模型权重、原生模拟器或完整商品库。
+在带完整成果的仓库副本运行 `"$TTE_PYTHON" -m scripts.tte_pack TTE.zip`。同时拥有原始轨迹时，运行 `"$TTE_PYTHON" -m scripts.tte_pack TTE-trajectories.zip --trajectories`。单个环境的分包另取文件名，并在最后添加 `--environment web` 或 `--environment alf`。压缩包不包含模型权重、原生模拟器或完整商品库。
 
 ## 从模拟器重新采集
 
