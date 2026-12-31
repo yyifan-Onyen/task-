@@ -34,7 +34,7 @@ Suppose a designer wants a version each agent can solve about half the time. Reu
 
 Two questions determine whether this proposal is useful. First, estimating the change from an original score might be easier than predicting the edited score itself. Yet both quantities contain the same information once the original score is known. Second, improving estimates across a whole menu might also improve the choice of a single edit. The distinction matters when many edits fail outright. A predictor can reduce hundreds of small errors on obvious failures while missing the only candidate near 50\%.
 
-We study these questions in text environments derived from \web{} \citep{web} and \alf{} \citep{alf}. We construct each menu without using the agents' scores. We hold out both the test tasks and either one agent or a complete model family. Predictions, trial allocations and choices are fixed before a second round of 254,400 episodes. Measuring \emph{every} candidate again lets us compare prediction, ranking, selection and the range of difficulties actually observed on each menu.
+We study these questions in text environments derived from \web{} \citep{web} and \alf{} \citep{alf}. We construct each menu without using the agents' scores. We hold out both the test tasks and either one agent or a complete model family. In each environment we freeze predictions, trial allocations and choices before retesting. The retests total 254,400 episodes. Measuring \emph{every} candidate again lets us compare prediction, ranking, selection and the range of difficulties actually observed on each menu.
 
 \paragraph{RQ1. How transferable are edit effects?}
 We compare absolute success, changes from the original and agreement on the ranking of edits. We train matched predictors with both labels. In shopping, models trained on other families distinguish edits of a new task, but direct success prediction has lower mean absolute error. In household tasks, apparent gains depend on the target-only baseline and the loss function.
@@ -95,16 +95,16 @@ Set $\hat z=0$ at $K=0$. Our main estimator for transferring task edits (\tte{})
 and chooses the edit minimizing $|\hat p_e-0.5|$. A fixed hash order breaks ties independently of outcomes. Every method must choose one edit per task, even when all appear unsuitable.
 
 \paragraph{Structural specification.}
-We also fit the literal form $g(x,e)+z^\top v(x,e)$, excluding $b$ from the functions and their basis. The original score still enters the effect label, the calibration residual and the final subtraction. We call this variant \emph{structural} throughout. We fix both specifications before fitting the six-agent panel.
+The original design uses $g(x,e)+z^\top v(x,e)$, excluding $b$ from the functions and their basis. The original score still enters the effect label, the calibration residual and the final subtraction. We call this variant \emph{structural} throughout. We specified both versions before fitting the six-agent panel.
 
 \paragraph{Ablations.}
 To remove personalization we set $\hat z=0$. To remove the shared effect we set $g=0$ in calibration and prediction, keeping the learned directions. We repeat these ablations for the structural variant. The \emph{direct} model retrains the entire main procedure on $y$, calibrates on $y_i$, and clips $g+\hat z^\top v$ directly. It gets the same original scores, features, tree capacity, rank and calibration pairs as \tte{}.
 
 \subsection{A competing use of the same budget}
 
-\emph{\trials{}} ranks candidates by their predicted distance to 0.5 using Eq.~\ref{eq:estimate} with $\hat z=0$. It spends the calibration allowance on eight episodes for each shortlisted candidate. Among those tested it picks the empirical score closest to 0.5, breaking ties by the prior ranking. An untested task keeps its first choice. A fixed task order allocates two candidates per task until all have two or the budget runs out. Further trials are spread evenly, with any remainder going to the first tasks.
+\emph{\trials{}} ranks candidates by their predicted distance to 0.5 using Eq.~\ref{eq:estimate} with $\hat z=0$. It spends the calibration allowance on eight episodes for each shortlisted candidate. Among those tested it picks the empirical score closest to 0.5, breaking ties by the prior ranking. When no edit is tested, we keep the top-ranked edit. A fixed task order allocates two candidates per task until all have two or the budget runs out. Further trials are spread evenly, with any remainder going to the first tasks.
 
-\emph{Random trials} needs no source records or original scores. It uses a random ordering and spends the entire target budget on candidates. It can therefore test more candidates. This comparison asks whether paying for the original score and using a learned ordering is worthwhile at a fixed target budget. Comparing \tte{} with \trials{} holds the source data and the number of tested originals fixed while reallocating calibration episodes.
+The \emph{random trials} policy needs no source records or original scores. It spends the entire target budget on randomly ordered candidates, so it can test more of them. This comparison asks whether paying for the original score and using a learned ordering is worthwhile at a fixed target budget. Comparing \tte{} with \trials{} holds the source data and the number of tested originals fixed while reallocating calibration episodes.
 \section{Experimental Design}
 \label{sec:design}
 
@@ -197,7 +197,7 @@ We compute Pearson correlations across all edits for each of the 15 agent pairs.
 
 A pair can agree because both agents fail. Dropping jointly zero edits removes 59.23\% of shopping and 64.49\% of household pair--edit observations. The differences then reverse to $+0.1404$ and $+0.1122$. Restricting to originals on which both agents succeed at least four times gives $-0.0451$ and $-0.0075$. Each restriction changes the evaluated set. We retain every agent and item in the predictive comparisons.
 
-Within an original, average Spearman agreement is 0.4076 in shopping and 0.1679 in household tasks. Both sides vary for 2,578 of 3,000 and 368 of 1,500 pair--original combinations, respectively. We average within pairs before averaging defined pairs. Counting ties as zero correlation would conflate lack of variation with disagreement.
+Within an original, average Spearman agreement is 0.4076 in shopping and 0.1679 in household tasks. Both sides vary for 2,578 of 3,000 and 368 of 1,500 pair--original combinations, respectively. We average within pairs before averaging defined pairs. Assigning zero to undefined correlations would conflate lack of variation with disagreement.
 
 \subsection{Matched prediction on unseen families}
 
@@ -211,7 +211,7 @@ A model could predict easy and hard originals while giving identical scores to e
 The two measurements also let us separate repeatable differences within a menu from sampling noise. The common component across six agents accounts for 50.49\% \ci{48.43}{52.43} of repeatable within-menu variation in shopping and 22.47\% \ci{20.50}{24.43} in household tasks (Appendix~\ref{app:noise}). These are descriptions of this panel. A six-agent average can still contain idiosyncratic responses.
 
 \paragraph{Why small errors need care.}
-In a post-hoc check we give every edit a score of zero. It has lower MAE than any model in Table~\ref{tab:pred}. In shopping, 17,304 of 24,000 agent--edit cells yield zero successes. In household tasks, 4,806 of 6,000 do. Zero is thus a marginal median in each environment. Absolute loss rewards a median forecast. The constant has much higher MSE than \tte{} and gives no information for choosing an edit. We retain MAE as planned and examine choices directly.
+In a post-hoc check we give every edit a score of zero. It beats all fitted models on MAE in Table~\ref{tab:pred}. In shopping, 17,304 of 24,000 agent--edit cells yield zero successes. In household tasks, 4,806 of 6,000 do. Zero is thus a marginal median in each environment. Absolute loss rewards a median forecast. The constant has much higher MSE than \tte{} and gives no information for choosing an edit. We retain MAE as planned and examine choices directly.
 
 \paragraph{What can change a decision?}
 For a menu with probabilities $p_e$, let $e^*$ minimize $L(p_e)=|p_e-0.5|$ and let $\hat e$ minimize $L(\hat p_e)$. Adding and subtracting the two predicted distances gives
@@ -228,7 +228,7 @@ The inequality uses the optimality of the predicted choice and the reverse trian
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{allocation.pdf}
-\caption{Difficulty control under family holdout. Each point uses the stated number of target episodes. Lines connect measured budgets. The dashed vertical marks the 32-pair allocation. At the leftmost point, \tte{} and \trials{} coincide. Random trials spends the cost of the originals on additional candidates. Lower is better.}
+\caption{Difficulty control under family holdout. Each point uses the stated number of target episodes. Lines connect measured budgets. The dashed vertical marks the 32-pair allocation. At the leftmost point, \tte{} and \trials{} coincide. The random policy spends the original-task allowance on more candidates. Lower is better.}
 \label{fig:budget}
 \end{figure*}
 
@@ -266,13 +266,13 @@ Table~\ref{tab:main} reports difficulty control. With 32 calibration pairs, \tte
 Reallocating the calibration cost to candidates under the shared ranking lowers $D$ by 0.0208 \ci{0.0131}{0.0290} in shopping and 0.0144 \ci{0.0075}{0.0215} in household tasks. The share of moderate tasks rises by 5.67 and 3.17 percentage points. For shopping that is 353 hits in 1,200 choices, up from 285. In household tasks the count rises from 77 to 96 in 600 choices. Under agent holdout the reductions in $D$ are 0.0192 \ci{0.0117}{0.0269} and 0.0219 \ci{0.0127}{0.0308}.
 
 \paragraph{Does the ranking pay for itself?}
-Both strategies in the preceding contrast train on the same sources. Comparing \trials{} with random trials gives a different answer (additional paired contrast). In shopping the difference in $D$ is $-0.0369$ \ci{-0.0478}{-0.0258}. The shared ranking wins despite testing 40 fewer candidates per fold. In household tasks the difference is $-0.0006$ \ci{-0.0094}{0.0085}. Random trials also outperforms \tte{} there. Our evidence favors testing candidates over fitting two coordinates in both settings. Evidence that prior records add value to this use of the target budget is stronger in shopping.
+Both strategies in the preceding contrast train on the same sources. Comparing \trials{} with random trials gives a different answer (additional paired contrast). In shopping the difference in $D$ is $-0.0369$ \ci{-0.0478}{-0.0258}. The shared ranking wins despite testing 40 fewer candidates per fold. In household tasks the difference is $-0.0006$ \ci{-0.0094}{0.0085}. The random policy also beats \tte{} there. Both settings favor testing candidates over fitting two coordinates. Only shopping shows a clear gain from using prior records to guide those trials.
 
 \subsection{Interaction cost}
 
 Figure~\ref{fig:budget} shows little movement in \tte{} as calibration grows. From zero to 64 pairs, $D$ changes from 0.3983 to 0.4027 in shopping and from 0.4465 to 0.4471 in household tasks. Spending the corresponding totals on shared ranking and trials reaches 0.3656 and 0.4242. At the largest budget, the improvement over calibration is 0.0371 \ci{0.0284}{0.0459} and 0.0229 \ci{0.0144}{0.0319}.
 
-We ask for the smallest measured budget at which $D$ is at most 0.40, 0.35, 0.30 or 0.25. For the six-agent family-holdout mean, \tte{}, direct prediction and Rasch all reach 0.40 in shopping at 320 episodes. Random trials first reaches it at 1,152. Target ridge never does. Even the 320-episode \tte{} interval \ci{0.3900}{0.4067} crosses the threshold. In a sensitivity check, 2,074 of the 10,000 paired resamples never meet it with \tte{} at any budget. No strategy on this grid reaches 0.35 in shopping or 0.40 in household tasks. The data support no unique saving from using effects.
+We ask for the smallest measured budget at which $D$ is at most 0.40, 0.35, 0.30 or 0.25. For the six-agent family-holdout mean, \tte{}, direct prediction and Rasch all reach 0.40 in shopping at 320 episodes. The random policy first does so at 1,152. Target ridge never does. Even the 320-episode \tte{} interval \ci{0.3900}{0.4067} crosses the threshold. In a sensitivity check, 2,074 of the 10,000 paired resamples never meet it with \tte{} at any budget. No strategy on this grid reaches 0.35 in shopping or 0.40 in household tasks. The data support no unique saving from using effects.
 
 \begin{figure*}[t]
 \centering
@@ -299,7 +299,7 @@ Figure~\ref{fig:models} shows how much the result varies across agents. In shopp
 
 Across agents, 26.92\% of shopping menus and 65.50\% of household menus have no observed moderate edit. For 43.17\% of household menus, every single edit fails every episode in \emph{both} rounds. Even looking at the household retest and picking its closest score on each menu would yield $D=0.3510$. This optimistic summary uses the evaluation data and cannot bound latent success probabilities.
 
-The endpoint counts in Figure~\ref{fig:wins} reveal the asymmetry hidden by absolute deviation. Of 600 household choices by \tte{}, 455 have zero successes, 17 have eight and just 15 have four. One contributor is difficulty using the interface. In 8,000 household edit retests, Llama 3.2 3B issues 18,685 take commands. Of these, 17,043 omit the required source location. In only 34 episodes does it pick up the target object. Such traces locate failure in a particular interface. They cannot identify an intrinsic capability deficit.
+Figure~\ref{fig:wins} shows the asymmetry hidden by $D$. Of 600 household choices by \tte{}, 455 have zero successes, 17 have eight and just 15 have four. The interface matters. Of 18,685 take commands by Llama 3.2 3B, 17,043 omit the required source location. It picks up the target object in just 34 of 8,000 edit retests. These traces document an interface error. They cannot isolate an intrinsic capability deficit.
 
 \paragraph{Robustness.}
 Over 20 alternative calibration orders, \tte{} improves on target ridge in 20 shopping comparisons and 12 household comparisons. They reuse one evaluation panel. On the 95 shopping tasks without a pilot match or known cross-block product overlap, the \tte{} advantage over target ridge is uncertain, while \trials{} retains a 0.0270 \ci{0.0151}{0.0390} advantage over \tte{}. Resampling household floor plans preserves the latter direction, with a reduction of 0.0144 \ci{0.0091}{0.0197}. Appendix~\ref{app:sensitivity} gives additional checks.
@@ -342,10 +342,10 @@ The shopping agents took 2,892,721 actions over 403,200 episodes. Household agen
 \paragraph{Replay and independent checks.}
 We replayed all 5,909,740 logged actions in the native simulators, checking observations and outcomes. We separately reconstructed the menus from the candidate pools. Each episode has a distinct seed. The response files encode the eight outcomes of each cell in eight bits. Bit zero denotes the first trial.
 
-For the main, structural and direct estimators, an independent implementation forms only the source and target inputs charged to the current deployment. It uses singular value decomposition and augmented least squares in place of the Gram eigendecomposition and normal equations. Across both environments and holdouts, all 54,000 chosen indices agree. The maximum difference over 900,000 forecasts is below $6\times10^{-15}$. A separate calculation from per-task choices and scores verifies 16,520 summary rows including paired contrasts. These checks target accounting and implementation errors. They cannot establish that the estimators are optimal.
+For the main, structural and direct estimators, an independent implementation forms only the source and target inputs charged to the current deployment. It uses singular value decomposition and augmented least squares in place of the Gram eigendecomposition and normal equations. Across both environments and holdouts, all 54,000 chosen indices agree. The maximum difference over 900,000 forecasts is below $6\times10^{-15}$. Separate calculations verify 16,520 summary rows including paired contrasts. Using win counts and pairwise edit differences, we also reproduce 2,950 estimates and intervals for transfer and repeatability.
 
 \paragraph{Reproduction.}
-All estimators can be refitted on a CPU from the compressed panels. Run the study script \texttt{scripts/tte.sh} with the argument \texttt{refit} for fitting or \texttt{report} for the main tables. The \texttt{replay} option checks the raw archive using the native simulators. The results directory includes the protocol, screening logs, score masks, fold assignments, locked decisions and paired intervals. The 3,600 selected task records cover both holdout schemes and all six targets. Different agents can select the same edit.
+All estimators can be refitted on a CPU from the compressed panels. Run \texttt{scripts/tte-reproduce.sh} for the full analysis. With simulator resources and the raw logs, \texttt{scripts/tte.sh replay} rechecks every action. The results directory includes the protocol, screening logs, score masks, fold assignments, locked decisions and paired intervals. The 3,600 selected task records cover both holdout schemes and all six targets. Different agents can select the same edit.
 
 \begin{table*}[t]
 \centering\small
@@ -431,7 +431,7 @@ Pair & Base & Edited & Effect & Rank & $n$ & Base & Edited & Effect & Rank & $n$
 In the structural model, adding the shared term changes family-holdout deviation by $-0.0177$ \ci{-0.0254}{-0.0099} in shopping and $+0.0025$ \ci{-0.0042}{0.0094} in household tasks. Personalizing this shared model changes shopping deviation by $-0.0054$ \ci{-0.0118}{0.0008}. The corresponding household difference is $-0.0006$ \ci{-0.0081}{0.0067}. In the main model, replacing the effect label by success changes the selected index on 534 shopping decisions. Of these, 127 favor the effect model, 128 favor the direct model and 279 tie. The corresponding household counts are 44, 44 and 124.
 
 \paragraph{Cost by budget.}
-Table~\ref{tab:budgets} lists the paired changes associated with Figure~\ref{fig:budget}. At the smallest cost neither allocation has discretionary episodes, so they select the same edits. In shopping, the intervals for all four differences comparing \tte{} at $K\ne32$ with \tte{} at 32 include zero. The same holds for household tasks. These observations concern a fixed number of test tasks per fold. With a much larger future workload, reusing one calibration might change the comparison.
+Table~\ref{tab:budgets} gives paired differences for Figure~\ref{fig:budget}. At the lowest cost, both policies spend all episodes on originals and select the same edits. In both environments, all four intervals comparing \tte{} at $K\ne32$ with \tte{} at 32 include zero. The number of test tasks per fold is fixed. Reusing one calibration over many more tasks could change the comparison.
 
 \section{Variation Within an Original}
 \label{app:noise}
@@ -493,7 +493,7 @@ For 414 cases with no first-round original success, \tte{} minus \trials{} devia
 \section{Analysis Timeline}
 \label{app:timing}
 
-A pilot with two adapted Qwen3 agents on 149 shopping originals and 9,214 edits gave an effect-minus-score correlation gap of $-0.0200$ \ci{-0.0380}{-0.0045}. It selected strong performance on originals. No pilot scores enter the new study.
+A pilot with two adapted Qwen3 agents on 149 shopping originals and 9,214 edits gave an effect-minus-score correlation gap of $-0.0200$ \ci{-0.0380}{-0.0045}. This pilot selected tasks with high original scores. We exclude pilot scores from the new study.
 
 Our versioned protocol notes available first-round results. Budgets, tree settings, structural checks, trial allocation and calibration orders were fixed before fitting. We locked each environment's choices before its retests. Low first-round scores motivated exploratory menu counts. Extra budget contrasts, threshold frequencies, choice changes, action counts and corrected squared loss are secondary analyses. The zero forecast and MAE partition followed both retests. No diagnostic changed the choices.
 
