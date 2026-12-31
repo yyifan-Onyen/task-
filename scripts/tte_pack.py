@@ -1,0 +1,167 @@
+"""Package the TTE paper and offline analysis, or raw trajectories separately."""
+
+import argparse
+import ast
+import hashlib
+import os
+from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
+
+from tgte.core import read
+from tgte.tte_pool import R, W
+
+
+def dependencies(starts):
+    """Include the local module closure, including conditional simulator imports."""
+    queue = list(starts)
+    paths = set()
+    while queue:
+        path = queue.pop()
+        if path in paths:
+            continue
+        paths.add(path)
+        root = ast.parse(path.read_text())
+        for node in ast.walk(root):
+            if isinstance(node, ast.ImportFrom):
+                imports = [node.module or ""]
+                if node.module in {"scripts", "tgte", "paper"}:
+                    imports.extend(node.module + "." + x.name for x in node.names)
+            elif isinstance(node, ast.Import):
+                imports = [x.name for x in node.names]
+            else:
+                continue
+            for mod in imports:
+                if not mod.startswith(("scripts.", "tgte.", "paper.")):
+                    continue
+                source = Path(*mod.split(".")).with_suffix(".py")
+                if source.is_file():
+                    queue.append(source)
+    return paths
+
+
+def documents():
+    entries = [
+        "AGENT.md",
+        "GOAL.md",
+        "pyproject.toml",
+        "tgte/__init__.py",
+        "tgte/native.py",
+        "scripts/__init__.py",
+        "scripts/download.py",
+        "scripts/env_python.sh",
+        "scripts/prepare_webshop.py",
+        "scripts/webshop_index.sh",
+        "scripts/runtime.sh",
+        "scripts/tte.sh",
+        "scripts/tte-four.sh",
+        "scripts/tte_dashboard.html",
+        "tests/test_tte.py",
+        "paper/TTE.pdf",
+        "paper/tte.md",
+        "requirements/alfworld.txt",
+        "requirements/webshop.txt",
+        "requirements/inference.txt",
+        "results/lete/verified.json.gz",
+        "results/lete/web-table.json",
+        "results/lete/split.json",
+        "results/lgte/episodes.csv",
+        "results/lgte/selection.json",
+    ]
+    files = set(map(Path, entries))
+    for pattern in [
+        "tgte/tte_*.py",
+        "scripts/tte_*.py",
+        "results/tte/*",
+        "docs/experiment/*-tte-*.md",
+        "paper/tte*.py",
+        "paper/tte*.md",
+        "paper/tte*.svg",
+        "paper/tte*.css",
+        "paper/tte*.bib",
+        "requirements/tte*.txt",
+    ]:
+        files.update(p for p in Path().glob(pattern) if p.is_file() and not p.name.startswith("."))
+    files.update(dependencies(p for p in files if p.suffix == ".py"))
+    for path in sorted(files):
+        assert not path.is_symlink() and path.is_file(), path
+        assert path.stat().st_size < 50_000_000, path
+        if path.parent == R:
+            assert path.suffix in {".json", ".csv", ".gz", ".html", ".md", ".svg", ".sha256"}, path
+        yield path, path.read_bytes()
+    reports = sorted(p for p in files if p.parent == Path("docs/experiment"))
+    index = ["# TTE 实验记录", ""]
+    for path in reports:
+        title = path.read_text().splitlines()[0].lstrip("# ")
+        index.append(f"- {path.name[:10]} [{title}]({path.name})")
+    yield Path("docs/experiment/README.md"), ("\n".join(index) + "\n").encode()
+    guide = """# 跨 Agent 迁移任务编辑经验
+
+[论文](paper/TTE.pdf) · [可筛选的离线结果](results/tte/index.html) · [实验与复现](results/tte/README.md) · [逐项记录](docs/experiment/README.md) · [原设计](GOAL.md)
+
+在本目录运行 `sha256sum -c SHA256SUMS` 核对文件。CPU 复算可从 `results/tte/README.md` 的轻量环境开始。每道题的主方法输出在 `results/tte/web-tasks.jsonl.gz` 和 `results/tte/alf-tasks.jsonl.gz`。原题与各个改法的逐次成绩、选择和成本均单列保存。
+
+压缩包包含 TTE 代码及其用到的旧模块和先导输入。沿用历史文件原文的链接可能指向完整仓库中的其他实验。模型权重、原生模拟器、商品库和房间数据需按各自的授权准备。完整轨迹单独打包。
+"""
+    yield Path("README.md"), guide.encode()
+
+
+def trajectories():
+    n = 0
+    for env in ["web", "alf"]:
+        for stage in ["base", "table", "rebase", "retest"]:
+            d = read(R / f"{env}-{stage}.json")
+            for alias, policy in d["policies"].items():
+                for fname, expected in policy["files"].items():
+                    p = W / env / stage / alias / fname
+                    data = p.read_bytes()
+                    assert hashlib.sha256(data).hexdigest() == expected, p
+                    yield p, data
+                    n += 1
+    assert n == 2 * (60 + 1200 + 42 + 402)
+    yield (
+        Path("TRAJECTORIES.md"),
+        """# 原始轨迹
+
+将此包和论文代码包解压至同一父目录，二者的 TTE 文件夹合并。模型生成与环境观察保存在 runs/tte 下，按环境、阶段、模型和批次划分。每批为 gzip 压缩的 JSON，标明模型版本、采样配置、设备、种子和动作。复查原始文件可运行 `sha256sum -c TRAJECTORIES.sha256`。准备好原生模拟器后可用 `bash scripts/tte.sh replay` 进行完整回放。原始轨迹留在本地。
+""".encode(),
+    )
+
+
+def add(z, path, data):
+    assert not path.is_absolute() and ".." not in path.parts
+    item = ZipInfo("TTE/" + str(path), date_time=(2026, 12, 31, 0, 0, 0))
+    item.create_system = 3
+    item.external_attr = (0o100755 if path.suffix == ".sh" else 0o100644) << 16
+    item.compress_type = ZIP_STORED if path.suffix in {".pdf", ".gz"} else ZIP_DEFLATED
+    z.writestr(item, data)
+
+
+def build(out, raw=False):
+    if out.suffix.lower() != ".zip":
+        raise ValueError("Output must be a ZIP archive")
+    audit = read(R / "audit.json")
+    assert audit["unique_seeds"] == 508800
+    out.parent.mkdir(parents=True, exist_ok=True)
+    checksum = Path("TRAJECTORIES.sha256" if raw else "SHA256SUMS")
+    tmp = out.with_suffix(".zip.tmp")
+    files = {}
+    with ZipFile(tmp, "w", compression=ZIP_DEFLATED, compresslevel=7) as z:
+        for path, data in trajectories() if raw else documents():
+            assert path not in files
+            files[path] = hashlib.sha256(data).hexdigest()
+            add(z, path, data)
+        add(z, checksum, "".join(f"{h}  {p}\n" for p, h in files.items()).encode())
+    with ZipFile(tmp) as z:
+        assert z.testzip() is None
+        for path, h in files.items():
+            assert hashlib.sha256(z.read("TTE/" + str(path))).hexdigest() == h
+    os.replace(tmp, out)
+    print(out, len(files), "checked files", out.stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("out", type=Path)
+    p.add_argument("--trajectories", action="store_true")
+    args = p.parse_args()
+    build(args.out, args.trajectories)

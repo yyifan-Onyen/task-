@@ -389,3 +389,21 @@ def test_household_command_categories_read_native_feedback():
     row["frames"][2]["obs"] = "You pick up the tomato 1 from the table 2."
     with pytest.raises(AssertionError):
         count(row)
+
+
+def test_portable_package_includes_native_implementations_and_records_permissions(tmp_path):
+    from pathlib import Path
+    from zipfile import ZipFile
+
+    from scripts.tte_pack import add, dependencies
+
+    files = dependencies([Path("tgte/native.py"), Path("tgte/tte_run.py")])
+    assert {Path("scripts/download.py"), Path("tgte/lete_house.py"), Path("tgte/house.py")} <= files
+    out = tmp_path / "test.zip"
+    with ZipFile(out, "w") as archive:
+        add(archive, Path("scripts/tte.sh"), b"test")
+        with pytest.raises(AssertionError):
+            add(archive, Path("../escape"), b"")
+    with ZipFile(out) as archive:
+        assert archive.read("TTE/scripts/tte.sh") == b"test"
+        assert archive.getinfo("TTE/scripts/tte.sh").external_attr >> 16 & 0o111 == 0o111
