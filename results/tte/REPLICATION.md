@@ -4,6 +4,8 @@
 
 The study asks whether records of task edits transfer across agents and how to spend a new agent’s interactions. It uses six fixed chat models, two text simulators, 300 original tasks, and 5,000 edits. The release includes the full menus, response masks, predictions, decisions, costs and evaluation statistics. The optional trajectories archive contains the episode logs. No model checkpoints are distributed.
 
+The [replication record](replication.json) gives the checksums of the papers and task and trajectory archives. It also reports five ways to rebuild the analysis, a second full native replay from a fresh extraction and checks of the exported assignments. No new model episodes were added for these checks.
+
 ## Quick check with standard Python
 
 Start in the top-level `TTE/` directory of the extracted archive or in the repository root. Use Linux and Python 3.11. The SHA-256 manifest is included in the archive.
