@@ -407,3 +407,17 @@ def test_portable_package_includes_native_implementations_and_records_permission
     with ZipFile(out) as archive:
         assert archive.read("TTE/scripts/tte.sh") == b"test"
         assert archive.getinfo("TTE/scripts/tte.sh").external_attr >> 16 & 0o111 == 0o111
+
+
+def test_budget_frontier_keeps_failures_and_selects_lowest_actual_cost():
+    from tgte.tte_costs import threshold_frequencies
+
+    grid = np.array(
+        [[0.4, 0.405, 0.41, 0.42, 0.4], [0.42, 0.39, 0.395, 0.42, 0.39], [0.37, 0.38, 0.35, 0.41, 0.39]]
+    )
+    assert threshold_frequencies(grid, [320, 448, 576], 0.4) == dict(
+        observed=320, draws={"320": 1, "448": 2, "unreached": 1}
+    )
+    assert threshold_frequencies(grid, [320, 448, 576], 0.35) == dict(
+        observed=None, draws={"576": 1, "unreached": 3}
+    )
