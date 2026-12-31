@@ -11,13 +11,14 @@ from tgte.core import K, N, digest, passes, read, write
 from tgte.lgte_pool import purchase
 from tgte.solve import action
 from tgte.transfer import LIMIT
+from tgte.tte_evidence import offline_purchase
 from tgte.tte_pool import R, W, load_gzip
 from tgte.tte_run import SETTINGS, blocks, selection_hash
 
 STAGES = ("base", "table", "rebase", "retest")
 
 
-def check_block(path, jobs, key, env, alias, stage):
+def check_block(path, jobs, key, env, alias, stage, portable=False):
     block = load_gzip(path)
     assert block["key"] == key and block["model"] == list(MODELS[alias])
     assert (block["policy"], block["env"], block["stage"]) == (alias, env, stage)
@@ -36,7 +37,11 @@ def check_block(path, jobs, key, env, alias, stage):
         assert last["done"] or len(steps) == limit
         assert not any(s["done"] for s in states[:-1])
         assert r["instruction"] in states[0]["obs"]
-        ok = passes(r["task"], purchase(last), r["edit"]) if env == "web" else last["won"]
+        if env == "web":
+            order = offline_purchase(r["task"]["id"], last) if portable else purchase(last)
+            ok = passes(r["task"], order, r["edit"])
+        else:
+            ok = last["won"]
         assert ok == r["ok"]
         cost.update({"wins": int(ok), "timeouts": int(not last["done"]), "actions": len(steps)})
         seeds.append(r["seed"])
@@ -54,13 +59,13 @@ def check_block(path, jobs, key, env, alias, stage):
 
 
 def check_policy(job):
-    env, alias, stage = job
+    env, alias, stage, portable = job
     costs = Counter()
     devices = Counter()
     hashes = {}
     seeds, masks = [], {}
     for path, jobs, key in blocks(env, alias, stage):
-        rows, keys, cost, gpu = check_block(path, jobs, key, env, alias, stage)
+        rows, keys, cost, gpu = check_block(path, jobs, key, env, alias, stage, portable)
         hashes[path.name] = hashlib.sha256(path.read_bytes()).hexdigest()
         costs.update(cost)
         devices[gpu] += len(jobs)
@@ -73,8 +78,8 @@ def check_policy(job):
     return alias, dict(masks=masks, cost=costs, devices=devices, files=hashes), seeds
 
 
-def collect(env, stage, workers):
-    tasks = [(env, alias, stage) for alias in MODELS]
+def collect(env, stage, workers, portable=False):
+    tasks = [(env, alias, stage, portable) for alias in MODELS]
     values, seeds = {}, []
     with ProcessPoolExecutor(workers) as pool:
         for alias, data, keys in pool.map(check_policy, tasks):
@@ -177,6 +182,7 @@ if __name__ == "__main__":
     p.add_argument("env", choices=["web", "alf"])
     p.add_argument("stage", choices=STAGES)
     p.add_argument("--workers", type=int, default=5)
+    p.add_argument("--portable", action="store_true", help="Use the compact WebShop scoring evidence")
     p.add_argument("--replay", type=int, metavar="EVERY")
     p.add_argument(
         "--ready", action="store_true", help="Replay available blocks without publishing a total"
@@ -185,4 +191,4 @@ if __name__ == "__main__":
     if a.replay or a.ready:
         replay(a.env, a.stage, a.workers, a.replay or 1, a.ready)
     else:
-        collect(a.env, a.stage, a.workers)
+        collect(a.env, a.stage, a.workers, a.portable)

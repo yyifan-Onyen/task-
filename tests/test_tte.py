@@ -38,6 +38,33 @@ def test_source_exclusions_and_prefixes():
     assert sorted(tests) == list(range(200))
 
 
+def test_offline_order_keeps_prices_options_phrases_and_intervening_words():
+    from tgte.core import contains, passes
+    from tgte.linked import listed_order
+    from tgte.tte_evidence import expand, offline_purchase, project, vocabulary
+
+    task = dict(below=2000, title="cream", terms=["eye cream", "vitamin C"])
+    edit = [dict(field="features", value="silky finish"), dict(field="max_cents", value=1999)]
+    option = dict(field="option", key="color", value="Red")
+    menu = dict(task=task, choices=[dict(edit=edit), dict(edit=option)])
+    words = vocabulary(menu)
+    item = dict(
+        asin="test",
+        Price="$19.99 to $18.00",
+        Title="eye care cream",
+        Description="Premium eye-cream with Vitamin C",
+        BulletPoints=["Silky", "finish"],
+    )
+    order = listed_order(item, {"color": "RED"})
+    after = expand(order, project(order, words), words)
+    assert not contains(after["title"], "eye cream")
+    assert after["cents"] == 1999 and passes(task, after, [*edit, option])
+    assert not passes(dict(task, below=1999), after)
+    assert not passes(task, dict(after, options={}), option)
+    assert not passes(task, after, dict(field="max_cents", value=1998))
+    assert offline_purchase("unknown", {"done": False}) is None
+
+
 def test_menu_inputs_and_seeds():
     panel = Panel.open("web")
     assert matrix(panel).shape[:2] == (200, 20)
