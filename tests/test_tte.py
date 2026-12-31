@@ -421,3 +421,27 @@ def test_budget_frontier_keeps_failures_and_selects_lowest_actual_cost():
     assert threshold_frequencies(grid, [320, 448, 576], 0.35) == dict(
         observed=None, draws={"576": 1, "unreached": 3}
     )
+
+
+def test_cost_figure_aligns_actual_interactions_and_rejects_mismatched_comparisons():
+    from xml.etree import ElementTree as ET
+
+    from scripts.tte_curves import STYLES, chart
+
+    def entry(c):
+        return {
+            "cost_per_fold": {"target": c},
+            "deviation": {"point": 0.392},
+            "tte_minus": {"deviation": {"point": 0.0, "ci95": [-0.02, 0.02]}},
+        }
+
+    data = {
+        str(k): {"macro": {m: entry(n) for m in STYLES}}
+        for k, n in zip(BUDGETS, [320, 448, 576, 832, 1152], strict=True)
+    }
+    svg = chart("WebShop", "整族留出", data)
+    root = ET.fromstring(svg)
+    assert root.get("role") == "img" and "1152 次 0.3920" in svg
+    data["32"]["macro"]["probe_shared"]["cost_per_fold"]["target"] -= 1
+    with pytest.raises(AssertionError):
+        chart("WebShop", "整族留出", data)
