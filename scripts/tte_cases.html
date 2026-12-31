@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TTE · 逐题结果</title>
+<style>
+:root{
+ color-scheme:light dark;--bg:#f4f6f5;--paper:#fff;--fg:#142b3c;--soft:#516271;
+ --line:#d5e0e0;--accent:#00676c;--weak:#e7f4f1;--quiet:#f1f5f5;--alt:#934211;
+ --wash:#fcf1e7;--tag:#46538b;--stroke:#aab8bc;
+ font:15px/1.58 "Noto Sans CJK SC",system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+ color:var(--fg);background:var(--bg);font-variant-numeric:tabular-nums
+}
+@media(prefers-color-scheme:dark){
+ :root{--bg:#0e161d;--paper:#18242e;--fg:#e4edf3;--soft:#b6c5cc;--line:#354852;
+  --accent:#80ded4;--weak:#163b3a;--quiet:#21313c;--alt:#ffc086;--wash:#403022;
+  --tag:#bfc7fa;--stroke:#617784}
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{max-width:1260px;padding:24px 36px 36px;margin:auto}
+header,.spread,.bar,.twin,.control,.taskline,.pickline{display:flex;align-items:center;gap:12px}
+header,.spread,.taskline{justify-content:space-between}
+header{margin-bottom:20px}
+h1{font-size:clamp(23px,3vw,32px);line-height:1.35;letter-spacing:-.02em}
+h2{font-size:18px;line-height:1.4}
+h3{font-size:15px;line-height:1.45}
+.eyebrow{color:var(--accent);font-weight:700;font-size:12px;letter-spacing:.1em;margin-bottom:5px}
+.small,footer,.hint{color:var(--soft);font-size:13px}
+button,input,select{
+ color:inherit;background:var(--paper);font:inherit;font-size:14px;min-height:40px;
+ min-width:0;max-width:100%;border:1px solid var(--stroke);border-radius:6px;padding:7px 10px
+}
+select,input{width:100%}
+button{cursor:pointer;line-height:1.35}
+button:hover,select:hover{border-color:var(--accent);color:var(--accent)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled,select:disabled{opacity:.5;cursor:default}
+#language{font-size:13px;flex-shrink:0;min-height:36px}
+fieldset{border:0;min-width:0;padding:0;margin:0}
+.box{border:1px solid var(--line);border-radius:10px;background:var(--paper);min-width:0;overflow:hidden}
+.block{padding:18px 22px}
+.filters{display:grid;grid-template-columns:1fr 1.4fr 1.2fr 1.7fr;gap:12px 16px}
+.filters label,.filters .unit{display:block;min-width:0;font-size:13px;color:var(--soft)}
+.filters input,.filters select,.filters button{color:var(--fg)}
+.filters label span,#taskLabel{display:block;padding-bottom:5px}
+#taskpick{grid-column:span 3}
+#search{padding-right:5px}
+.control{gap:7px}
+.control button{flex:none;padding:6px 12px}
+#prev,#next{font-size:17px}
+#message{font-size:14px;color:var(--alt);padding:16px 0}
+#task{padding-top:16px;margin-top:16px;border-top:1px solid var(--line)}
+#prompt{margin-top:8px;max-width:98ch;line-height:1.55;overflow-wrap:anywhere}
+#key{overflow-wrap:anywhere;line-height:1.4;padding-top:6px}
+#original{font-size:14px;color:var(--accent);font-weight:600}
+.twin{margin:16px 0;align-items:stretch;gap:16px}
+.choice{
+ flex:1 1 0;display:block;text-align:left;border-color:var(--line);border-radius:10px;
+ background:var(--paper);padding:16px 21px;color:var(--fg)
+}
+.choice:hover{color:var(--fg);background:var(--quiet)}
+.choice .who{color:var(--accent);font-weight:700;font-size:16px}
+.choice .score{font-size:20px;font-weight:700}
+.choice .desc{font-size:15px;line-height:1.5;margin:6px 0 9px;overflow-wrap:anywhere}
+.choice .details{font-size:13px;line-height:1.6;color:var(--soft)}
+#other .who{color:var(--alt)}
+#other .score{color:var(--alt)}
+#main .score{color:var(--accent)}
+.choice .score small{font-size:13px;font-weight:400}
+#ledger{margin:0 2px 16px}
+.columns{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start;gap:16px}
+.pickline{justify-content:space-between;align-items:center;margin-bottom:10px}
+.pickline select{width:auto;min-width:5.5em}
+.heading{padding:18px 20px 12px}
+.heading .small{padding-top:6px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:right;font-weight:400;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:12px;line-height:1.4;color:var(--soft);background:var(--quiet);font-weight:600}
+th:first-child,td:first-child{text-align:left;padding-left:20px}
+th:last-child,td:last-child{padding-right:20px}
+tr:last-child td{border-bottom:0}
+#menu th:not(:first-child),#menu td:not(:first-child){white-space:nowrap}
+#menu tbody tr{cursor:pointer}
+#menu tbody tr:hover{background:var(--quiet)}
+#menu td:first-child{padding-top:0;padding-bottom:0}
+#menu .current,#menu .current:hover,#matrix .current{background:var(--weak)}
+#menu .current td:first-child{box-shadow:inset 4px 0 var(--accent)}
+#menu button{display:block;width:100%;font-size:14px;background:none;border:0;text-align:left;line-height:1.45;padding:10px 0;overflow-wrap:anywhere}
+#menu button b{font-size:13px;color:var(--accent);margin-right:7px}
+#menu .flags{display:flex;flex-wrap:wrap;gap:4px 12px;margin:0 0 3px}
+#menu .flags:empty{display:none}
+#menu em{font-size:12px;font-style:normal;font-weight:700;color:var(--accent)}
+#menu .marked{color:var(--tag)}
+#menu .other{color:var(--alt)}
+#matrix .current td:first-child{font-weight:700;color:var(--accent)}
+#detail{position:sticky;top:10px}
+#edit{color:var(--accent);font-size:16px;font-weight:600;overflow-wrap:anywhere;line-height:1.5}
+#matrix td{white-space:nowrap}
+#matrix th{white-space:normal}
+.hint{padding:12px 20px;border-top:1px solid var(--line)}
+#review{color:var(--alt);background:var(--wash);overflow-wrap:anywhere}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+#complete{user-select:all;overflow-wrap:anywhere;color:var(--fg);margin-top:7px}
+footer{padding-top:18px}
+footer p+p{padding-top:6px}
+[hidden]{display:none!important}
+@media(max-width:1110px){
+ body{padding:20px}
+ .columns{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+ th,td{padding:10px 8px}
+ .filters{gap:12px}
+}
+@media(max-width:940px){
+ body{padding:16px}
+ .filters{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.5fr)}
+ #taskpick{grid-column:span 3}
+ .columns{grid-template-columns:100%}
+ #detail{grid-row:1;position:static}
+ .block{padding:15px 16px}
+ .choice{padding:13px 15px}
+ .choice .who{font-size:15px}
+ .choice .desc{font-size:14px}
+ th,td{padding:8px 12px}
+ #comparePick{grid-column:span 2}
+ .twin,.columns{gap:12px}
+ .taskline{align-items:flex-start;flex-wrap:wrap;gap:5px}
+}
+@media(max-width:620px){
+ body{padding:12px}
+ .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #taskpick,#searchPick{grid-column:1/-1}
+ #comparePick{grid-column:auto}
+ #taskLabel{padding-top:2px}
+ #searchPick{grid-row:3}
+ #taskpick{grid-row:4}
+ .bar{flex-wrap:wrap}
+ .twin{display:grid;grid-template-columns:100%;gap:8px;margin:12px 0}
+ .block,.choice{padding:13px}
+ header{gap:6px;margin-bottom:13px}
+ .eyebrow{letter-spacing:.035em;font-size:11px}
+ #language{padding:5px 8px}
+ #task{padding-top:11px;margin-top:12px}
+ #prompt{font-size:14px}
+ th,td{padding:9px 5px}
+ th:first-child,td:first-child{padding-left:12px}
+ th:last-child,td:last-child{padding-right:12px}
+ .choice .details{font-size:12px}
+ #matrix td,#menu td{font-size:13px}
+ #menu button{font-size:13px}
+ #menu td:first-child{min-width:100px}
+ .heading,.hint{padding:12px}
+ #menu th:not(:first-child){white-space:normal;max-width:65px}
+ #menu th,#matrix th{font-size:11px;overflow-wrap:anywhere}
+ #matrix td:first-child{white-space:normal}
+ #menu .flags{gap:3px 8px}
+ h2{font-size:16px}
+ input,select{font-size:16px}
+ .control button{padding:6px 10px}
+}
+@media(max-width:375px){
+ body{padding:8px}
+ .block{padding:10px}
+ #menu td,#menu button,#matrix td{font-size:12px}
+ .choice .score{font-size:18px}
+ #example{font-size:12px;padding:6px}
+ #matrix td:first-child{max-width:96px}
+}
+@media(pointer:coarse){button,select,input{min-height:44px}}
+@media print{body{padding:0;background:white;color:black}.filters,#language{display:none}.columns{display:block}#detail{position:static}tr,.choice{break-inside:avoid}.box{overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <div class="eyebrow" id="brand"></div>
+  <h1 id="title"></h1>
+ </div>
+ <button type="button" id="language">English</button>
+</header>
+<main>
+ <section class="box block">
+  <fieldset class="filters" id="filters">
+   <label><span id="envLabel"></span><select id="env"><option value="web">WebShop</option><option value="alf">ALFWorld</option></select></label>
+   <label><span id="modelLabel"></span><select id="model"></select></label>
+   <label><span id="splitLabel"></span><select id="split"></select></label>
+   <label id="comparePick"><span id="againstLabel"></span><select id="against"></select></label>
+   <label id="searchPick"><span id="searchLabel"></span><input id="search" type="search" autocomplete="off"></label>
+   <div id="taskpick" class="unit">
+    <label id="taskLabel" for="parent"></label>
+    <div class="control">
+     <button type="button" id="prev">←</button>
+     <select id="parent"></select>
+     <button type="button" id="next">→</button>
+     <button type="button" id="example"></button>
+    </div>
+   </div>
+  </fieldset>
+  <p id="message" aria-live="polite" hidden></p>
+  <div id="task">
+   <div class="taskline"><h2 id="identifier"></h2><p id="original"></p></div>
+   <p id="prompt" lang="en"></p>
+   <p class="small" id="key"></p>
+  </div>
+ </section>
+ <div id="results">
+  <div class="twin" aria-live="polite">
+   <button type="button" class="choice" id="main"></button>
+   <button type="button" class="choice" id="other"></button>
+  </div>
+  <p id="ledger" class="small"></p>
+  <div class="columns">
+   <section class="box" id="list">
+    <div class="heading"><h2 id="menuTitle"></h2><p class="small" id="trial"></p></div>
+    <table id="menu" aria-labelledby="menuTitle"><thead></thead><tbody></tbody></table>
+   </section>
+   <section class="box" id="detail">
+    <div class="heading">
+     <div class="pickline"><h2 id="matrixTitle"></h2><select id="pick"></select></div>
+     <p id="edit" aria-live="polite" lang="en"></p>
+     <p id="caption" class="small"></p>
+    </div>
+    <table id="matrix" aria-labelledby="matrixTitle"><thead></thead><tbody></tbody></table>
+    <p class="hint" id="delta"></p>
+    <p class="hint" id="review" hidden></p>
+    <details class="hint"><summary id="fullLabel"></summary><p id="complete" lang="en"></p></details>
+   </section>
+  </div>
+ </div>
+</main>
+<footer><p id="scope"></p><p id="constraints"></p></footer>
+<script>
+"use strict";
+const D = /* TASK_DATA */;
+const by=id=>document.getElementById(id);
+const value=id=>by(id).value;
+const assign=(id,t)=>{by(id).textContent=t};
+const tr=(zh,en)=>english?en:zh;
+const textNode=(tag,txt,cls="")=>{ const x=document.createElement(tag);x.textContent=txt;x.className=cls;return x };
+const numeric=digits=>Array.from(digits,x=>parseInt(x,20));
+const names={"q4":"Qwen3 4B","q8":"Qwen3 8B","l3":"Llama 3.2 3B","l8":"Llama 3.1 8B","g4":"Gemma 3 4B","g12":"Gemma 3 12B"};
+const reasons={
+ "10518":"The request specifies the S22. The screen protector fits the S22 Plus.",
+ "10422":"Noise reduction appears to concern the microphone. The request does not distinguish listening from calling.",
+ "3735":"The request asks for a soft bed. The product is a frame with a padded headboard.",
+ "1629":"The request requires both grain-free and gluten-free food. The title identifies whole-grain chips.",
+ "11666":"White is selectable, but the title specifies glowing blue. The simulator cannot confirm the delivered color.",
+ "2218":"The single-ear headset advertises microphone noise reduction. The intended type of noise reduction is unclear.",
+ "6151":"The request asks for a wildlife camera. The product reads memory cards from these cameras.",
+ "11857":"The request asks for a USB network adapter. This is a Lightning-to-Ethernet adapter with a USB camera port.",
+ "864":"The sideboard can hold toiletries. Its suitability for the intended bathroom storage is unclear.",
+ "7216":"Body scrub could refer to a cosmetic or a washing tool. The product is a bath sponge.",
+ "5377":"The request specifies high optical zoom. High refers to image quality, and the blue option coexists with a red title.",
+ "10405":"The request asks for a moisturizer. The facial cleanser recommends using a separate moisturizer.",
+ "9519":"The description confirms an F-type extension connector. Its suitability as an audio adapter is unclear.",
+ "1650":"The request asks for a soft silicone face mask. The product is a silicone brush for applying masks.",
+ "2083":"One end is DVI and the other is HDMI. The request leaves open whether both ends need to be HDMI."
+};
+const englishMethods={
+ tte:"TTE",absolute:"Direct prediction",structural:"Structural effects",shared:"Shared only",unshared:"No shared term",
+ structural_shared:"Structural, shared only",structural_unshared:"Structural, no shared term",irt:"Rasch model",
+ target:"Target ridge",target_delta:"Target clipped effect",random:"Random choice",parent:"Original score",
+ single_fit:"Single fit",mean_fit:"Mean fit",direct:"Single measured",source_mean:"Mean measured",
+ delta_mean:"Mean measured effect",probe_shared:"Shared + trials",probe_random:"Random + trials",
+ probe_direct:"Single measured + trials",probe_mean:"Mean measured + trials"
+};
+const methods=Object.keys(D.methods);
+const method=m=>tr(D.methods[m],englishMethods[m]);
+const source=()=>D[value("env")];
+const isShop=()=>value("env")==="web";
+const match=()=>source().tasks[Number(value("parent"))];
+const label=(t,j)=>t.labels[j].map(k=>source().edits[k]).join(" ");
+const target=()=>D.aliases.indexOf(value("model"));
+const split=()=>D.splits.indexOf(value("split"));
+const guesses=(t,a)=>t.data[a][split()];
+const chosen=(t,m)=>parseInt(guesses(t,target())[0][methods.indexOf(m)],20);
+const win=(t,a,j,round=1)=>Number(t.shots[a][round][j+1]);
+const pred=(t,a,j)=>(guesses(t,a)[1][j]/10000).toFixed(4);
+const cost=m=>source().costs[split()][methods.indexOf(m)];
+const fmt=n=>n.toLocaleString("en-US");
+const putOptions=(id,pairs,key)=>{
+ const select=by(id);
+ select.replaceChildren(...pairs.map(([v,txt])=>new Option(txt,v)));
+ if(key!=null)select.value=String(key);
+};
+let english=false;
+function head(id,cols){
+ const r=document.createElement("tr");
+ for(const title of cols){const c=textNode("th",title);c.scope="col";r.append(c)}
+ by(id).tHead.replaceChildren(r)
+}
+function localize(){
+ document.documentElement.lang=tr("zh-CN","en");
+ document.title=tr("逐题查看任务编辑结果","Task edits by agent")+" · TTE";
+ assign("title",tr("逐题查看任务编辑结果","Task edits by agent"));
+ assign("brand","TTE   /   "+tr("300 道原题   ·   5,000 个改法   ·   6 个模型","300 TASKS   ·   5,000 EDITS   ·   6 AGENTS"));
+ assign("language",tr("English","中文"));
+ assign("envLabel",tr("环境","Environment"));
+ assign("splitLabel",tr("留出方式","Holdout"));
+ assign("modelLabel",tr("目标模型","Target agent"));
+ assign("againstLabel",tr("与 TTE 比较","Compare TTE with"));
+ assign("searchLabel",tr("查找原题或改法","Find a task or edit"));
+ assign("fullLabel",tr("查看并选中改后完整指令","Full edited instruction"));
+ assign("example",tr("论文例题","Example"));
+ by("search").placeholder=isShop()?tr("题号或英文关键词","ID or keyword"):tr("楼层号或英文关键词","Floor or keyword");
+ by("filters").setAttribute("aria-label",tr("实验条件","Study settings"));
+ by("prev").setAttribute("aria-label",tr("上一题","Previous task"));
+ by("next").setAttribute("aria-label",tr("下一题","Next task"));
+ by("pick").setAttribute("aria-label",tr("对照六个模型的同一改法","Compare this edit across six agents"));
+ by("parent").setAttribute("aria-label",tr("原题","Task"));
+ putOptions("model",D.aliases.map(a=>[a,names[a]]),value("model")||"q4");
+ putOptions("split",[["family",tr("整族留出","Entire family")],["agent",tr("逐个留出","One agent")]],value("split")||"family");
+ putOptions("against",methods.slice(1).map(m=>[m,method(m)]),value("against")||"probe_shared");
+ assign("scope",tr(
+  "本页使用 32 对校准的预算，按零起点的改法下标展示。首轮和复测分别作答八次。预测保留四位小数，选择以复测前锁定的原始数值为准。适中指复测成功二至六次，含端点。",
+  "The budget cap matches 32 calibration pairs. Edit indices start at zero. Each round uses eight attempts per version. Predictions are displayed to four decimals. Decisions were locked at full precision before retesting. Hits have two to six retest successes, inclusive."));
+ assign("constraints",tr(
+  "购物改法加在原题之后，按明示词、选项和最高标价评分。见证商品通过程序检查仍可能与题意不符。家务改法替换原目标，按 TextWorld 胜利标记评分。所有题面均保留实验时的英文原文。",
+  "Shopping edits append constraints. Scoring uses explicit phrases, options and the upper listed price. A feasible witness can still miss the intended meaning. Household edits replace the goal and use TextWorld’s win flag. Instructions retain the original English wording."));
+}
+function filter(wanted){
+ const q=value("search").trim().toLowerCase();
+ const pool=[];
+ const shop=isShop();
+ source().tasks.forEach((t,i)=>{
+   const key=shop?t.id:tr("楼层 ","Floor ")+t.title;
+   const body=t.original.split(". Required phrases")[0];
+   if(q && ![t.id,key,t.original,...t.labels.map((_,j)=>label(t,j))].join(" ").toLowerCase().includes(q))return;
+   pool.push([i,key+" · "+body,t.title])
+ });
+ pool.sort((a,b)=>Number(a[2])-Number(b[2])||a[1].localeCompare(b[1]));
+ const found=pool.some(z=>z[0]===wanted);
+ putOptions("parent",pool,found?wanted:pool[0]?.[0]);
+ const none=pool.length===0;
+ assign("taskLabel",tr("选择原题","Choose a task")+" · "+pool.length+tr(" 道",pool.length===1?" match":" matches"));
+ by("results").hidden=by("task").hidden=by("parent").disabled=none;
+ by("message").hidden=!none;
+ by("prev").disabled=by("next").disabled=pool.length<2;
+ assign("message",tr("没有匹配项。请更换题号、楼层或英文关键词。","No match. Try a different task ID, floor or English keyword."));
+ if(!none)render();
+}
+function review(t,j){
+ const el=by("review"), note=t.review;
+ el.hidden=!note||note.j!==j;
+ if(el.hidden){el.textContent="";return}
+ const reading={
+   consistent:tr("未见明显冲突","no obvious conflict"),
+   unclear:tr("存疑","uncertain"),
+   conflict:tr("存在明显冲突","a clear mismatch")
+ }[note.rating];
+ el.textContent=tr("AI 抽查了一件可行商品 ","An AI review of one feasible product, ")+note.witness+
+ tr("，结果为 ",", found ")+reading+tr("。只核对了这件见证商品，未人工复核。",". This check covers the witness only and has no human adjudication.");
+ if(note.reason){const r=textNode("span"," "+tr(note.reason,reasons[t.id]));r.lang=tr("zh-CN","en");el.append(r)}
+}
+function focusEdit(j){
+ const t=match();
+ by("pick").value=String(j);
+ for(const [idx,r] of Array.from(by("menu").tBodies[0].rows).entries()){
+   r.classList.toggle("current",idx===j);
+   r.querySelector("button").setAttribute("aria-pressed",String(idx===j))
+ }
+ assign("edit",label(t,j));
+ assign("complete",(isShop()?t.original+" ":"")+label(t,j));
+ assign("caption",tr("下表比较同一改法的独立复测成绩。","Fresh outcomes for the same edit across agents."));
+ const body=by("matrix").tBodies[0];
+ body.replaceChildren();
+ for(const [a,alias] of D.aliases.entries()){
+  const b=win(t,a,-1), y=win(t,a,j), d=(b-y)*12.5;
+  const r=body.insertRow();
+  if(a===target())r.className="current";
+  for(const s of [names[alias],b+"/8",y+"/8",(d<0?"−":d>0?"+":"")+Math.abs(d).toFixed(1),pred(t,a,j)])r.insertCell().textContent=s;
+ }
+ assign("delta",tr(
+  "增量为原题减改题的复测成功率，单位是百分点。正值表示变难。TTE 预测为选题时估计的改后成功率，未使用复测成绩。",
+  "Effect equals original minus edited retest success, in percentage points. Positive values mean harder tasks. TTE estimates edited success before retesting."));
+ review(t,j)
+}
+function choiceBox(id,m){
+ const t=match(),j=chosen(t,m),w=win(t,target(),j),[spent,train,extra]=cost(m);
+ const b=by(id),top=textNode("div","","spread");
+ top.append(textNode("span",method(m)+" · #"+j,"who"));
+ const s=textNode("span","","score");
+ s.append(textNode("small",tr("复测 ","Retest ")),document.createTextNode(w+"/8"));
+ top.append(s);
+ const desc=textNode("div",label(t,j),"desc");desc.lang="en";
+ const detail=tr("偏差 ","Deviation ")+Math.abs(0.5-w/8).toFixed(3)+
+ tr("　目标 ","   ·   Target ")+fmt(spent)+tr("　源训练 ","   ·   Source train ")+fmt(train)+
+ tr("　源测试 ","   ·   Source test ")+fmt(extra);
+ b.replaceChildren(top,desc,textNode("div",detail,"details"));
+ b.onclick=()=>focusEdit(j);
+ b.setAttribute("aria-label",tr("显示各模型的改法 ","Compare agents for edit ")+j+", "+method(m)+", "+w+"/8, "+detail)
+}
+function render(show){
+ if(!by("parent").options.length)return;
+ const t=match(),a=target(),model=names[value("model")],other=value("against");
+ const env=source(), f=Math.floor(Number(value("parent"))/env.n);
+ const one=chosen(t,"tte"),two=chosen(t,other);
+ const probeIndex=D.probes.indexOf(other);
+ const tested=probeIndex===-1?[]:numeric(guesses(t,a)[2][probeIndex]);
+ const title=isShop()?"WebShop "+t.id:"ALFWorld · "+tr("楼层 ","Floor ")+t.title;
+ assign("identifier",title+tr("　测试折号 ","   ·   Test fold ")+f+tr("　32 对校准预算","   ·   32-pair budget"));
+ assign("original",model+tr("　原题首轮 ","   ·   Original R1 ")+win(t,a,-1,0)+"/8"+tr("　复测 ","   ·   Retest ")+win(t,a,-1)+"/8");
+ assign("prompt",t.original);
+ by("key").hidden=isShop();
+ assign("key",isShop()?"":t.id);
+ choiceBox("main","tte");choiceBox("other",other);
+ assign("ledger",tr(
+  "开销按单个目标每折的完整作答次数计算，两种方法各另计 "+cost("tte")[3]+" 次独立评测。点击上方选择或下方改法，对照六个模型。",
+  "Costs count complete episodes for one target per fold. Add "+cost("tte")[3]+" independent evaluation episodes to each method. Select a result or edit to compare all agents."));
+ assign("menuTitle",model+tr(" 的 "," · ")+t.labels.length+tr(" 个改法"," edits"));
+ let testedLabel;
+ if(probeIndex===-1)testedLabel=tr("对照方法不试做目标测试改题。","The comparison method buys no target trials on these edits.");
+ else if(tested.length)testedLabel=tr("对照实际试做顺序为 ","Trials in order for the comparison method were ")+tested.map(j=>"#"+j).join(" → ")+tr("。",".");
+ else testedLabel=tr("对照未给这道题分配试做，沿用排序首项。","The comparison method assigns no trial here and takes the top-ranked edit.");
+ assign("trial",testedLabel+tr("首轮和复测分别作答八次。"," Each score counts wins in eight attempts."));
+ head("menu",[tr("改法","Edit"),tr("TTE 预测","TTE pred."),tr("首轮","R1"),tr("复测","Retest")]);
+ head("matrix",[tr("目标模型","Agent"),tr("原题","Orig."),tr("改题","Edit"),tr("增量","Effect"),tr("TTE 预测","TTE pred.")]);
+ assign("matrixTitle",tr("六模型逐项对照","Six-agent comparison"));
+ putOptions("pick",t.labels.map((_,j)=>[j,"#"+j]),one);
+ const body=by("menu").tBodies[0];
+ body.replaceChildren();
+ for(const [j] of t.labels.entries()){
+  const row=body.insertRow(),cell=row.insertCell();
+  const b=textNode("button",""), flags=textNode("span","","flags");
+  b.type="button";b.dataset.edit=j;
+  if(j===one)flags.append(textNode("em","TTE"));
+  if(j===two)flags.append(textNode("em",tr("对照","Comparison"),"other"));
+  if(tested.includes(j))flags.append(textNode("em",tr("试做 ","Trial ")+(tested.indexOf(j)+1),"marked"));
+  if(t.review && t.review.j===j)flags.append(textNode("em",tr("AI 抽查","AI review"),"marked"));
+  if(flags.childNodes.length)b.append(flags);
+  const words=textNode("span",label(t,j));words.lang="en";
+  b.append(textNode("b","#"+j),words);
+  cell.append(b);
+  row.onclick=()=>{
+   focusEdit(j);
+   if(window.matchMedia("(max-width:940px)").matches)by("detail").scrollIntoView({block:"start"})
+  };
+  row.insertCell().textContent=pred(t,a,j);
+  row.insertCell().textContent=win(t,a,j,0)+"/8";
+  row.insertCell().textContent=win(t,a,j)+"/8"
+ }
+ focusEdit(show==null?one:show)
+}
+function example(){
+ by("search").value="";
+ localize();
+ filter(source().default)
+}
+by("env").onchange=example;
+by("example").onclick=example;
+by("model").onchange=by("split").onchange=by("parent").onchange=by("against").onchange=()=>render();
+by("pick").onchange=()=>focusEdit(Number(value("pick")));
+by("search").oninput=()=>filter(Number(value("parent")));
+by("language").onclick=()=>{
+ const parent=Number(value("parent")), edit=Number(value("pick"));
+ english=!english;localize();filter(parent);
+ if(!by("results").hidden)focusEdit(edit);
+};
+function move(n){
+ const input=by("parent"),size=input.options.length;
+ if(!size)return;
+ input.selectedIndex=(input.selectedIndex+n+size)%size;
+ render()
+}
+by("prev").onclick=()=>move(-1);
+by("next").onclick=()=>move(1);
+example();
+</script>
+</body>
+</html>

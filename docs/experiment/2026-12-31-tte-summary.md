@@ -1,6 +1,6 @@
 # TTE 总结　任务编辑经验能否跨智能体迁移？
 
-[中文论文](../../paper/TTE.pdf) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](../../results/tte/index.html) · [复现指南](../../results/tte/README.md)
+[中文论文](../../paper/TTE.pdf) · [英文论文](../../paper/TTE-ACL.pdf) · [离线结果页](../../results/tte/index.html) · [逐题对照](../../results/tte/cases.html) · [复现指南](../../results/tte/README.md)
 
 ## 1. 结论
 

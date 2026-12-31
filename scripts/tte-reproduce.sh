@@ -32,6 +32,7 @@ echo "Recomputing estimates, intervals, cost curves and task exports"
 bash scripts/tte.sh report
 "$TTE_PYTHON" -m tgte.tte_check
 "$TTE_PYTHON" -m scripts.tte_dashboard
+"$TTE_PYTHON" -m scripts.tte_cases
 "$TTE_PYTHON" paper/tte_tables.py --check
 "$TTE_PYTHON" paper/tte_zh_tables.py
 if [[ -f SHA256SUMS ]]; then sha256sum --quiet -c SHA256SUMS; fi

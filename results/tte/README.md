@@ -10,6 +10,8 @@ TTE 在一组已验证可执行的改法中选择一项。给定一道购物题�
 
 下载 [index.html](index.html) 后用浏览器打开，可按环境、留出方式、目标模型和校准对数查看偏差、适中比例、预测误差、逐项开销与模型相关。所有数值都存在该文件中。要追到某一道题，先用 `ENV-choices.csv` 中的原题标识、模型和改法下标查 `ENV-menus.json.gz` 与复测记录。
 
+[逐题结果](cases.html)可切换中英文，在 32 对校准的预算下检查全部 300 道原题及 5,000 个改法。默认打开论文的购物题 5832，切换到家务即定位到第 14 号楼层图的苹果题。选择任意改法可比较六个目标的原题、改题复测成绩和预测，展开完整指令可直接复制。试做标记只出现在对应对照实际使用的候选上。其余首轮成绩用于离线核对。
+
 下表中 `ENV` 取 `web` 或 `alf`。所有编号从零开始。模型代号 `q4 / q8` 是 Qwen3 4B 和 8B，`l3 / l8` 是 Llama 3.2 3B 和 3.1 8B，`g4 / g12` 是 Gemma 3 4B 和 12B。主实验的推理模型冻结，不用 LoRA。先导 `pilot.json` 单列以前的两模型 LoRA 数据。
 
 | 文件 | 用途 |
@@ -103,6 +105,7 @@ export TTE_PYTHON=.venv-tte/bin/python
 "$TTE_PYTHON" -m tgte.tte_check
 bash scripts/tte.sh report
 "$TTE_PYTHON" -m scripts.tte_dashboard
+"$TTE_PYTHON" -m scripts.tte_cases
 ```
 
 `tte_check` 从逐题选择、锁定预测和复测成绩独立重算两张汇总表。按题先算方法之差再重抽，与主分析先重抽再求差互相核对。每个环境各有 8,260 行，核对点估计、95% 区间、两种配对差及其区间，并检查与主统计文件的成本是否一致。未四舍五入的数值容差为 10⁻¹²，CSV 保留十位小数。
@@ -155,6 +158,7 @@ bash scripts/tte.sh menus
 bash scripts/tte.sh all
 .venv/bin/python -m tgte.tte_check
 .venv/bin/python -m scripts.tte_dashboard
+.venv/bin/python -m scripts.tte_cases
 ```
 
 也可以按环境执行。例如先运行 `bash scripts/tte-four.sh web base`，再依次用 `.venv/bin/python -m tgte.tte_audit web base` 和 `.venv/bin/python -m tgte.tte_stats web --base` 检查原题。用 `bash scripts/tte-four.sh web table` 采集首轮改题后，`bash scripts/tte.sh freeze web` 生成预测和选择锁。锁定后才运行 `bash scripts/tte-four.sh web rebase retest`。随后 `bash scripts/tte.sh final web` 和 `bash scripts/tte.sh replay web` 汇总与逐步回放。家务用 `alf`。同一台机器支持四个设备共享队列、按完整批次恢复。原始轨迹与日志留在 `runs/tte/`。

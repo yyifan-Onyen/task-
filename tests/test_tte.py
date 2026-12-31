@@ -290,6 +290,27 @@ def test_standalone_ranking_never_accesses_an_unpaid_trial():
         select(scores, order, 3, read.__getitem__)
 
 
+def test_case_browser_retains_edit_indices_and_budgeted_trial_order():
+    from scripts.tte_cases import indices, trial_ids
+    from scripts.tte_verify import TRIAL
+
+    assert [int(j, 20) for j in indices(list(range(20)))] == list(range(20))
+    with pytest.raises(AssertionError):
+        indices([-1])
+    with pytest.raises(AssertionError):
+        indices([20])
+    costs = {m: {"candidates": 16} for m in TRIAL}
+    budgets = {"32": {"cost": costs, "decisions": {m: [1, 2] for m in TRIAL}}}
+    fixed = {m: [[0.0, 0.2, 0.5], [0.0, 0.2, 0.5]] for m in TRIAL.values()}
+    record = {"predicted": fixed, "budgets": budgets}
+    for pos, expected in ((0, "21"), (1, "")):
+        tags = trial_ids(record, "web", "one", pos, 3, 2, [0, 4, 8])
+        assert tags == [expected] * 4
+    budgets["32"]["decisions"]["probe_shared"][0] = 0
+    with pytest.raises(AssertionError):
+        trial_ids(record, "web", "one", 0, 3, 2, [0, 4, 8])
+
+
 def test_group_sensitivity_weights_preserve_design():
     from tgte.tte_robust import sample_weights
 
