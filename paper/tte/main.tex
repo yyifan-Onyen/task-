@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,booktabs,amsmath}
+\title{Do Task Edits Transfer Across Agents?\\Choosing Between Calibration and Candidate Trials}
+\author{Anonymous ACL submission}
+\begin{document}
+\maketitle
+\begin{abstract}
+When a new agent arrives, should we spend its first trials estimating how it differs from previous agents or testing promising task edits directly? We compare these choices on 200 shopping tasks with 20 edits each and six agents from three model families. With an entire family held out, records from other agents improve prediction over a target-only baseline. Predicting the change in success rate offers no advantage over predicting the edited success rate directly. At the same target budget, ranking edits with a shared predictor and testing candidates reduces mean absolute deviation from a 50\% success rate from 0.402 to 0.381 compared with personalized calibration. Independent trials show that improving prediction and choosing better edits are distinct objectives.
+\end{abstract}
+
+\section{Introduction}
+Suppose an agent can buy an eye cream within budget. A task designer wants a harder variant that the agent can still solve about half the time. Lowering the price ceiling to \$17.89 yielded three successes in eight independent trials for Qwen3 8B and none for Gemma 3 12B on the same shopping request. Which parts of the search for a suitable price ceiling can another agent reuse?
+
+Work on agent psychometrics predicts performance on individual tasks \citep{ge}. Multi-solver calibration also uses differences between agents to construct training tasks \citep{calib}. We study a decision that arises when prior agents have evaluated edits on \emph{other} tasks and a new agent has a limited interaction budget.
+
+\paragraph{RQ1.} How well do the effects of task edits transfer across agents? We compare predicting a change from the original task with predicting the edited success rate given the same original score.
+
+\paragraph{RQ2.} Can transferred knowledge reduce the cost of selecting edits for a new agent? We compare two uses of target trials: fitting a personalized predictor on separate calibration tasks and testing shortlisted edits on the tasks at hand.
+
+\section{Transferring edit effects}
+For agent $m$, let $p_m(x)$ denote the success probability on task $x$. An edit $e$ produces a verified candidate $x_e$. We define its effect as
+\begin{equation}
+\Delta_m(x,e)=p_m(x)-p_m(x_e).
+\end{equation}
+A positive value means the edit makes the task harder. We estimate each probability from eight episodes.
+
+\paragraph{Personalized transfer (TTE).}
+For each source agent, we fit a shallow gradient-boosted tree ensemble to predict the effect from task and edit features, search statistics, and the observed original success rate. The mean prediction across source models gives a shared effect $g$. We center their predictions on source training inputs and retain the first two principal directions of variation. We use ridge regression on target calibration pairs to estimate two weights $z_m$ for the resulting features $v$:
+\begin{equation}
+\widehat\Delta_m(x,e)=g(x,e)+z_m^\top v(x,e).
+\end{equation}
+We subtract this estimate from the observed original success rate, clip to $[0,1]$, and choose the candidate closest to $0.5$. With no calibration pairs, we set both weights to zero.
+
+\paragraph{Shared ranking with candidate trials.}
+We rank edits by proximity to $0.5$ using the shared predictor. We spend the calibration budget on the highest-ranked candidates instead. For each task with two tested candidates we keep the one whose measured success rate is closer to $0.5$. Remaining tasks use the first-ranked edit.
+
+\section{Experimental design}
+We evaluate Qwen3 4B and 8B, Llama 3.2 3B and 3.1 8B, and Gemma 3 4B and 12B with frozen weights. Each agent receives English instructions and text observations. We sample at temperature 0.9.
+
+\paragraph{Shopping tasks.}
+We construct 20 edits per request for 200 requests in WebShop \citep{web}. Each edit adds one or two conditions on price, product text, or options. We verify a feasible purchase and check that each new constraint excludes a previously valid order. Agents have 12 steps. We score purchases against explicit requirements using a binary rule.
+
+\paragraph{Generalization and cost.}
+We hold out individual agents and entire families. In each of five folds, 120 original tasks supply source training data, 40 supply calibration pairs, and 40 serve as test tasks. All edits of one original stay together. For family holdout, four source agents contribute 80,640 training episodes per fold. Neither transfer strategy needs source trials on test tasks.
+
+The main budget covers 832 target episodes per fold. Both strategies spend 320 on test originals. TTE spends 512 on 32 calibration pairs. Shared ranking uses those episodes to test two edits each for 32 test tasks in a fixed order. We freeze selections before collecting eight fresh episodes per selected task, adding 320 evaluation episodes per fold and agent.
+
+\paragraph{Measures.}
+Prediction error averages absolute deviations from independently measured success rates across edits. Selection error averages $|\hat p_m(x_e)-0.5|$ for the chosen edits. We also report the fraction with two to six successes in eight independent trials. We resample original tasks 10,000 times, preserving all paired agent and method outcomes.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Selection strategy & Error $\downarrow$ & Hit (\%) $\uparrow$\\
+\midrule
+Random ranking with trials & .4177 & 19.33\\
+Target-only regression & .4156 & 20.08\\
+Item response model & .4000 & 24.50\\
+Direct success prediction & .4000 & 24.50\\
+Personalized transfer & .4017 & 23.75\\
+Shared ranking with trials & \textbf{.3808} & \textbf{29.42}\\
+\bottomrule
+\end{tabular}
+\caption{WebShop with a model family held out. Each row uses 832 target episodes per fold. No strategy queries source agents on test candidates.}
+\label{tab:selection}
+\end{table}
+
+\section{Results}
+\paragraph{RQ1. What transfers?}
+Under family holdout, TTE reduces prediction error from 0.1921 for target-only regression to 0.1636. The paired reduction is 0.0285 (95\% interval 0.0238 to 0.0334). Holding features and model capacity fixed, direct prediction reaches 0.1586. The error increase from using changes is 0.0050 (0.0023 to 0.0077). Transfer helps here even though subtracting the original score does not improve prediction.
+
+\paragraph{RQ2. How should trials be spent?}
+Table~\ref{tab:selection} shows that shared ranking with trials reduces selection error relative to TTE by 0.0208 (0.0131 to 0.0290, computed before rounding). At 1,152 target episodes the reduction grows to 0.0371. Access to additional source trials can change the comparison. Measuring all test candidates with four source agents before ranking reaches 0.3690 at the main target budget but costs 25,600 extra source episodes per fold.
+
+\paragraph{Why prediction can mislead.}
+Removing the shared term increases selection error by 0.0416. Personalization improves average prediction accuracy, yet its selection benefit remains uncertain. A predictor can improve on many candidates far from the desired difficulty without changing which candidate it ranks first.
+
+\section{Conclusion}
+In WebShop, prior agents help narrow the search for edits. Given a fixed pool of source records, spending target trials on shortlisted edits yields better difficulty control than fitting a personalized response model at the main budget.
+
+\section*{Limitations}
+We measure difficulty using eight trials, so sampling noise contributes to absolute deviations even at the desired success probability. An AI-assisted check flagged six apparent semantic mismatches among 60 shopping examples. Executable verification does not guarantee that keyword matches preserve user intent.
+
+Our conclusions concern six agents and one shopping setting. In a separate first pass on 100 household tasks in ALFWorld \citep{alf}, three agents failed all eight trials on over 90\% of edits. Such outcomes provide little evidence about relative difficulty. We make no claim of cross-environment replication or downstream training gains.
+
+\bibliography{references}
+\end{document}
